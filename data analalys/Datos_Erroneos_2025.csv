@@ -1,0 +1,1202 @@
+IDClitt,NOMBRECLIENTE,Pais,Ciudad,Direccion,FechaRegistro,TipoCliente,IDFa,FechaFactura,MontoFactura,Impuesto,MetodoPago,EstadoFactura,Descuento,CategoriaProducto,CantidadProductos
+1,Killian Manoelli,Russia,Uchaly,106 Hanover Crossing,2025-02-03,3,877447c7-0dcd-4939-a14d-94d5c657b1b1,2024-08-25,590.66,13.55,2,3,270.14,Salud,10
+,Costanza Sherborne,Indonesia,Cantuk Kidul,0986 American Crossing,2024-07-16,2,b74e3ee3-8188-44d5-a9b8-84a94f029fe7,2024-10-30,497.1,16.01,1,2,457.62,Deportes,7
+3,Hendrika Goalby,Bulgaria,Bolyarovo,64 Crest Line Point,2024-03-08,1,7487ed0c-d3f2-4bef-9e82-c1b2e70fd7cf,2024-06-06,392.75,6.59,4,1,384.42,Electrónicos,9
+,Gus Smewing,Russia,Kama,743 Monica Junction,2024-08-04,3,285a49fc-f6c8-4b84-88d3-1edb53c6388b,2024-11-12,6893.2,17.16,4,1,452.56,Hogar,5
+5,Nicko Addy,Luxembourg,Schieren,5 Meadow Valley Pass,2024-11-09,1,0373ebf6-6d7d-4063-a096-4e5cd2c9662f,2024-09-25,1263.17,7.21,2,2,140.33,Hogar,1
+6,Ashly Ghione,Thailand,Hat Yai,39564 Arkansas Parkway,2024-11-09,3,abc1c730-4af8-4cab-b1d1-bb7195a9d2a1,2024-09-04,2070.83,5.31,1,1,168.36,Hogar,13
+7,Briney Moir,China,Fufang,42 American Junction,2024-07-06,1,ea4e7d59-b002-4d77-83d6-9076e39e97a4,2024-03-27,9956.24,17.28,3,2,277.96,Electrónicos,11
+8,Tris Sidebotham,Iran,Līkak,18 Manufacturers Way,2024-09-27,2,914c83d3-7e2c-47a0-b6c6-edbe6d2f8f8b,2024-09-06,6150.8,7.67,4,2,109.2,Deportes,11
+9,Arvie Vedekhin,Brazil,Bacabal,308 Dryden Point,2024-03-11,2,9f9e7eb9-3c06-426c-a602-384b38ebafb5,2025-01-07,1586.24,10.04,2,3,256.89,Hogar,13
+10,Rollins Grinston,Brazil,Santa Cruz das Palmeiras,5303 West Place,2024-07-24,3,bf37ac96-6389-4dcc-98ff-662a40255c72,2024-12-31,7305.26,16.72,2,2,235.83,Salud,7
+11,Brenda Beaven,Brazil,Castanhal,54 Hanson Center,2024-05-30,3,c894440f-b8e2-4ac1-9233-571cd4991b38,2024-03-07,6894.84,12.37,4,3,82.98,Electrónicos,13
+12,Borden Philliskirk,Barbados,Welchman Hall,85741 Acker Street,2024-10-03,2,f7d81cfb-0121-42c3-86aa-4538215c8f18,2024-09-25,9817.52,18.19,1,1,109.37,Ropa,13
+13,Darla Nevet,Colombia,Cartago,16 Pennsylvania Court,2024-04-16,3,f06f481e-9478-489f-9796-cc2f5236e03d,2024-05-04,7980.02,18.53,4,3,487.45,Deportes,15
+14,Fran Blinde,Madagascar,Antsirabe,59 Amoth Point,2024-07-21,3,73f4ec73-d2f1-4623-9ae2-7a49292b9e9a,2024-04-03,6765.79,7.32,1,1,398.02,Salud,2
+,Herve Haysey,China,Dengmu,270 Ludington Point,2024-07-30,1,c4bb05d8-c999-4d75-adea-259473133b9e,2024-09-13,6729.51,14.42,4,3,264.66,Ropa,7
+16,Muire Froom,Bulgaria,Belene,3 Wayridge Pass,2024-06-30,2,bc71eede-4f1e-458d-a7a4-a28d6098ea9b,2024-02-29,8506.69,10.64,1,3,225.99,Electrónicos,4
+17,Jacobo Sappell,Indonesia,Babakantugu,3 Cambridge Crossing,2024-07-10,1,9bfa4a6b-1b2a-4b29-9d10-ef0bc125ecd3,2024-08-11,3481.61,12.84,3,3,445.53,Electrónicos,7
+,Misha Krienke,Moldova,Cimişlia,896 Mendota Junction,2024-02-24,3,e3b9d716-cd9f-4010-a6f5-f3722799d42c,2024-07-08,1259.42,18.64,2,3,178.1,Deportes,12
+,Meggy Ekkel,Colombia,Obando,338 Shelley Terrace,2024-12-11,3,580fde5e-9d54-4a53-b5e3-cd1ae50db9bb,2024-07-22,582.06,11.51,1,2,392.99,Salud,6
+20,Nevin McLeese,Czech Republic,Strání,2 Havey Point,2024-05-24,1,e1e65970-8eab-428b-84ab-ac3d2e02f889,2024-07-17,2128.53,16.7,4,1,182.43,Electrónicos,14
+21,Jilly Ailmer,Thailand,Wang Muang,2461 Dryden Crossing,2024-05-14,2,3693cffd-6dbc-4bc8-a467-9944fc87040e,2024-03-29,6201.17,14.0,1,3,23.5,Electrónicos,10
+,Juliane Tewkesberrie,China,Huaqiao,49034 Memorial Junction,2024-02-19,2,b614793f-f5f8-4f9e-b792-db354be5dc3a,2024-04-04,6913.03,8.75,4,1,20.53,Deportes,7
+23,Sinclare Larimer,Indonesia,Tembau,2 Grasskamp Terrace,2024-10-13,1,7cf85bea-236d-41d7-913e-540cc89d6634,2024-07-22,2089.05,5.2,3,3,257.09,Ropa,1
+24,Lexis Urridge,France,Blois,8 Banding Terrace,2024-07-13,2,53dbf902-23e0-4356-b2fe-bf253dcce7a0,2024-05-14,5191.59,7.55,2,3,240.23,Hogar,2
+25,Kaylil Greenaway,Brazil,Álvares Machado,9 Tennyson Point,2024-12-10,2,f9f36acd-c321-4b42-a765-37ae689bd670,2024-04-11,2012.03,12.9,4,2,442.94,Deportes,6
+26,Pascal Harmeston,Uganda,Kiboga,81 Larry Drive,2024-04-24,1,fe28ab5f-0956-42b1-8e12-cc8690f11a16,2025-01-31,8433.07,10.5,4,1,5.36,Ropa,1
+,Anabelle Calleja,United States,Little Rock,7019 Dapin Center,2024-09-11,2,b6d66c91-b9e6-4b03-9ad2-f5434c90fc01,2024-08-26,6282.63,8.46,3,2,429.95,Salud,7
+,Wolfgang Lamping,Russia,Timiryazevskiy,6 Oxford Drive,2024-08-03,1,a74a5e04-18e1-4264-86c1-9bef91284c2c,2024-09-01,3576.46,17.85,3,2,284.19,Hogar,10
+29,Tallie Stamp,Sweden,Norrtälje,17 Shopko Hill,2024-03-16,3,e2060d28-b011-4fea-943f-e82b856ca53b,2024-06-15,9557.82,7.13,4,1,395.84,Ropa,5
+30,Cash Colnett,Canada,Sundre,98 Graceland Alley,2024-03-25,1,92970fda-4439-4d58-9a94-3518526b82a2,2025-01-03,2753.16,5.52,4,1,13.2,Salud,1
+31,Arch Fraczkiewicz,Indonesia,Cinyumput,72687 Londonderry Plaza,2025-01-31,1,8aa456c6-cce9-46ad-a53d-2c86f9d9c774,2024-08-19,3820.17,7.74,1,1,195.24,Electrónicos,13
+32,Demetris Mattosoff,Sudan,Kassala,92775 Quincy Drive,2025-01-16,2,c6365dae-7676-4d82-9bf4-5d59013026ff,2024-10-06,4106.78,18.64,1,3,90.4,Ropa,3
+,Shelley Twitchings,China,Lamawan,0 Russell Circle,2024-07-10,2,2c684a8a-5ee7-4537-a6db-2bb6bd39a0e1,2024-07-19,4727.71,15.22,4,3,297.18,Hogar,14
+,Reese Gaudon,China,Longsheng,29 Sugar Circle,2025-02-16,3,1edcf626-2acc-4883-ad69-6aac1c34e39c,2024-06-29,6940.44,11.53,2,1,54.9,Ropa,10
+35,Lurleen Swatradge,Benin,Tanguiéta,764 Birchwood Crossing,2024-05-07,3,d3b7fb22-ed6a-458e-ac05-e097a2436172,2025-02-16,2166.31,6.08,4,3,443.46,Electrónicos,12
+36,Dean Dudeney,Russia,Zheleznodorozhnyy,37545 Grim Plaza,2024-05-11,3,7da560dd-124e-4706-8b66-07b6b15f1aa7,2024-11-07,5885.25,8.01,2,2,191.88,Electrónicos,6
+,Berrie Shieber,China,Cola,7206 Old Gate Park,2024-05-13,1,c6c9efaf-a843-4f42-98be-e539b6a672c7,2024-10-12,5494.31,6.57,2,3,321.49,Salud,4
+,Gabriello Jiles,Qatar,Az̧ Z̧a‘āyin,92939 Crescent Oaks Alley,2024-07-30,2,6d20654b-a9be-4baa-898e-5c1ecac1401b,2024-02-24,2967.35,12.4,2,1,317.89,Salud,10
+39,Nessie Blackah,China,Xucheng,9737 Dahle Park,2024-05-04,2,109637a3-af87-496e-a29b-6fc33c7e1243,2024-11-22,6224.21,9.2,3,2,430.96,Ropa,7
+40,Lindsay Tibalt,China,Fuchun,64 Oak Valley Crossing,2024-12-24,1,cc98d6ca-369e-454b-a2ef-2aa17021e02d,2024-05-14,3098.51,17.05,4,1,112.1,Deportes,4
+41,Carter Hovel,Ukraine,Verkhovyna,011 Scofield Trail,2025-01-24,3,53130272-8418-4eb3-bd72-316f6e6e016a,2025-01-06,675.62,14.16,2,1,22.9,Hogar,4
+,Dilly Puttan,Indonesia,Allealle,9722 Tennyson Plaza,2024-03-14,2,d2ed53c9-9e33-4b9f-89da-a2258bd74f1a,2024-12-07,4788.6,16.26,4,3,378.58,Electrónicos,11
+43,Almira Spradbery,Philippines,Binitayan,07 Starling Court,2024-11-06,1,78e8ba8b-ea73-42b0-aa7b-106a3fc6bcb9,2024-12-03,760.4,14.0,4,2,231.61,Ropa,2
+,Ezechiel Hughf,Nicaragua,Diriá,33093 Oak Valley Trail,2024-11-09,3,c10de2f4-ec6b-440e-adc4-105198f76b22,2024-08-02,9189.71,6.61,2,2,311.09,Salud,12
+,Emmalee Bliven,Brazil,Juru,04 Karstens Parkway,2024-05-28,2,7b01568a-e79c-4b81-93a1-55a967abb606,2024-11-05,523.07,11.86,4,2,102.47,Deportes,11
+46,Demetris Eagles,Germany,Stuttgart Stuttgart-Mitte,509 Butternut Circle,2024-05-25,3,2019e022-051a-448e-b47e-d8ebca758a00,2024-05-11,4575.43,8.45,2,2,351.0,Ropa,8
+47,Iain Towers,Russia,Akademgorodok,5 Boyd Court,2024-04-11,2,eebd257a-ef3b-490d-8286-576a7061500c,2024-08-19,1886.84,9.65,1,2,398.11,Ropa,11
+48,Yvor Brayson,Peru,Quinua,5447 Fuller Junction,2024-09-19,1,bc9fd62b-a8d4-4adf-bc1b-8339f2ae135e,2025-01-07,5094.5,11.81,2,3,45.56,Ropa,12
+49,Jacquenetta Hardie,Indonesia,Taraju,5500 Elmside Point,2024-09-06,1,1b45143d-dfa3-46b1-b1b6-276743bc6f0e,2024-06-25,2026.64,12.5,3,2,436.3,Ropa,1
+50,Donielle Shee,China,Nankang,95332 Mallory Plaza,2024-04-08,2,0b20c1ca-4549-4a50-89e9-67e8ccfe85f0,2025-01-02,2259.54,12.85,4,2,290.71,Electrónicos,11
+,Jobie Hodjetts,China,Qintang,237 Saint Paul Crossing,2024-11-04,1,4276b1be-7bcb-4a4e-a6dc-a69285bc907d,2025-01-01,7644.82,5.15,1,2,100.45,Salud,9
+,Liesa Bethell,China,Nanmen,30220 Buell Alley,2024-07-20,1,0875bbc1-7aa4-416e-a5e9-cc7e3e4231dc,2024-07-08,202.31,9.26,4,1,474.37,Electrónicos,4
+53,Eustacia Archdeacon,Yemen,Sūq Şirwāḩ,3239 Maywood Trail,2024-09-10,3,82c33d34-3206-4c47-9d2e-9056a563c609,2024-12-24,4776.07,5.44,2,3,476.05,Hogar,14
+54,Beth Recher,China,Dashiqiao,37154 Dottie Road,2024-09-23,1,5d42be6f-9b78-4eca-8d5e-862f9be9b9e0,2025-01-02,9346.48,12.98,3,2,353.94,Ropa,1
+55,Sally Petrou,Philippines,Pitogo,746 Claremont Park,2024-12-26,2,f0f406f7-ff7b-4a83-9638-5393a85af7f1,2024-11-16,4059.78,14.48,2,1,225.89,Hogar,4
+56,Olwen Greger,China,Qiancheng,6 Westridge Crossing,2024-09-03,2,c7c2a4cb-c07e-4eeb-967a-dac5ce6db205,2024-02-22,6615.7,6.13,2,2,434.8,Ropa,14
+,Concordia Brahan,Sweden,Göteborg,93 Bellgrove Junction,2024-07-27,1,e6ac9977-f20d-4b1b-b071-ff0c27643609,2025-02-06,6928.54,11.67,2,3,23.96,Salud,7
+,Ida Giovanizio,Philippines,Sagbayan,88 Lien Pass,2024-08-24,1,de2384a7-e0bf-4b02-9edb-4e3e73cdf6a5,2024-09-26,5393.3,6.5,1,3,477.26,Salud,5
+59,Orson Lowre,Poland,Blizne,889 Bultman Drive,2024-02-29,1,5d2c6440-e977-4174-8f51-b284f54bab49,2024-08-12,8283.96,7.33,1,1,327.06,Electrónicos,6
+,Jackson Christauffour,Philippines,Guinsang-an,5 Manufacturers Center,2024-04-30,1,472f0ec9-4ef9-4f6f-85ac-27cc1fe78e60,2024-10-16,6743.93,8.13,4,3,473.85,Ropa,12
+61,Maridel Le Grice,Japan,Kawaguchi,3504 Sage Hill,2024-03-28,3,b30525c2-3f56-4f94-bd8c-5d69b3f2db56,2024-08-02,374.61,8.8,1,3,129.52,Electrónicos,12
+62,Gonzales MacMeanma,Poland,Żarki,9991 Walton Alley,2024-11-24,1,b27cb9d0-94ca-4ba6-9545-5f4f66f3fa72,2024-12-02,3799.02,8.96,1,3,22.05,Ropa,7
+63,Stefan Strick,Philippines,Burgos,23430 Blaine Hill,2025-01-08,3,e2ac67ef-b7df-49ca-91a2-5e451d989f4c,2024-04-14,2821.56,16.59,2,2,46.59,Salud,13
+64,Arie Gori,Sweden,Trollhättan,54384 Becker Center,2024-07-22,1,c900ca51-56e6-437a-a2e8-c59afe8a6ecb,2024-04-24,4815.29,5.24,3,3,412.85,Hogar,7
+65,Hyacinthie Beltzner,United States,Denton,8 Hoepker Parkway,2024-03-10,3,80ec1db4-4701-4f9d-bac2-468af183d69a,2024-03-21,389.28,7.06,3,3,435.47,Salud,11
+66,Loella Sighart,Portugal,Corroios,30 Commercial Way,2024-06-13,1,92fac27a-62f9-4b3e-a9f3-b6f325fa0768,2024-04-08,4797.21,13.75,3,3,182.17,Salud,3
+67,Leelah Sifleet,China,Huancheng,9875 Blackbird Way,2025-01-19,3,d116fd38-aa16-4ca0-9cca-a496e89a110c,2024-12-14,3281.66,17.32,3,3,98.44,Ropa,4
+,Vikky Sparshett,Portugal,Cete,17682 Bunker Hill Lane,2024-06-06,2,7929d597-901c-4241-bae9-cced34ac78af,2024-11-03,5485.69,18.86,2,1,428.61,Salud,13
+69,Violante Ewols,Albania,Vërtop,1 Charing Cross Place,2024-10-17,2,2f0e74cf-ed37-4107-9d55-19bd4e86031e,2024-04-25,6233.87,15.66,2,1,115.17,Deportes,3
+70,Gretel Levane,France,Levallois-Perret,219 2nd Alley,2024-05-03,2,e70510b3-39e4-4a05-adfd-099928410982,2024-03-05,2638.27,8.88,4,3,172.34,Deportes,2
+71,Jacqueline Verner,Venezuela,Curiapo,78341 Golf Alley,2024-10-12,1,8cc3e3bd-5d41-44b4-b006-54b74b5b739b,2024-11-17,9287.05,13.09,2,3,441.34,Ropa,13
+72,Gabie Brignall,Philippines,Aras-asan,02 Warrior Road,2025-01-18,1,8d53e8f9-9924-4428-9336-152a1d684c9a,2024-05-20,307.65,15.05,4,3,23.14,Hogar,2
+73,Alvie Challicum,Russia,Pamyat’ Parizhskoy Kommuny,293 Fairview Crossing,2024-11-02,2,dbae7694-ea09-404f-bacb-25b4826af0df,2024-07-13,9345.65,5.29,2,3,404.84,Hogar,2
+,Elnora Squibbes,Brazil,Pirajuí,79414 Grayhawk Avenue,2024-10-04,2,c2993c47-37b8-4979-ba28-e8b7c6562723,2024-07-18,9525.85,15.18,2,1,369.87,Salud,4
+75,Tobie Jillitt,China,Yanglin,56 Dovetail Center,2024-12-25,2,fea86e7a-e588-4ece-bb20-68814b80168a,2025-01-24,9454.83,7.44,3,3,474.01,Electrónicos,6
+76,Emyle Bruyett,Indonesia,Geneng,3251 Troy Hill,2025-02-01,2,4fcb1ada-1326-47ae-9684-657ac428e82d,2024-03-28,6012.11,11.57,4,2,247.86,Salud,9
+,Levi Wardale,Lithuania,Visaginas,2 Steensland Street,2024-12-25,1,920bedb5-6303-4fb9-9b81-ad88e3e38bdc,2024-05-24,6638.96,6.64,3,1,432.51,Ropa,11
+,Aaren Shefton,China,Bashan,64 Clemons Point,2024-05-04,3,258ec82e-2858-4584-9402-0395782d872c,2024-04-07,7378.82,8.94,3,3,226.74,Salud,6
+,Audy Packham,Sweden,Kungsör,363 Beilfuss Place,2024-09-17,3,6f18ed4f-c8cb-4474-b104-a39aad90fa76,2025-01-14,4120.51,13.92,1,3,382.4,Ropa,2
+,Bev Tuft,China,Hongqi,3 Delladonna Junction,2024-04-25,1,08f60bb5-b219-481e-a121-b15d0946a2dc,2024-11-22,6393.45,8.63,2,3,88.49,Hogar,1
+81,Sal Drury,Philippines,Looc,0 Macpherson Trail,2024-02-23,1,1c2c2f30-d332-4614-bd57-aaecfd435bd5,2024-05-23,6916.05,8.92,3,3,315.7,Salud,14
+82,Benoite Josephson,Indonesia,Lewodoli,06208 Northland Park,2024-04-29,3,0bb37953-1c7d-45bc-865e-8ce6fdf50aee,2024-04-17,6222.99,9.18,1,2,345.56,Salud,1
+83,Sly Balaisot,Cambodia,Stung Treng,88238 Charing Cross Point,2024-06-09,2,711d6632-2ed9-4552-afc2-05b107214964,2024-03-10,9084.71,8.17,3,1,45.9,Salud,6
+,Juana MacGraith,Peru,Nueva Cajamarca,917 Northland Plaza,2024-11-23,2,82eccfec-4cea-4232-aa51-5fa02e8ad06f,2024-05-30,1563.44,11.25,4,2,183.18,Ropa,8
+85,Sherm Levy,Russia,Petrokamenskoye,18 Manley Parkway,2024-08-19,3,620ed0b3-30c5-4c74-93e8-188c1b696160,2024-12-14,5419.83,18.56,1,3,473.7,Hogar,11
+86,Thurstan Allnatt,China,Wenhe,226 Manitowish Center,2024-11-14,2,dbd34ce2-1a10-4b3a-9623-099e43e688d5,2024-05-03,7695.79,19.71,1,1,434.7,Salud,6
+87,Fonz Antrum,China,Tiantang,22 Kipling Plaza,2024-11-23,3,bde4927c-719c-4757-80a8-d11a9ae1ef01,2024-07-29,3474.47,10.57,2,3,353.05,Hogar,1
+,Leroy Musto,Portugal,Mértola,3 Ridgeway Place,2024-09-13,2,da123d4c-1973-4654-a4f5-df6af1293845,2024-06-09,2840.06,10.67,1,3,331.6,Electrónicos,11
+,Chrissy Kingsly,China,Jiaotan,7 Pleasure Center,2024-10-05,1,e6bac86d-42f5-4f69-b590-5674ff7aca17,2024-05-29,5099.74,18.14,4,2,120.24,Ropa,3
+90,Gabriella Spridgen,Qatar,Madīnat ash Shamāl,699 Monica Parkway,2024-08-04,3,0e12133a-cb7b-4c23-acfd-9a79cd97a7aa,2024-06-03,4860.76,19.23,4,2,459.64,Deportes,9
+91,Dode Ickeringill,Portugal,Boticas,73264 Park Meadow Point,2024-07-19,2,79b6c9bf-8592-4e5e-a75b-5b2971186efb,2024-10-26,6897.89,18.12,4,2,348.24,Salud,5
+92,Son Pesticcio,Russia,Nagorsk,42011 Cordelia Circle,2025-01-01,2,0cfd46a9-9faf-44a1-a7a2-0c12b9dbf6db,2024-06-16,2039.99,16.79,4,1,92.49,Deportes,6
+,Florina Ashbee,Colombia,Planeta Rica,0607 Golf Place,2024-09-23,3,714e65d1-ab7b-40cc-9cea-6ef4043b8dd4,2024-03-06,3004.79,10.84,3,1,76.87,Electrónicos,7
+94,Maryanna Lebarree,Portugal,São João das Lampas,0 Sauthoff Road,2024-10-01,2,c3c7288e-d671-409a-ade8-4210b9af96f9,2024-04-02,2252.51,13.22,4,3,458.85,Ropa,2
+,Klement Kibble,Argentina,Gualeguay,6 Union Terrace,2024-10-07,3,dba098e3-4600-4187-aadb-9841abd7026f,2024-11-04,7406.82,8.13,4,3,462.75,Salud,12
+96,Phelia Bonny,Russia,Kotovsk,99480 Cottonwood Parkway,2024-12-11,2,b4c2c13c-037b-4091-8dd7-ad025a738f4b,2025-02-05,5622.84,19.88,3,2,140.3,Electrónicos,9
+97,Bennie Roger,Philippines,Buenavista,028 Lukken Drive,2025-01-20,3,490d0d63-b9e8-48f9-8a46-509229b7b9c2,2024-11-20,1793.8,12.87,2,1,223.02,Salud,10
+,Valentijn Craister,Indonesia,Sedati,9486 Dexter Place,2024-12-18,2,40330696-ea94-4179-916c-cdf110a34997,2024-09-18,4500.72,7.01,3,3,247.86,Salud,12
+99,Neala Parlour,Israel,Sājūr,796 Commercial Point,2024-09-02,1,69a2686c-bc60-403f-b872-f1044835d90b,2024-05-15,7530.01,6.2,4,1,70.74,Electrónicos,6
+,Sebastiano Heindrick,Bosnia and Herzegovina,Blatnica,40 Reindahl Terrace,2024-11-23,1,15fb3a51-2f01-444a-a949-edc82e94e2bf,2024-07-25,8834.59,17.5,1,3,291.38,Salud,15
+101,Laurent Mouton,France,Niort,6893 Cordelia Point,2024-09-12,2,628655b6-fa75-4134-b546-2f51db3578e8,2024-07-27,1683.87,11.03,3,3,207.89,Electrónicos,5
+102,Si McConnachie,Philippines,Bayang,5791 Londonderry Hill,2025-01-28,1,67affc26-652f-4eab-9116-5961c73998e7,2024-10-18,6630.19,17.06,3,3,264.4,Deportes,1
+,Carmencita Widdowson,United States,Palmdale,7 Fremont Alley,2025-02-11,1,bfab9150-e8cd-4b75-82a8-2d1b2783fc83,2024-06-13,2204.07,17.27,3,2,239.38,Deportes,9
+,Ezechiel Formby,China,He’an,465 Dawn Plaza,2024-03-24,1,6ed65811-cb64-40ad-b22b-59227b7a6430,2025-02-03,9429.76,17.99,2,3,331.33,Hogar,12
+105,Domingo Luisetti,Afghanistan,Khanabad,78590 Holy Cross Parkway,2024-08-16,2,c5aae696-1deb-4121-93c4-a17b0e3a0240,2024-12-31,510.03,14.99,2,3,317.81,Ropa,14
+,Marianne Craister,Nicaragua,Juigalpa,6861 Lillian Way,2024-04-27,1,1df86cab-67cd-4802-83cf-2456bf37c149,2024-10-29,247.55,10.49,3,1,398.54,Electrónicos,6
+,Xerxes Ransome,Ireland,Dunmanway,334 Hoard Alley,2024-02-19,3,8319939d-9e71-41e3-ab92-f79b8a438880,2024-04-18,3310.3,18.43,4,2,325.69,Electrónicos,7
+108,Reinaldo Ricardon,Slovenia,Žalec,308 Prentice Crossing,2024-11-25,2,fe0c6b90-169b-4fc0-aff9-1d1f05aef7e8,2024-12-24,2364.54,11.6,3,1,407.18,Ropa,12
+109,Ag Picott,Honduras,Intibucá,90585 Mandrake Place,2024-04-07,2,02f34e2e-28c7-4756-ba6d-a11c03e2bb19,2024-10-14,2337.87,9.45,3,1,457.73,Salud,13
+110,Jewell Dalliwatr,Greece,Skaramangás,9800 Comanche Court,2024-09-21,2,c79b0f3d-030f-4bfb-bf69-bc3a5635ad1d,2024-05-05,5196.04,9.51,2,1,475.59,Electrónicos,13
+111,Benjamen Hargie,Afghanistan,Chahār Burj,89 Cottonwood Hill,2024-08-02,1,dffa1dea-4fd9-4d2c-8504-a9d0400983fc,2024-11-03,5328.28,11.73,3,1,212.06,Salud,13
+,Corenda Benez,Indonesia,Kotanopan,62 Kingsford Plaza,2024-05-13,2,017ac509-3d5c-439f-8399-50f33919d128,2024-03-17,9367.95,14.73,2,2,275.36,Hogar,3
+113,Catarina Gullefant,Cambodia,Takeo,8643 Artisan Street,2024-10-08,1,2660d86c-32c4-43c3-acd2-5d0c685448b3,2025-02-09,9936.5,13.69,2,3,28.73,Hogar,3
+114,Gelya Caspell,Russia,Lyublino,106 Browning Avenue,2024-05-27,3,189a95b4-99d4-42d4-95c9-77a87e9ddaaf,2024-05-22,9221.01,15.82,4,2,449.91,Salud,5
+115,Townsend Bulward,Bosnia and Herzegovina,Vlasenica,41 Monterey Terrace,2024-04-14,1,2501bc65-e3a5-4182-a6dd-8948f66140b7,2025-02-06,1786.99,11.73,1,2,189.28,Deportes,14
+116,Jarrod Georgeson,Ghana,Tarkwa,855 Westerfield Center,2024-11-13,3,96473785-537e-4f26-aa65-8ca116cf925b,2024-08-13,5446.75,19.87,4,3,386.37,Electrónicos,8
+117,Wenda Ollet,Sweden,Oskarshamn,1 Eastwood Circle,2024-12-27,2,cb406e07-23d8-4dd0-ad0e-de48470884dc,2024-09-21,5419.72,14.82,1,1,83.6,Electrónicos,3
+118,Consuelo Egalton,Argentina,Chicoana,85 Daystar Junction,2024-09-15,3,3f3827f8-6ab9-43bc-88ed-162b824a54ff,2024-06-03,3737.44,8.89,4,3,453.98,Deportes,9
+119,Irwin Ternent,Philippines,Buray,05177 Blaine Alley,2024-10-22,1,4a30c6fe-bd54-4120-bf72-2e2208d2e5a4,2024-05-17,1575.56,8.0,3,1,402.59,Deportes,7
+120,Frasco Poulney,Sierra Leone,Mamboma,28 Nobel Road,2024-08-07,3,be5330d7-8c15-4f30-bf8b-ff995311e567,2025-01-20,6848.95,12.0,4,3,40.58,Hogar,3
+,Louise Haxby,Brazil,Alfenas,489 Crest Line Road,2025-01-23,3,631dc233-c256-44ea-8b31-74c525e3b59e,2024-03-31,4472.62,5.82,1,1,203.7,Electrónicos,11
+122,Waldon Lambot,China,Moxi,09239 Spaight Way,2024-07-28,2,14f4dbdf-4225-40c1-afaf-fa0725b2fd5c,2024-03-19,4069.59,15.98,3,1,160.96,Ropa,5
+123,Clevie Swendell,Canada,Belleville,648 Shoshone Hill,2024-05-11,2,eafc2e6e-eb39-4405-b791-c29b318776b7,2024-02-29,3911.94,8.83,1,3,488.14,Deportes,5
+124,Nessa Farrar,Czech Republic,Podolí,63480 Bartillon Avenue,2024-05-27,1,da611c20-bd63-48f7-a217-8f1565e1510e,2025-01-21,6109.55,12.15,1,3,52.94,Ropa,3
+125,Kiah Salerg,France,Angoulême,8583 High Crossing Crossing,2024-06-05,2,37e07375-47a8-4636-9cde-3a5f555be2bd,2024-06-29,6448.67,8.81,3,2,334.94,Hogar,9
+,Cinderella Curcher,Brazil,Pomerode,0 Esker Point,2024-04-05,2,0ec94735-c284-4eea-839a-5a1cf18b64d5,2024-11-16,4670.48,16.16,2,1,196.46,Deportes,6
+127,Vale Dash,Philippines,San Miguel,10331 David Avenue,2024-03-22,2,d18676df-6e2e-45ee-aeaa-6501d054d4eb,2024-03-22,394.41,9.26,2,2,76.51,Salud,10
+128,Marchelle Streeting,Thailand,Na Yong,132 Sommers Road,2024-04-01,2,4be495c9-0d43-4db0-b356-96c9af6795f8,2024-04-19,8622.31,12.54,2,2,38.63,Salud,1
+129,Ferdinanda Place,Thailand,Sao Hai,4 Shelley Road,2025-02-07,3,5a35049f-ca27-4f42-8cc5-7423ef896c30,2024-04-24,6804.58,12.98,1,1,424.86,Salud,14
+130,Corabel Parren,Russia,Khorinsk,09191 Melvin Alley,2024-05-19,1,2671acc5-71ee-4c48-b0ee-5e21b82e3d01,2024-08-20,3598.75,6.89,2,2,378.25,Deportes,11
+131,Clemmie Stubbes,Sweden,Forshaga,77 Clemons Lane,2024-04-05,3,5f3c3f4e-3ae5-49e8-9580-88bf4f3b2863,2024-09-12,4777.21,15.45,1,1,40.86,Salud,1
+132,Courtenay Radeliffe,Brazil,Sacramento,66624 Burrows Drive,2025-02-12,1,eae75544-fe83-43c2-b996-48b4bb97c225,2024-11-23,5257.7,16.17,2,2,125.72,Deportes,8
+,Steffane Tebbett,China,HanHuang,05 Vermont Alley,2024-03-22,1,10089226-def2-420a-912a-113d076afefc,2024-05-29,7753.95,12.77,4,1,401.36,Deportes,8
+,Simonette Clayfield,China,Guanting,65 Hooker Place,2024-08-11,2,b4d99a1d-8498-4132-8710-1f98242b9e8b,2024-08-12,1027.37,18.24,4,2,303.35,Ropa,9
+,Lebbie De la Yglesia,Portugal,Fortios,82 Hooker Court,2024-05-20,1,eae831fe-2be4-4d33-959f-17808f38954d,2024-09-12,6174.27,13.45,2,1,80.29,Salud,12
+136,Mychal Forrester,Indonesia,Balung Barat,832 Esch Crossing,2024-09-16,1,eee55031-7c28-428b-8eae-d166c20025f8,2024-06-26,3015.18,14.61,2,1,342.7,Hogar,14
+,Laurie Pharoah,Philippines,Nalsian Norte,3 Garrison Pass,2024-09-22,1,64da9bed-7950-4830-be9b-82b308bc1a1c,2024-07-05,1372.95,13.81,3,1,134.01,Ropa,10
+138,Astrix Challenor,Argentina,Bahía Blanca,3772 Dwight Place,2024-08-16,2,9a7a83cd-255e-4396-93a9-d3342bec97b4,2025-02-16,4436.73,18.9,3,1,268.44,Electrónicos,3
+139,Zak MacKeig,Sweden,Västra Frölunda,77 Superior Pass,2024-03-20,2,2c320ca6-87e1-4bcf-8434-70d049121bd3,2024-12-07,4073.08,17.46,3,1,91.03,Deportes,3
+140,Betteanne Penrice,Tanzania,Naberera,6 Hanson Crossing,2024-04-19,2,65e6bc20-daa5-437a-be6c-3fbc8e1becbc,2024-11-05,9315.65,8.92,2,3,488.54,Deportes,10
+141,Earvin Knutsen,Finland,Karjalohja,36 Autumn Leaf Point,2024-08-24,2,adc72e3c-c4d2-4f5a-bd57-a39a95934914,2024-07-05,9812.33,9.58,3,3,179.23,Deportes,10
+142,Harcourt Walasik,Poland,Waśniów,0666 Clarendon Point,2024-05-07,3,d6bbeb61-354f-4037-93a9-46fa24b21f3f,2024-10-25,7680.58,15.38,4,2,13.11,Ropa,12
+,Elle Marcussen,Philippines,Babatngon,2040 Dunning Avenue,2025-01-21,2,ebd4d0ff-b5dd-4952-8c0f-391ce91fd3b6,2024-11-11,4365.92,12.23,2,2,170.67,Hogar,11
+144,Linus LaBastida,Brazil,Passos,9 Schurz Terrace,2024-03-13,1,5835701b-e7a6-47c2-8130-2dfcbcc1c805,2024-08-03,4473.87,16.41,2,3,240.96,Hogar,14
+145,Corliss Borland,Indonesia,Tiyingtali Kelod,68 Talmadge Parkway,2025-02-10,2,7201522c-b81f-4b6d-96d0-55f7a852a247,2024-05-04,6172.51,16.6,4,1,442.94,Hogar,1
+,Lanette Slowan,Indonesia,Pakuwon,7800 Bluestem Parkway,2024-05-17,1,237f964a-bb17-4127-9114-bdee49cd8cd1,2024-07-01,6434.77,7.45,2,3,47.3,Salud,11
+147,Vinson Barfford,China,Siheyuan,51 Independence Junction,2024-12-16,1,5ea4e903-83a1-4429-8ca9-e6c8bc7e5c85,2025-01-31,1832.77,12.75,1,1,390.77,Electrónicos,4
+148,Vic Greenhough,France,Orléans,9250 Oak Valley Alley,2024-10-23,1,719b7d7f-18a2-4d92-bc8b-ec7b7a1530c4,2025-01-20,5545.82,9.84,3,2,148.56,Hogar,14
+149,Maddie Keeler,Portugal,Zibreira,7697 Melby Center,2024-11-27,2,05129eab-6b4e-4b2b-a1e5-49a771757db5,2024-04-26,7147.69,14.95,2,3,417.14,Salud,10
+150,Vittoria Delf,Portugal,Galveias,6772 Arizona Hill,2024-05-29,1,c0c4d5e2-cb33-41f1-9e13-f7bd4e02bf47,2024-05-26,3333.29,12.76,4,1,200.5,Hogar,12
+151,Ulberto Pillifant,China,Mazhonghe,446 Meadow Vale Place,2024-10-27,3,c3cc3693-4953-49a5-9453-870a2948d7d2,2024-09-22,6376.12,18.79,2,2,275.27,Salud,4
+,Martynne Wilstead,Nepal,Besisahar,71 Pleasure Park,2024-05-04,3,a5f70289-7c58-4fbe-af2b-6ade539d9156,2024-07-28,9115.7,16.32,2,3,370.51,Hogar,13
+,Vinny Kollatsch,Philippines,Batan,8272 Schiller Plaza,2024-03-16,3,dd3c3671-353e-47f2-810e-dc42d0ccd06a,2024-08-19,8489.32,7.48,4,2,381.52,Salud,11
+154,Adrien Gilbanks,China,Jidong,03 Utah Drive,2024-11-02,1,f953ae09-b6c6-4fdc-afce-92521901e6dd,2024-06-08,6404.7,18.25,3,2,202.55,Salud,1
+155,Adria Learned,Morocco,Larache,7 Schurz Alley,2024-05-06,3,ba6137a4-0c41-48be-8f7d-009cb50c1c2b,2024-05-15,4319.25,9.59,4,2,350.11,Hogar,2
+156,Eddie Beggio,Philippines,New Agutaya,09002 Maywood Drive,2024-03-02,2,0221bd1f-38e9-41e0-b913-5125cd054dc7,2024-10-27,713.74,7.1,1,3,198.77,Ropa,12
+,Lemar Bartolommeo,France,Vélizy-Villacoublay,430 Transport Terrace,2025-01-28,3,f55d44c2-277a-474e-9791-4622d5b93ef2,2025-01-17,7817.73,19.22,1,1,496.59,Salud,9
+158,Jeramie Pietesch,China,Lantang,7 Butternut Trail,2024-03-11,3,a13f6592-d9ec-4da4-985d-159721cb61e6,2024-03-21,9313.89,16.38,1,3,248.86,Hogar,2
+159,Rikki Gilogly,Czech Republic,Krmelín,94 Old Gate Park,2024-10-30,1,ea363e98-de5a-4bed-a98f-e1b0604ffa13,2025-01-26,4877.29,13.3,3,1,483.24,Ropa,5
+160,Massimiliano Hosier,China,Xiqi,727 Logan Circle,2024-11-22,3,6dd68592-43f2-4e95-9141-f8282e9a9509,2024-12-17,8080.0,5.59,1,2,303.17,Salud,5
+161,Aube Cleminson,Brazil,Cândido Mota,566 Anniversary Trail,2025-01-06,3,35e010e8-2f3d-4826-9c62-6f240fda1fb4,2024-03-20,1494.15,17.92,2,3,187.17,Electrónicos,5
+162,Lorelei Saph,China,Baga Borihe,7 Emmet Avenue,2024-12-26,1,7e494168-03b8-4626-98c8-14b015928740,2024-02-23,6767.26,10.57,1,3,295.18,Hogar,9
+163,Tomasina Baldassi,Armenia,Parravak’ar,2 Waywood Circle,2025-01-20,2,d64f8aa8-e229-42d7-9abb-0ba347de8f3a,2024-10-19,8543.18,8.71,1,1,245.55,Deportes,1
+164,Clarabelle Palatini,Italy,Roma,05 Sunbrook Road,2024-10-07,3,7ce8f28b-70e8-4c22-92f1-b511e9836090,2024-07-18,6233.47,13.04,3,2,473.88,Hogar,13
+,Elisabetta Mico,Philippines,Bicos,25 Manitowish Road,2024-08-19,1,b35a5573-93e3-4a83-846c-bee9c089ba13,2024-05-24,9506.19,12.4,2,3,43.29,Salud,4
+,Sheila Hinnerk,Tajikistan,Gharavŭtí,2 Cascade Terrace,2024-06-09,1,6e463c62-664a-48e8-9450-1227aeecc085,2024-10-26,8060.4,9.31,3,1,9.59,Salud,14
+167,Ruthann Gosland,China,Shidu,365 Raven Way,2024-12-07,1,046cd154-cccf-4642-95b5-27f139ca2416,2025-01-11,4306.32,16.53,1,1,411.69,Ropa,6
+168,Gertruda Skein,Argentina,Monteros,2 Eggendart Pass,2024-11-24,3,f6e26a60-5398-4a36-af12-c39eb1ec28d6,2024-09-09,9919.91,17.98,4,2,372.3,Deportes,5
+169,Carl Hayball,Russia,Vnukovo,4064 Esker Circle,2024-05-02,2,17c96bab-0587-46c5-8e8c-0dd2c939b74a,2024-04-25,797.51,11.36,3,2,282.02,Hogar,11
+170,Kennan Stoeckle,Russia,Kyshtym,0 Bultman Terrace,2024-03-13,3,0ba84e7b-2dd7-4cd2-ab0b-a36afb664724,2024-02-29,6760.93,18.51,4,1,135.65,Deportes,7
+171,Lamont Burgoine,Peru,Cauday,82 Rowland Parkway,2024-07-29,1,eb4e3170-d49d-45b6-8942-30a20105d2a0,2024-04-06,8472.84,5.05,3,1,312.71,Deportes,13
+172,Beverly Cottingham,Philippines,Taytayan,5 Ronald Regan Road,2024-11-26,3,744ba795-531b-41d5-8190-c0f3a3a2d07d,2025-01-07,8697.68,12.58,2,2,120.28,Electrónicos,14
+173,Norrie Wiltshire,Nigeria,Igbor,85 Maryland Lane,2024-04-18,2,2a95049d-07a8-4703-bd73-288eb8045150,2024-10-09,784.82,12.99,1,3,432.18,Salud,5
+,Lucy Maciaszek,Indonesia,Cirangkong,5 Hansons Way,2024-02-28,2,7ed25a32-059b-4a62-b9f0-1f7b87fe4d3d,2024-06-08,8444.73,13.23,4,2,463.13,Electrónicos,5
+175,Lacie Di Antonio,Indonesia,Kalebun,4 Fairview Point,2024-12-04,1,3ed07d1a-921c-45bb-8259-5caba2648508,2024-07-21,6287.86,16.2,1,2,330.94,Electrónicos,12
+176,Ange Tritton,China,Langtou,91 Waxwing Trail,2024-07-01,3,1c335ac1-4cb8-4d48-ab07-bfcd1025a994,2024-06-07,2331.17,6.81,1,2,133.67,Electrónicos,15
+177,Flor Kassman,China,Zhangjiachang,0448 Meadow Vale Park,2025-01-11,1,65bb0e34-4e92-4927-b5f4-280a97bbf6c3,2025-02-15,5255.02,17.64,4,3,407.82,Salud,13
+,Quinlan Hamsson,Poland,Annopol,9092 Ruskin Trail,2024-03-11,2,ec38d583-bfed-4f3e-bfbd-ee0684254097,2024-10-15,7623.23,9.97,4,2,113.81,Salud,7
+,Rubina Ackeroyd,Indonesia,Eci,4 Hagan Parkway,2025-01-23,1,8f5269d1-8cf2-4cb5-887c-ac8ad39e8504,2024-07-21,5390.37,5.06,4,1,208.58,Hogar,6
+,Reggis Isakovic,China,Hualin,25827 Rusk Crossing,2024-04-13,2,75c8d68f-72b2-4a74-8e73-e35081481735,2024-04-30,1747.73,18.07,4,2,336.74,Salud,4
+181,Clemente McGillivrie,Thailand,Kanthararom,169 1st Trail,2024-07-03,2,8e058457-38b9-46fd-bf13-149d69255237,2025-01-06,7221.46,15.85,4,1,56.15,Hogar,5
+182,Brianne Veighey,Canada,Agassiz,83 Grover Center,2024-07-20,1,922089e2-01b1-4358-840c-efffb7afef1b,2024-05-01,7306.76,7.59,4,2,450.72,Salud,11
+183,Rita Vinas,Bosnia and Herzegovina,Bosanski Brod,209 Rigney Avenue,2024-11-10,1,cd8f003f-ce7d-4253-a84c-e456d56afc3f,2024-05-07,2662.77,6.76,3,2,344.78,Hogar,2
+184,Heidi Sara,Suriname,Lelydorp,1 Pond Way,2024-12-01,2,acd8439a-0d5a-42ea-a1e9-398e5d0ff9e9,2024-11-23,5673.47,10.45,4,1,379.0,Ropa,6
+185,Bride Fortun,Czech Republic,Osek nad Bečvou,6 Crescent Oaks Point,2024-11-15,1,d0a3b806-dc1b-48b3-be9e-98e20bb4a797,2024-11-03,1258.34,7.41,3,3,388.88,Salud,10
+186,Happy Orange,Albania,Frakulla e Madhe,7 Red Cloud Way,2025-01-08,1,15d62a06-1ba1-4b85-8e16-e3cb0a4574ae,2025-02-03,3016.21,12.59,2,2,112.24,Ropa,6
+,Nessy Benito,Indonesia,Hauhena,0 Morrow Pass,2024-08-26,2,40d278c7-ca0a-41ca-8f00-92a2b61bf236,2024-12-15,8234.56,15.01,1,3,480.78,Deportes,10
+,Carissa Duigenan,Indonesia,Cigintung,59592 Carpenter Junction,2024-12-19,3,2fbe82b8-00f3-4479-a627-c5c75225175f,2024-05-16,2043.49,14.88,3,3,236.23,Salud,3
+,Jameson Marians,China,Longsha,9456 Hauk Terrace,2024-04-28,2,dd247b5f-818b-4ac0-a81d-52f8d571a0c5,2024-08-29,7750.5,14.46,1,3,103.72,Electrónicos,11
+190,Janella Cordel,Japan,Shiki,7745 Briar Crest Street,2024-08-05,1,4bdcaa8f-7027-4e91-ad78-74c18bf04e29,2024-02-23,234.35,17.74,3,1,276.76,Hogar,15
+,Loraine Askam,Portugal,Cochadas,5138 Wayridge Hill,2024-05-02,1,30b48d44-d52e-45a2-a80c-cbb1f129a9aa,2024-08-04,7401.15,18.36,1,2,235.69,Electrónicos,7
+192,Gary Thormwell,Brazil,São José de Mipibu,0698 Sutteridge Avenue,2024-10-07,3,7b631455-d5b8-4ca2-96ba-6c6c514aebfd,2024-03-16,7759.79,7.39,1,2,234.55,Hogar,5
+193,Elie Ewington,Indonesia,Wongaya Kaja,63 Melvin Court,2024-07-07,3,438be5b3-7791-484a-9318-d19bfd7abb24,2024-09-15,7426.96,11.93,4,2,287.4,Ropa,6
+194,Fey Stoggles,Nigeria,Saki,7 Anthes Way,2024-04-17,3,3186937a-a842-4fc5-b593-994baad3132a,2024-04-21,881.34,14.05,3,3,49.97,Deportes,14
+195,Dasha Kells,China,Yonghe,1497 Kinsman Alley,2024-02-21,3,8c1afdfb-9db8-4704-a088-a1c09ded012b,2024-02-24,1809.56,10.92,3,2,97.06,Electrónicos,1
+196,Audrey Clitheroe,China,Yinglan,67137 Katie Street,2024-12-08,2,66817aa9-699f-472f-9b38-bb35bc935b4a,2024-06-10,2822.88,12.01,1,1,94.06,Ropa,15
+197,Lemmy Jemmison,China,Pingxi,14601 Old Gate Place,2024-08-17,3,ed3caaec-b2e4-4686-8bed-0316e07416e1,2024-04-15,2138.84,13.84,1,3,164.26,Ropa,9
+198,Roderigo Dalley,Sweden,Bollstabruk,3807 Village Avenue,2024-09-11,2,73f90a5c-2ffe-4a3c-a03d-b811ad1bdf21,2024-05-26,2717.63,5.64,2,2,457.54,Ropa,14
+199,Zahara Byrde,China,Baojiadian,3190 Kenwood Terrace,2024-07-23,2,0116aaec-1543-487b-ada1-21793202e49c,2024-09-30,4910.82,5.56,3,1,252.23,Hogar,15
+200,Winthrop Slimon,Poland,Wojcieszków,329 Di Loreto Pass,2024-11-20,3,d3f2b9c9-be8b-468c-a2b0-4f6ae295d3d0,2024-09-20,9883.1,9.11,2,2,95.58,Electrónicos,11
+201,Dmitri Marven,Thailand,Nong Bua,20 Spohn Place,2024-10-19,1,6b5e6047-dcdd-4826-afc8-aed246f92772,2024-03-31,6101.12,17.89,3,2,463.56,Electrónicos,4
+202,Sloane Sydry,Indonesia,Sukamulya,916 Summit Road,2024-07-10,3,1817e81d-04d7-4ed6-9440-ea0c8a05e871,2024-06-05,2315.66,8.74,1,1,199.26,Hogar,13
+203,Gerardo Townrow,China,Hucheng,287 Drewry Road,2024-11-24,2,a9a8d236-29f0-40d4-b6ba-b4457d339ae6,2024-12-05,4623.41,13.46,1,2,49.21,Ropa,13
+204,Tomasine Sprason,United States,Cedar Rapids,4892 Shopko Road,2024-08-12,3,d6adcecf-3de2-4db4-8dee-eb19cfecf7f7,2024-06-06,4994.45,5.32,2,1,263.74,Electrónicos,12
+205,Tabbie Fiddy,Indonesia,Bakunase,4833 Continental Court,2024-04-06,1,dc211b28-3743-4a27-bb62-ddb6886bae2b,2025-01-14,859.45,14.77,2,3,69.24,Ropa,10
+,Cassandry Blazic,Philippines,Aroroy,115 Delladonna Avenue,2024-09-01,1,115e9d3c-4c70-4e76-9a89-313cbaa1dfd1,2024-02-27,911.79,9.01,1,3,450.82,Ropa,11
+207,Danya Corking,France,Tarbes,4348 Gateway Center,2024-07-04,3,7a008435-efa7-4ac0-a151-3fe2eea49a85,2024-04-10,3288.24,13.05,2,2,72.63,Hogar,10
+208,Say Chastelain,Philippines,Tanudan,05292 Mandrake Parkway,2024-02-22,3,8d5a147c-3e30-4232-9c79-d745ca2922a9,2024-09-04,4003.44,18.35,1,3,335.91,Electrónicos,11
+209,Chloris Bourdas,Sweden,Boden,16915 Basil Crossing,2024-12-15,2,c4e1608e-967c-4e34-ba41-0a61c053fa3b,2024-07-09,778.35,17.17,3,3,482.53,Electrónicos,6
+210,Evita Paxton,Greece,Kimméria,61600 Fisk Parkway,2024-09-01,1,620a1394-c145-4fad-96e8-f7ce9aa3dec2,2024-07-21,5801.81,13.45,4,3,253.52,Ropa,4
+211,Willdon Pullan,Croatia,Klana,2428 Nova Pass,2024-03-03,3,450f6a3b-c0e4-404e-b4d3-67870349a4cc,2024-05-26,3039.42,19.65,3,2,375.28,Ropa,8
+212,Ivar Stapylton,Bangladesh,Khulna,949 Rusk Plaza,2024-08-26,3,c67dd36e-e47d-4348-aa68-ea2141b9e02d,2025-01-30,2374.94,9.71,1,1,132.4,Electrónicos,3
+,Jonah Hannah,Germany,Halle,6762 Granby Parkway,2024-03-29,1,4d41bf57-7caa-4db8-b61b-624aacfe5dc5,2024-11-11,6435.57,7.21,3,1,326.32,Deportes,15
+214,Aime Rainbird,Indonesia,Beaung Tengah,9 Londonderry Lane,2024-08-24,2,363fa01c-4c7c-44f7-a760-0a253e1909a2,2024-06-29,7463.34,12.15,1,2,277.6,Electrónicos,9
+215,Davon Janata,China,Ya’erya,0 Spohn Terrace,2024-11-10,3,8676449b-f05e-4b6b-b2b7-12d57229d545,2024-10-23,2804.08,11.24,4,3,23.28,Hogar,11
+216,Tory Goadbie,Morocco,Tabouda,73640 Superior Circle,2024-12-18,1,6d24bb16-d8b7-423f-9746-ee5618a1b3ab,2024-07-28,1705.25,5.04,4,2,317.82,Hogar,6
+217,Vilhelmina Mosdell,Belarus,Vidzy,0 Iowa Court,2024-12-30,3,b7f1e878-8eb9-430c-9f68-359cfa4c1775,2025-02-11,362.33,12.78,3,2,104.19,Hogar,6
+218,Keelby Senett,Jamaica,New Kingston,63 Lawn Point,2024-10-08,2,53cbd776-b0c0-4f33-aab2-0a459c7178b2,2024-11-23,2381.7,8.77,4,3,169.49,Deportes,2
+,Milty Winfrey,Portugal,Calvão,9 Claremont Pass,2024-10-28,3,7f86527a-b9bf-4764-975b-bb55f09afc7b,2024-05-21,2060.65,13.95,2,1,393.02,Ropa,13
+220,Bryant Castri,Philippines,Calomboyan,870 Bashford Place,2024-08-26,1,ab487acd-3905-491a-ae97-25580aa11e38,2024-04-15,7384.91,11.5,2,1,324.14,Hogar,14
+221,Alexander Cronshaw,Latvia,Limbaži,29 Maple Way,2024-08-13,1,25ec8986-0376-4a35-986f-660d8686342f,2024-10-11,4275.01,6.89,4,1,68.86,Deportes,9
+222,Auberta Berendsen,China,Haolibao,85 Thierer Crossing,2025-01-28,3,47314e20-6dce-4e6e-9416-7d3e65fae75a,2024-11-11,2277.94,6.61,4,1,93.78,Deportes,2
+223,Elicia Dudman,Brazil,Colatina,2429 Grayhawk Point,2024-11-24,3,ad150cf3-e147-4a21-8429-69586c2aa36d,2024-08-07,2437.82,18.02,4,3,65.44,Salud,15
+224,Mirella Snoxill,Russia,Inta,94 Gateway Point,2024-10-18,2,5d064fc3-9118-47e0-bc50-27da8ebc05fa,2024-03-22,2467.83,15.97,4,1,167.15,Ropa,14
+225,Alexis Abrahart,Ethiopia,Gimbi,0 Oak Valley Point,2025-01-25,2,1332216c-834c-4f0a-ac28-6f617f0d556f,2024-07-07,3215.7,13.73,1,3,125.61,Hogar,1
+,Glynis Ledbetter,Indonesia,Cimadang,5 Kim Terrace,2024-11-03,1,95dabe54-08bd-4919-8aae-09b7a8dae45c,2024-10-12,1778.46,16.92,3,3,101.47,Ropa,6
+,Loren Loyndon,China,Xijiadian,07842 Oak Circle,2024-06-09,3,94d06a19-6c03-4e3c-a734-c40828bf8478,2024-10-02,626.52,19.76,2,2,362.89,Deportes,12
+228,Rosmunda Maffetti,South Korea,Kwangyang,2342 Twin Pines Terrace,2024-06-11,2,8f94d302-ae3a-4abf-ba3d-5f6460b5a163,2024-10-02,6456.9,12.16,2,2,125.75,Ropa,11
+,Rowen Earry,China,Yongfu,542 Mcbride Hill,2024-11-07,2,301fe94f-d7d3-4069-a115-663565426c3f,2024-11-06,7081.9,19.83,1,1,64.24,Salud,13
+,Freeland Busst,Italy,Laspezia,62708 2nd Crossing,2024-03-01,1,d165858d-55a5-4d25-bacf-40db0f9c6eec,2024-08-21,2751.8,7.09,1,1,478.93,Deportes,1
+231,Orv Woodus,Brazil,Registro,677 Westend Park,2024-04-30,2,f6aa9436-6cbe-459d-8184-7e5919578f71,2024-03-03,1378.6,9.47,1,2,9.67,Deportes,7
+232,Claudie Bloan,Azerbaijan,Maştağa,23 Aberg Plaza,2024-03-28,1,d7313c5a-3edb-45d6-b9ce-f2de71aecd27,2024-08-07,7336.21,10.19,3,2,155.51,Deportes,8
+,Trudy Rennocks,China,Shimen,94945 Mifflin Drive,2025-02-16,3,85c9d488-6f18-4333-9db7-359814c56997,2025-01-16,5121.72,14.8,4,3,88.93,Hogar,2
+,Joachim Ruffy,Indonesia,Bandungan Timur,56790 Pine View Circle,2024-04-26,3,5dfb7118-988c-4305-9db9-054b06dce710,2024-03-17,9086.87,11.66,2,3,224.47,Deportes,15
+235,Loreen Bonson,Philippines,Nato,56 Mcbride Road,2025-02-06,3,50bcc738-4fd9-4671-b2b7-03fe48244836,2024-06-02,1989.75,13.22,3,3,487.29,Hogar,13
+,Arthur Cartmail,China,Henghe,028 Knutson Crossing,2025-02-14,3,06a19bd1-4ff8-41dc-a9ba-c450b64d0b29,2024-09-09,2343.31,9.9,3,2,405.36,Deportes,10
+237,Leoine Birkett,Indonesia,Takokak,6688 Valley Edge Way,2024-02-19,2,ca3afc41-f158-44f8-b63c-402786ec5c51,2024-10-09,2750.88,19.93,4,3,302.54,Ropa,10
+238,Tonie Malden,United States,Austin,379 Lunder Hill,2024-10-16,1,f9d5f752-38a0-45df-be12-f98390a44ab6,2024-05-11,2568.51,15.69,4,2,213.71,Salud,15
+239,Audy Moggan,Poland,Łazy,109 Mayer Plaza,2024-11-28,3,f450778c-cac2-4cf1-8730-2bfa5f0a5228,2024-04-11,6440.37,8.31,3,3,395.24,Salud,10
+240,Nisse Harring,China,Jingyao,669 Bay Alley,2024-11-09,2,e0792840-3729-49ae-b967-257cb2ed7276,2024-05-06,8244.56,16.98,4,3,383.05,Deportes,15
+241,Tamarah Kelwaybamber,Poland,Kozy,70762 Morningstar Alley,2024-07-23,2,9de89370-0c73-4167-9aef-8395ca97c08c,2025-01-04,275.52,12.48,2,2,441.83,Electrónicos,3
+242,Domingo Sate,China,Fuchang,86 Marcy Terrace,2024-04-24,1,d58f2137-7a4b-4fec-af8d-3f02466d4f6a,2024-06-03,2408.59,9.88,3,2,248.76,Hogar,4
+243,Neddie Crick,Cyprus,Pergamos,23336 Brentwood Park,2024-09-15,2,7361b9cc-967e-4bd0-9a67-694a037cf875,2024-12-13,7619.54,9.54,4,2,38.3,Deportes,6
+244,Roy Shippard,Indonesia,Baih,0 Moulton Crossing,2024-06-05,3,f9bb67af-3cda-4815-971f-260403e3dfd3,2024-04-14,4700.08,18.06,3,2,317.35,Deportes,7
+245,Ashlan Peasegod,Portugal,Bairro dos Marinheiros,9 Kennedy Pass,2024-05-27,1,406f597a-b584-4d33-bdcd-90adb11f48f2,2024-08-05,9785.2,15.39,2,2,354.93,Salud,7
+,Iago Marciek,Armenia,Metsamor,24008 Dakota Place,2024-12-17,2,1255cfa8-daa5-4ab1-907c-380003fc1917,2024-11-29,1735.95,17.64,4,3,162.38,Hogar,8
+247,Sollie Ortas,China,Beijiang,9 Rockefeller Alley,2024-12-08,1,a87da049-289f-4d98-aaa9-d75e09a6c26b,2024-07-01,7338.18,15.18,1,3,241.13,Ropa,15
+248,Lorie Deathridge,China,Leicheng,558 Warner Circle,2024-10-17,2,138fa88f-b7b0-4d06-b331-9647be2f785a,2025-01-04,118.27,16.3,2,2,452.67,Deportes,6
+249,Delores Goburn,Kenya,Muhoroni,883 Holy Cross Junction,2024-07-04,2,9b4e5e2a-e65c-47f9-ae4e-b528c02771fc,2024-03-10,9389.19,17.96,4,3,205.13,Ropa,10
+250,Laverne Clausner,Indonesia,Muesanaik,39 4th Road,2025-01-29,1,6d193ea0-9042-4c3a-b9c6-84f3468e9444,2024-07-17,1071.89,11.92,3,2,403.69,Hogar,1
+251,Garvy Mutlow,Israel,Revava,228 Birchwood Place,2024-08-12,2,eba5cf2e-f4a6-46c8-bc73-9ba2e99d80fa,2024-03-16,5335.77,15.22,1,2,256.1,Salud,13
+252,Mandel Errett,United States,Naples,4920 Kinsman Point,2024-09-25,1,fb16c666-257f-47f9-b1ec-30a5c0576553,2024-04-10,9742.66,10.06,1,1,27.48,Hogar,15
+253,Pierrette Tomasoni,Russia,Borok,59 Merchant Way,2024-10-11,2,d207877e-711e-4ed0-931d-8874fc2df8eb,2024-10-18,6949.27,15.74,1,3,351.34,Ropa,11
+254,Gertrudis Windebank,France,Orléans,03 Pepper Wood Lane,2024-10-21,2,f9000cc2-d510-42ab-b42a-b1e1a30b50fe,2024-07-29,2279.92,5.71,4,3,248.54,Deportes,11
+255,Dieter Alpine,Indonesia,Waigete,2166 Fulton Place,2024-09-28,2,9c01f362-eaf3-48e9-9842-43b3346f9a9f,2024-06-07,3660.12,16.02,3,1,214.32,Hogar,13
+256,Justina Sussex,Brazil,Palhoça,343 Calypso Alley,2024-09-18,1,d3088fda-f2d1-4acc-ab4d-bf2fc2567f15,2024-08-19,894.37,18.25,4,2,81.88,Electrónicos,12
+257,Catarina Fateley,Sweden,Lidköping,795 Lake View Place,2024-04-24,3,a6245e33-f44e-4b20-b90e-be6ecca5e3b4,2024-06-16,3493.62,5.19,2,3,333.55,Hogar,13
+258,Gaven Haythorn,Indonesia,Sumberdadi,6213 Bayside Plaza,2024-11-14,2,c1f8c9eb-c02a-43f9-9ef7-281e59ecba4d,2024-03-07,1482.34,12.78,3,2,374.15,Electrónicos,13
+259,Adela Revan,China,Jiexiu,407 Graceland Pass,2024-09-28,1,40561ee6-0085-406c-97ce-356968c77ead,2024-10-31,2635.69,10.47,4,2,25.6,Electrónicos,8
+260,Ulysses Sanpher,China,Xikou,9 Bay Center,2024-11-04,1,81b0ae3b-0f4b-4d21-976e-9f130ae84061,2024-04-20,4418.55,9.71,3,2,142.28,Salud,7
+261,Aila Yakebovitch,China,Hangji,36 Vernon Road,2024-07-30,1,b913c93b-4263-4b08-949e-0ab2a3b83393,2024-09-13,417.03,13.42,4,1,152.07,Ropa,2
+262,Roseann Sturman,China,Huayuan,3401 Fallview Center,2024-03-08,1,cf681af9-5b4a-4fa5-8887-5125d45d13e2,2024-03-15,9861.01,18.49,3,3,109.6,Hogar,8
+263,Ariel Drayton,Russia,Gazimurskiy Zavod,66955 Donald Parkway,2024-12-01,2,f0c560b2-56c3-439b-ac7b-2660c7086af0,2024-07-24,3540.78,17.13,3,1,461.4,Deportes,12
+,Amberly Abramov,Serbia,Kikinda,82659 Darwin Park,2024-11-08,2,4d48d751-7e91-41ea-937f-3c64a0b51438,2024-11-05,4703.8,9.23,4,3,427.73,Salud,4
+265,Sadella Shout,Peru,Encañada,034 Oak Valley Avenue,2025-02-03,3,60c0c5c0-a8a6-45bc-aa02-137a200ca6c4,2024-04-19,5684.34,5.71,2,2,458.11,Salud,11
+,Shurwood McIlroy,Botswana,Manyana,74 Schiller Junction,2024-10-15,3,c1f0db55-cef9-450a-bab6-388ac34f45c8,2024-03-06,6969.34,16.53,4,1,483.77,Deportes,4
+267,Jessamyn Yve,Papua New Guinea,Ambunti,2 Wayridge Avenue,2025-01-24,3,fb7f0108-c33c-41bd-824e-079ec0f7d713,2025-01-17,6083.31,12.61,4,3,96.36,Ropa,9
+268,Faythe Rudall,Indonesia,Satrejan,70498 Maryland Circle,2024-06-09,3,aa66203c-cce1-4d40-9b42-b3391ad1d063,2024-09-03,5008.61,11.45,2,2,38.99,Ropa,3
+269,Gizela Snooks,Nigeria,Mokwa,0 Springview Court,2024-06-03,3,86f89518-a036-4ed3-9625-890a6fd15a6d,2024-12-12,6967.2,15.14,3,2,411.92,Hogar,14
+,Terrill Terzza,Poland,Dąbie,90 Eastlawn Park,2025-02-11,2,ccd09d58-ed7e-44cc-9b4d-a1870e907002,2024-03-07,1872.71,12.47,2,1,144.08,Salud,11
+,Eddy Martyns,France,Périgny,761 Mandrake Trail,2024-05-04,2,0325c9d5-7d2b-424e-85ea-699a615b8aa1,2024-02-21,9482.53,18.52,1,1,52.6,Deportes,10
+272,Juliet Tudgay,United Kingdom,Thorpe,7604 Clemons Hill,2024-05-29,1,bfdb6147-6d9e-4d89-9c74-b23f48918d61,2025-01-06,6323.32,11.73,2,1,493.33,Deportes,8
+273,Myrwyn Joliffe,Japan,Chōfugaoka,16893 Northview Street,2025-02-13,2,76cd6d2a-ffe2-468a-a30f-83b9061aab86,2025-02-13,8151.0,14.7,1,3,159.3,Deportes,2
+274,Marilyn Issacof,Indonesia,Bluri,31 Pepper Wood Junction,2024-09-30,2,25d6fb03-21e6-4376-8fe0-c07626ad171a,2024-09-24,2778.28,5.81,1,2,217.57,Hogar,5
+275,Garrot Drache,Indonesia,Mersam,957 Clemons Crossing,2024-06-14,3,592a605d-2803-48c9-b6a9-7bac3a36087e,2025-01-08,8932.4,16.88,2,3,359.14,Ropa,11
+276,Fraze Tunnick,Indonesia,Rancabugel,3024 Cherokee Alley,2025-01-24,3,2493b330-7d3d-4876-9560-d1b70b7b8670,2024-10-05,6657.05,14.9,3,3,92.59,Hogar,2
+277,Harley Fitkin,China,Wenquan,258 Holy Cross Point,2024-06-15,3,42da17ee-79ce-44da-be38-6e9108207b71,2024-12-05,8545.59,6.13,4,3,19.38,Salud,7
+278,Witty Yanson,Thailand,Prakhon Chai,60 Upham Terrace,2024-09-07,3,3f75fd69-e2e0-41d6-81e1-d63c82209993,2024-03-15,2679.66,11.92,2,1,368.64,Deportes,4
+279,Hobey Lornsen,Syria,Junaynat Raslān,8121 Birchwood Hill,2024-04-20,3,d45eceee-684b-4696-9109-394c1ddc7f15,2025-01-13,2410.47,15.72,2,2,296.03,Deportes,14
+280,Reba Roft,France,Sainte-Geneviève-des-Bois,5252 Lawn Hill,2024-11-19,1,6b8209ec-69a1-4f4b-ab94-a22d8dc05717,2024-06-05,1572.86,18.9,2,3,172.83,Ropa,15
+,Miltie Leport,Poland,Wyśmierzyce,181 Lotheville Way,2024-08-22,2,0b922402-668f-4dea-8f46-ffd607a3c848,2024-12-10,7159.47,8.04,3,1,386.93,Ropa,14
+,Tito Ewan,Panama,El Caño,2 Butternut Trail,2025-01-12,1,004c86b6-9972-4c9c-8652-fc76305ba152,2024-09-01,3801.49,5.89,3,3,277.07,Electrónicos,4
+283,Helenka Maryan,China,Xin’an,40317 Packers Circle,2024-08-23,2,4dd693c6-9b85-4e60-8de2-07c1dba07002,2024-12-19,917.71,19.78,4,3,109.63,Hogar,5
+284,Ari Meekin,Indonesia,Klampok,52374 Eliot Way,2024-04-11,3,ae9707a0-2a32-4066-916e-39ac08f4d946,2024-04-05,6632.99,6.29,3,1,297.35,Electrónicos,1
+285,Gregor Muat,China,Xiaojian,23670 Debra Plaza,2024-03-26,3,d0841db3-2dce-4b74-9b77-4c7a839169f7,2024-06-03,3230.61,7.22,3,3,410.76,Ropa,11
+286,Pat Sinton,Uzbekistan,Sirdaryo,8 Eliot Plaza,2025-01-23,1,0b47a0c1-7af0-4ee4-84ae-0bbf114c95eb,2024-02-21,6056.03,17.94,2,3,13.6,Hogar,9
+287,Torr Kalf,China,Jiudu,95 Myrtle Center,2024-08-06,2,d2a03785-35dc-4166-b02a-6922fd84eab3,2025-01-10,4445.58,15.63,2,2,135.17,Salud,8
+288,Pippy Bate,Brazil,Aquidauana,2826 Schurz Hill,2024-06-01,3,2562c612-4826-4ecc-8e56-4bf0144da2af,2024-08-25,5218.03,17.64,4,1,225.9,Electrónicos,8
+,Dalli Skingle,Thailand,Nikhom Phattana,8354 Prairieview Drive,2024-08-13,1,e94382b1-8d4d-4e7c-bb7f-403c2312644f,2024-06-07,7532.25,8.17,3,2,243.28,Salud,13
+290,Morten Gashion,Belarus,Hlybokaye,62 Bashford Terrace,2024-12-12,1,367b2a91-72c6-4fe7-9b03-54d27f7468d4,2024-10-16,6994.6,11.5,1,3,351.81,Hogar,10
+291,Shermy Backson,Albania,Kokaj,3102 Armistice Plaza,2024-05-06,3,023b6fa2-63ed-4fb2-9901-c14504a90e8c,2024-09-10,3524.07,16.13,1,2,172.0,Ropa,15
+292,Sharleen Spowage,Russia,Tsurib,7784 Roth Parkway,2024-05-24,3,613ba109-44c3-4846-beda-58f87fa6d5e9,2024-04-06,2413.72,14.96,2,2,123.85,Ropa,9
+293,Aurthur Castelluzzi,Indonesia,Kawengan,9098 School Trail,2024-10-01,2,524359b1-70f0-41ec-803e-ceed3ebaddd5,2024-10-21,3415.93,18.56,2,1,71.86,Salud,11
+294,Micky Aucutt,Portugal,Picoto,99867 Helena Avenue,2024-07-01,3,77971d8f-3487-4a8c-a553-4fe3561d0cd0,2024-09-10,8172.88,12.81,2,1,334.25,Salud,11
+,Tallie Kingswoode,Indonesia,Krajan Tambakrejo,8 Nelson Place,2024-03-28,1,2b8a3ee8-8477-454d-8742-173578ce6709,2024-11-01,6675.3,10.96,2,3,23.43,Electrónicos,3
+296,Lindsey Trinder,Denmark,Frederiksberg,4338 Sunbrook Parkway,2025-01-13,2,2a110e55-cff8-45df-adf5-e9beec83675e,2025-01-08,9589.72,18.56,1,1,496.62,Hogar,8
+297,Devi Aldus,Canada,Sutton,69 Schmedeman Parkway,2024-04-13,3,b74063e9-e50f-4a83-a710-e0bcd157cdb8,2024-11-03,5248.03,11.32,2,1,374.74,Hogar,13
+,Emerson Catford,Indonesia,Paringin,86 Old Gate Crossing,2025-01-28,1,9a8aedba-15de-4264-98d5-6238336eb1c0,2024-08-03,6618.98,5.42,1,1,177.1,Ropa,11
+299,Charlena Senechell,Guatemala,San Antonio Ilotenango,58 Reinke Park,2024-05-16,3,9a6dc181-9673-4588-aef6-fb28fa876631,2024-04-22,488.99,15.57,3,2,339.74,Hogar,4
+300,Anderea Godspeede,Chile,Puerto Varas,301 Nobel Road,2024-05-14,3,106a3d87-5df3-406e-bd75-c5423dab67e8,2024-05-06,4803.42,14.62,2,2,76.87,Salud,8
+301,Dave Leggon,China,Diwopu,3446 Jenna Street,2024-09-23,1,e15f833e-a59f-4340-ac1b-2c7f05dac4da,2025-02-01,1853.83,19.57,1,3,254.98,Deportes,10
+,Julie Weatherdon,Colombia,Ciénega,24 Sachtjen Circle,2024-05-16,2,cac3c4bc-68ea-48fd-92d1-59d39a784be0,2024-03-13,3027.4,6.21,1,1,146.26,Ropa,7
+303,Madge Ambler,Indonesia,Dukoh,4091 Emmet Circle,2024-09-04,3,98c42460-f786-432a-8a62-f4578c41cf50,2024-08-07,4992.38,8.59,3,3,376.65,Electrónicos,11
+304,Mattias Diano,Sudan,Karmah an Nuzul,0 Bluejay Lane,2024-07-28,1,bab30d8d-22a9-4020-8b23-46af01c4b7d1,2024-06-24,1924.82,6.51,2,2,371.75,Salud,15
+305,My Strathe,Russia,Dzhalka,087 Stephen Street,2024-11-05,2,45a87d01-8fe3-4b06-8fd9-1348f34e21cc,2024-07-23,3718.09,14.35,3,3,272.65,Hogar,6
+306,Ulrikaumeko Tooley,China,Malianzhuang,73793 Kedzie Court,2024-05-31,3,05c1d486-4152-4117-a5a1-50fe55fcff66,2024-10-01,9411.21,5.54,1,2,448.11,Salud,2
+,Tobe Theurer,Philippines,Lais,6 Monica Lane,2024-11-25,2,63126e00-4f15-459c-976e-66a565f40b27,2024-03-04,2958.69,19.21,1,1,101.12,Hogar,11
+,Clementine Freda,Indonesia,Pasirgaru,59526 Tony Crossing,2024-05-21,2,229022af-2ed4-4478-87e4-6e96b6575bcc,2024-09-26,8130.65,15.98,4,2,315.84,Ropa,4
+309,Abdel Turbill,China,Taohuajiang,29 Vermont Terrace,2025-02-04,2,7fe73185-f6cc-4b4f-bd10-573bbe57f005,2024-06-06,1636.14,19.36,1,2,308.59,Hogar,9
+310,Misty McLaughlan,Macedonia,Желино,1 Kensington Street,2024-07-31,1,34732806-0327-4ee2-9089-6f8f20a8aaae,2024-03-08,7864.86,8.96,3,3,177.43,Hogar,11
+311,Cobby Norkett,Peru,San Pablo,72 Mitchell Junction,2024-04-28,1,cc262d16-a5db-45be-a81b-44994d981de2,2024-03-05,5300.26,12.35,3,1,204.76,Hogar,11
+312,Alastair Motton,Poland,Regnów,627 Kipling Terrace,2024-03-11,3,d627ef60-c881-4dc3-8d61-9503ad3dc8fd,2025-01-05,330.18,8.53,2,3,391.03,Hogar,3
+313,Cami Chataignier,Nicaragua,San Rafael del Sur,06 Division Trail,2024-10-15,3,3f96d283-c2b0-478c-8e62-e86ffc4205e4,2024-12-28,7050.33,11.75,2,3,390.69,Salud,12
+314,Stephanus McGhie,China,Hong’an,2 Helena Terrace,2024-02-28,1,414e91e4-6ef7-47f1-b762-47ed92eb1fcf,2025-02-13,7276.09,10.73,2,2,271.65,Ropa,10
+315,Lewes Laval,Mauritius,Fond du Sac,79 Florence Street,2024-11-02,1,f099b32b-b851-4922-9a4d-57308a4c773c,2024-09-07,9958.79,6.24,2,3,239.44,Salud,12
+316,Retha Jakoubek,Malaysia,Ipoh,091 Gateway Point,2024-11-27,1,42b3e620-203c-411d-84d1-2b2c69598a33,2025-01-07,8048.75,18.07,4,1,460.03,Salud,13
+317,Merrel Gyenes,China,Qiancang,144 Summer Ridge Avenue,2024-07-30,3,71d0172f-3ac0-4f1b-b91d-f7d842cd253b,2024-07-05,8056.96,12.27,4,3,241.1,Ropa,15
+,Antonina Linskey,Israel,Ḥurfeish,04621 Corben Hill,2024-04-19,2,3164d951-4af9-4677-a5ff-03fee3c89d05,2024-04-24,4583.36,17.19,3,3,338.1,Ropa,2
+319,Beltran Southers,Armenia,Aygestan,547 Forster Avenue,2024-12-20,1,85578aa6-3a25-4929-aca0-65ba1d2df8db,2024-09-29,8618.76,13.81,2,3,348.53,Electrónicos,4
+320,Sandy Batiste,China,Laixi,781 Sloan Park,2024-02-25,3,ce1b7750-6692-45a8-951a-3b3acf416af2,2024-08-09,6233.9,12.06,1,1,188.09,Salud,13
+321,Celisse Wadeling,Honduras,La Sabana,621 Vidon Terrace,2024-08-20,2,cf95fc24-6bed-46e5-a38d-fa27d97d28b2,2025-02-03,5243.47,7.6,2,2,356.78,Hogar,13
+322,Sholom Shinefield,Tanzania,Ngerengere,08 Caliangt Junction,2024-11-22,1,64c618cf-d0bd-41f7-bd7f-f09dcabe933e,2024-03-21,8804.79,12.98,2,2,350.3,Electrónicos,5
+323,Chickie Wyson,Philippines,Balete,70752 Buhler Alley,2024-06-18,3,1c48ca4a-87be-477b-9ead-202b0cbc3018,2024-12-03,6974.93,7.51,1,2,408.02,Salud,14
+324,Lin Rigts,Indonesia,Bengras,42193 Elgar Terrace,2024-12-20,3,80a5b29f-c6f3-4b46-a2a5-ba7bea1509e1,2024-12-15,602.12,13.47,3,3,320.89,Ropa,6
+325,Claudette Pettendrich,United States,Nashville,791 Loomis Way,2024-05-10,1,e0903c01-d9fb-4aa6-b539-bd38441ea971,2024-09-18,8495.32,10.84,3,1,310.45,Deportes,8
+,Gerri Rising,China,Xinxi,089 Moose Park,2024-05-17,3,bd10c42e-73dd-4d5f-b215-6c9ad18915a0,2024-03-28,8801.85,18.32,1,2,204.2,Ropa,7
+,Demetrius Le Galle,Comoros,Vouani,10 Paget Alley,2024-02-21,2,220fe646-b09a-4607-b103-c481ce692227,2024-11-12,6350.92,10.4,2,1,26.17,Ropa,6
+328,Abdul Pell,Japan,Numazu,70414 Anderson Park,2024-11-08,3,b467a23a-606f-4c90-a46b-08254dc5f6be,2024-07-08,7990.83,19.61,1,2,416.25,Electrónicos,1
+,Cointon Gommery,Indonesia,Timbulsari,11628 Kingsford Road,2024-04-10,1,7a931869-ad36-488b-9dd3-d984410129fb,2025-01-18,1734.38,16.09,2,3,86.81,Electrónicos,11
+330,Mariya Hickinbottom,Philippines,Santa Cruz,418 International Junction,2024-08-08,1,7c476aad-7c80-4bb4-bc42-a44185a75710,2024-03-16,1503.48,13.99,4,1,420.85,Ropa,13
+331,Sherline Docharty,Tunisia,Bi’r al Ḩufayy,917 Harper Court,2024-05-17,3,cd4209fd-f497-4497-842e-6c46e1545e0e,2025-01-24,557.48,10.04,4,2,357.01,Salud,10
+332,Jonathon Peddel,Czech Republic,Moravský Písek,4856 American Ash Parkway,2024-10-07,1,5731e603-e5e2-4c90-8936-164de224ec04,2024-06-28,4154.09,7.95,4,3,306.94,Deportes,12
+333,Danie Lesslie,Georgia,Sighnaghi,38 Magdeline Place,2024-12-01,3,b40fdde2-c78c-4947-9193-d44faad54661,2024-05-12,3413.97,10.07,1,3,230.76,Ropa,3
+334,Nettie Muckle,Philippines,Cabatuan,9 Grim Alley,2024-03-26,2,80e15117-9469-43ac-ac9f-5f7ca1947410,2024-02-19,6595.31,10.83,1,2,475.87,Deportes,10
+335,Yvette McCooke,Brazil,José de Freitas,553 Roth Plaza,2024-06-12,2,0d35507d-9327-4574-a42f-987320be3703,2024-04-24,7514.09,13.13,3,1,299.06,Ropa,2
+336,Rolfe Quinn,Ukraine,Karolino-Buhaz,16 Birchwood Parkway,2024-11-22,3,ce9e436c-777b-4a23-997a-e652af4c77d8,2024-07-19,1318.88,11.15,4,1,384.1,Ropa,12
+,Gretna Roddick,Netherlands,Amersfoort,49610 Waywood Place,2024-02-20,1,4ec7fdb9-fe1d-4dee-930a-6b55a40f25ba,2024-04-03,3615.84,9.3,3,3,339.4,Deportes,10
+,Patrick Bagnal,France,Villejuif,689 Melody Street,2024-03-24,3,9eecf144-65b8-4f1a-a6c4-141c784d29c7,2024-05-28,4545.58,10.4,3,1,249.94,Deportes,14
+339,Clarita Surcombe,China,Sanzhou,9 Surrey Terrace,2024-05-16,3,2c9ef0ef-d10c-4871-9214-5a65b46a60f5,2024-07-23,200.55,7.17,2,1,312.6,Deportes,1
+340,Jessi Spandley,Brazil,Veranópolis,74 Mifflin Point,2024-09-06,1,baddf87b-be9a-486f-9093-5320465a6b61,2024-11-23,7180.08,15.97,3,1,434.69,Deportes,11
+,Vito Mendus,Chad,Bardaï,6441 John Wall Pass,2024-12-29,2,d2fde0ea-a9fa-4406-97b1-9b190467f5d1,2024-05-25,6284.02,13.87,3,3,223.13,Salud,10
+342,Desmond Killick,China,Wufeng,32230 Village Plaza,2024-11-15,1,9eb78f85-3752-4189-bb7f-f57c128e4948,2024-04-08,9693.25,9.79,1,3,302.0,Deportes,9
+343,Drona Bush,Ireland,Clondalkin,660 Fairview Point,2025-02-15,2,2235bb6c-96b2-495b-87ee-b382f771e81f,2024-10-26,5699.78,17.98,3,1,189.12,Hogar,10
+344,Toddie Siege,Brazil,Franco da Rocha,58 Mesta Parkway,2024-12-30,3,e6d968a8-00b1-4511-a9fd-69d28f931d55,2024-11-05,6037.34,16.64,1,1,341.27,Salud,12
+345,Harriette June,Brazil,Timon,4 Pepper Wood Place,2024-05-04,1,4138672e-9bb4-4b39-9017-2308450b0bc9,2024-03-03,2409.93,12.42,2,1,73.2,Salud,14
+346,Marius Dedham,Portugal,São Bento,7725 Menomonie Junction,2024-06-07,3,21fea14c-22c3-4794-947e-9c3d8576ae4c,2024-07-12,6412.45,14.16,1,1,312.44,Electrónicos,15
+347,Francisco McBean,Ukraine,Kuznetsovs’k,178 Morning Pass,2024-10-02,1,81745396-30f8-4ef0-b641-f8dd734e2fda,2025-01-14,2864.16,9.57,3,2,478.71,Salud,10
+,Karola Peegrem,Syria,Tartouss,87 1st Center,2024-11-29,2,4eee3d6c-63cc-4087-9607-b469c95ce3a8,2024-10-01,8106.46,13.41,1,2,489.97,Salud,14
+349,Marlene Druett,China,Wanghu,84 Cardinal Place,2024-11-13,1,2a4b674a-4681-4e7e-a5bb-e088c4965776,2024-05-13,9710.72,18.58,3,2,376.28,Ropa,6
+350,Petronilla Burnyate,Canada,Gibsons,5352 Fair Oaks Street,2024-02-20,3,28eb2711-4681-4d21-b1ed-1dfed783873d,2024-08-22,6808.24,19.74,1,3,84.5,Hogar,3
+351,Marilee Lamburn,Guatemala,Santa María Ixhuatán,5 Summer Ridge Point,2024-07-16,1,3468225d-bd6c-4923-b32e-7014275ed5bf,2024-06-04,3057.97,9.6,3,3,494.85,Deportes,6
+352,Agneta Bettanay,Thailand,Phetchaburi,9 Mitchell Street,2024-12-11,1,253da2f9-b7a1-4894-acfb-ca0fbfac48ed,2024-11-13,2099.22,14.22,4,1,301.81,Hogar,14
+353,Alvinia Stroobant,Indonesia,Cinangsih Satu,12 Monterey Hill,2024-09-21,2,34d83ed7-836d-4638-a607-3709648231f2,2024-04-05,4586.14,13.98,3,3,55.95,Salud,11
+354,Vivi Sobczak,Sweden,Tyresö,5 Granby Terrace,2024-07-17,1,1fa6deae-8b46-45fd-aae6-d6bec5c874ee,2024-06-25,1707.98,8.04,4,2,125.8,Deportes,5
+355,Misty Frowd,United States,Amarillo,583 Loeprich Place,2024-11-20,2,8b260b72-3d8a-4998-b19f-99c5a867270b,2024-05-01,2816.21,10.6,4,1,408.74,Hogar,10
+356,Lambert Meadus,Russia,Boksitogorsk,0 Carberry Terrace,2024-12-16,3,125d2a8e-6ac3-4b6d-b998-dc10c7c4a04b,2024-02-18,3585.01,13.91,2,3,323.59,Salud,11
+,Marylinda Dubois,Indonesia,Puncakwangi,286 Del Sol Crossing,2024-03-14,1,16e71f0a-817a-46a6-ad26-e4f88d830427,2024-12-13,2276.15,14.99,2,3,370.89,Ropa,12
+358,Giorgio Jewel,China,Gaocang,713 Dawn Alley,2024-11-05,3,dfdaeb51-c8f4-4427-8905-74e361bb308a,2024-11-15,8321.24,5.74,3,2,439.79,Salud,10
+359,Gabriella Strover,Sri Lanka,Polonnaruwa,9 Havey Junction,2024-06-03,2,854b0f97-1997-488e-a9dc-c86f71fbb134,2024-04-16,6729.49,11.22,2,3,7.4,Electrónicos,13
+,Kirbee Attridge,France,Aubagne,876 Bellgrove Pass,2024-09-17,3,d1e2c4c0-884c-487c-8e57-eeb1af7e9873,2024-12-14,913.42,10.23,3,1,353.33,Electrónicos,10
+361,Bella Pallent,Finland,Jämsänkoski,16 Sage Crossing,2024-06-10,3,49ff934e-6cdd-46e0-b4ff-9b0e8b287581,2025-02-06,6446.84,17.17,3,1,99.19,Electrónicos,9
+362,Sarina Grindle,Czech Republic,Nýdek,9 Bayside Court,2024-06-02,2,a060f78e-05d1-41c5-be99-7b7b59504626,2025-02-13,2512.41,11.27,4,2,287.4,Salud,15
+,Abagail Clint,Croatia,Vodnjan,119 Mifflin Hill,2024-11-11,3,1c50996b-9995-4f18-8a5f-c08c334ff1bb,2024-08-14,4291.78,5.19,3,2,92.32,Hogar,11
+364,Kaela Tzarkov,Philippines,Guinobatan,8229 Dunning Terrace,2024-05-27,1,46a09581-904c-4e69-bb9d-f64345f4c31f,2024-11-05,250.47,15.39,2,3,150.48,Deportes,11
+365,Angelina Lindberg,Philippines,Tagapul-an,7 Saint Paul Drive,2024-05-22,3,e7ff9a5a-ff35-48bc-ab9f-a2a2c568dc12,2024-09-10,5148.09,10.97,3,1,109.89,Hogar,3
+366,Gretna Insley,Malaysia,Kuala Lumpur,8648 Scoville Lane,2024-10-07,3,5a7cd4ce-7ba7-4b16-acdc-0e054187fd6d,2024-08-08,1482.31,16.67,1,2,143.04,Salud,2
+,Lani Broinlich,France,Charleville-Mézières,98 Delladonna Parkway,2024-11-14,1,40233866-8135-42e8-af34-21f501d08e5a,2024-10-20,9511.49,9.21,3,1,95.26,Ropa,1
+368,Nerte Arnholdt,Peru,Conchucos,51775 Lighthouse Bay Pass,2024-09-16,1,9a0ee5ec-45d5-4392-9d8e-6c0f9ef90c99,2024-07-16,3674.01,5.12,3,2,139.1,Salud,8
+369,Charil Kirkhouse,Honduras,San Francisco de Coray,5140 Muir Avenue,2024-08-27,2,f70e864d-c3b2-4043-997b-de5a1e00ba2b,2024-06-03,2638.8,7.77,4,3,1.7,Salud,3
+,Guthry Rysom,South Africa,Bethlehem,028 Green Junction,2024-07-02,3,9650a6a6-fcd3-4729-82d9-1fac966e6e14,2024-08-14,4544.17,6.6,2,3,440.6,Deportes,14
+,Innis Gartell,Ethiopia,Werota,6123 Vidon Plaza,2024-08-31,1,98cbf5ae-a69d-48bb-9645-e4b247690ab9,2024-10-07,3376.54,9.85,2,3,398.78,Deportes,9
+372,Reider Dominici,Philippines,Santa Fe,5 Del Sol Pass,2024-07-21,2,7d43a848-556f-42de-8107-09ca0b8d7ea2,2024-05-04,1413.88,6.47,3,2,317.56,Ropa,6
+,Dorree Redmond,Indonesia,Sidareja,71675 Green Ridge Road,2024-05-31,3,a284a6ee-a8fc-4d41-92f2-5b13a7d0ae98,2024-05-05,6258.16,16.14,4,1,304.88,Hogar,9
+374,Tory Borer,Russia,Stanovoye,51 Novick Street,2024-12-31,2,8c4d4fed-9a98-43ba-a645-da26dbe12b88,2024-08-06,7385.65,17.09,1,2,458.37,Salud,4
+375,Corabel MacKaile,Poland,Szamotuły,9840 Fallview Crossing,2024-05-28,2,808481c6-7766-4bfe-b320-932786ac4a58,2024-02-29,3205.74,10.77,1,2,291.08,Ropa,1
+376,Darla Kasman,Colombia,Los Patios,9633 Independence Junction,2024-07-29,2,1ccf2074-9c15-4be9-b6d7-df50d0591f57,2024-08-12,1112.41,10.13,1,3,157.11,Deportes,9
+377,Rosalyn Schulkins,Greece,Vokhaïkó,8 Stuart Point,2024-10-26,2,50f3d418-bbbd-4824-a4b6-f9d2bfac1303,2024-05-25,4616.01,10.81,1,2,231.7,Electrónicos,12
+,Baudoin Jinks,Brazil,Parnaíba,8 Norway Maple Street,2025-01-20,2,a3d7076f-e0b7-44c9-9d10-da5b582ae545,2024-12-04,7657.15,5.95,3,3,385.48,Deportes,4
+379,Evaleen Cockarill,Philippines,Liwan,9 Division Way,2024-12-26,2,2b6e86f0-863f-4fba-a814-d49408922a51,2024-09-08,5950.31,13.35,4,2,39.69,Electrónicos,9
+,Langsdon Ambroisin,Colombia,San Carlos,1 Utah Hill,2024-09-28,2,7615550c-eb2e-4e50-ab03-9aa093cf40db,2024-05-08,8742.75,6.87,2,1,225.81,Hogar,4
+,Liam Sauter,Poland,Nidek,8184 West Circle,2024-07-13,2,3dad693c-6b93-4434-b40d-c663da48558d,2024-03-28,3860.71,8.56,4,1,462.55,Salud,8
+382,Alexina Jaxon,Denmark,København,17 Randy Center,2024-07-25,3,1f0c7ce1-80b4-4572-a77b-889d1a939ced,2024-07-21,826.26,11.0,3,1,307.66,Hogar,11
+383,Rufe Balwin,Vietnam,Sơn Tịnh,5306 Glendale Drive,2024-10-02,2,8a83a235-bcc2-475c-b6b8-32a9070e1850,2024-07-19,2375.15,5.28,2,1,456.77,Deportes,5
+384,Reinaldos Giddens,Russia,Novokhovrino,439 Karstens Drive,2025-02-11,3,b5c0fe96-138e-42bd-aad8-d8476b6da2e3,2024-09-13,9441.72,9.77,3,3,74.89,Deportes,15
+,Lovell Pioch,Poland,Oleszyce,496 Eagle Crest Junction,2024-07-01,3,9729c1a9-f632-41f1-94bc-20a715b6ce7e,2024-10-09,1125.77,7.38,1,2,220.38,Hogar,11
+,Jilly Rann,Vietnam,Thành Phố Lạng Sơn,84 Oak Valley Point,2024-07-16,2,aa01360f-d0d1-4c6b-9b49-21bb0c7886be,2024-04-13,4550.46,6.85,1,2,19.62,Electrónicos,9
+387,Leanna Rudinger,Niger,Tchintabaraden,25 Mayer Street,2025-02-05,1,218c5306-4e78-4f34-b58b-d036bcc0b374,2024-11-09,2214.63,9.68,1,2,32.82,Electrónicos,11
+388,Thane Fishe,Ukraine,Ropcha,048 Bashford Park,2025-02-03,3,1240ee89-2733-465a-9ff3-3442fe8b1d02,2024-07-26,802.7,16.86,1,3,41.92,Ropa,13
+389,Virgil Lineen,Czech Republic,Dubá,8863 Prairie Rose Center,2024-03-27,2,632c64a7-d182-4261-aac9-96a89b2d06c7,2024-07-20,3128.47,19.88,4,3,355.99,Salud,6
+390,Hettie Pyffe,China,Jukui,0 Prairieview Terrace,2024-03-08,1,a92a9302-02cd-4839-9b0a-04844cfd1dcc,2025-02-12,1975.29,19.17,1,1,54.19,Ropa,13
+,Merrel Trevett,Netherlands,Heerlen,9595 Hallows Court,2024-03-25,3,93cd94ed-146b-454f-b872-16ffa3a513d2,2024-04-29,4780.76,13.79,2,3,55.95,Deportes,12
+392,Sheilah Thornhill,Cyprus,Mosfilotí,56625 Anderson Center,2024-10-10,1,93177ea9-7b96-4fb5-a0d1-c761d7e1b7d8,2024-07-21,2736.05,14.19,4,2,428.88,Electrónicos,10
+393,Jillian Ludlom,Poland,Rybie,88025 Monument Center,2024-06-09,2,3f7b50fb-a4b9-44da-a6d6-18a6e35ca551,2025-01-25,2833.55,8.69,2,2,485.49,Electrónicos,6
+394,Miguelita Towlson,Indonesia,Bijeli,99358 Banding Plaza,2024-04-29,3,2aff7625-bade-4cbb-8ad1-b489351dd86d,2024-09-17,3385.52,19.15,4,2,231.63,Deportes,12
+395,Corry Middlemist,Pakistan,Minchinābād,875 Loomis Road,2024-07-10,3,4e4d2dd3-04a0-497f-bdb2-213ce3770745,2024-09-17,4468.83,14.2,4,1,225.02,Deportes,15
+396,Joaquin Imlock,Indonesia,Kebonan,29 Colorado Center,2024-07-24,2,09e44b2e-63b3-42be-bd5d-928d55dee926,2024-06-27,4861.13,18.48,1,3,138.48,Electrónicos,9
+,Brinn Skunes,Iran,Gonābād,71041 Maple Plaza,2024-06-18,3,c10818ef-3512-477b-bddd-c1d4e9cffa3d,2024-12-07,2517.69,16.91,3,3,251.34,Hogar,9
+398,Steven Hammerstone,China,Daping,4 Kipling Place,2024-06-26,3,72a67273-1d1d-456f-b9db-a05c08bcc3b7,2024-10-31,4133.93,5.33,3,1,235.38,Deportes,1
+399,Mignon Ripsher,Indonesia,Banjar Paangkelod,56 Sycamore Junction,2024-05-24,1,4a3219d1-bd62-44fe-bf9a-7cb761a2dfe1,2024-06-14,5222.74,7.83,1,3,124.31,Electrónicos,7
+400,Kim Kinningley,Chad,Faya-Largeau,688 Sunfield Trail,2025-02-07,1,13f49e1e-cd21-41e1-a211-4b01cfea3084,2024-04-03,2037.53,10.81,3,3,454.14,Salud,12
+401,Pennie Olley,Dominican Republic,La Agustina,6 Oxford Plaza,2024-10-18,2,7c4145ab-0aec-47ce-8f74-7c2eb14918bc,2025-02-03,5778.54,12.53,1,2,117.09,Electrónicos,4
+,Cass Bricksey,United States,Newark,4704 Homewood Terrace,2024-12-29,1,21827c16-eb38-414c-ab3a-c543a28aca33,2024-12-15,8200.52,12.09,1,2,47.37,Electrónicos,15
+,Sadye Sherer,China,Loufan,86488 Kedzie Avenue,2024-03-20,1,5d16d415-aeeb-4506-8fbf-3a2d6012e9a5,2024-05-03,5475.84,19.82,2,3,487.46,Hogar,10
+404,Lyon Lamberth,United States,Memphis,68 Pawling Pass,2024-06-17,3,9eb79d78-d852-4164-aa3a-4110f46742d6,2024-07-10,6024.59,8.12,3,3,194.74,Deportes,5
+405,Marcelline Perigo,Uzbekistan,Shahrisabz Shahri,17615 Knutson Plaza,2024-09-27,2,7f933370-1555-4ed3-8977-befa3471eed5,2024-04-22,2239.86,7.59,2,1,477.1,Salud,11
+406,Hansiain Casterton,Peru,Sojo,2640 Bellgrove Court,2024-05-30,1,26d0d899-a2fc-4e38-b772-22875da3f648,2024-05-11,5253.65,10.35,4,1,12.29,Deportes,15
+,Freddy Fevers,Czech Republic,Ledenice,46 Hermina Drive,2025-01-15,2,ae4d6847-832d-436a-aac6-142da4c23405,2024-12-24,6142.15,15.68,4,3,52.25,Ropa,14
+408,Isobel Callear,Panama,Cerro Punta,0011 Old Gate Way,2024-03-06,2,1e41bb63-a0ed-4395-994e-d616f50b904f,2024-04-08,9676.17,8.72,4,1,261.53,Deportes,8
+409,Palm Kitchen,Canada,Bowen Island,4 Ludington Crossing,2024-04-02,2,4c210d5b-6ce3-4c41-a867-a60193d72ddd,2025-02-10,9523.5,14.6,2,1,206.55,Electrónicos,13
+410,Arleyne Waeland,Czech Republic,Stochov,93621 Cambridge Hill,2025-01-20,2,7bc97e2f-bdf8-4c43-b839-3c38ead976f1,2024-06-29,5131.03,19.38,4,1,460.48,Hogar,2
+411,Celestyna Probert,United States,Newark,2 Blaine Alley,2024-12-08,1,b7318cb2-6187-4ba9-aaee-7981c315d5fa,2024-04-07,4349.31,17.04,3,3,349.8,Salud,10
+,Sorcha Klaaasen,Slovenia,Pesnica pri Mariboru,5 Wayridge Lane,2024-12-09,2,997ca377-8b8f-4042-97dd-1108122c6a49,2024-12-03,6154.57,8.08,4,2,451.94,Ropa,10
+,Rainer Indge,China,Lianglin,6 American Ash Road,2024-05-11,1,dc1170da-32fe-4f06-8802-3de6102638b9,2024-03-01,9371.03,17.9,1,3,365.65,Deportes,14
+414,Dody Luesley,Vietnam,Đưc Trọng,2 Troy Pass,2024-11-12,3,2bff9bb4-9597-4adb-9b3e-f37f6046fc0f,2025-02-11,348.22,5.76,2,3,307.38,Deportes,15
+415,Junina Turbitt,Venezuela,Sinamaica,631 Paget Place,2024-09-10,3,8df19c27-50f0-4947-b309-1d2873abb3a9,2024-05-23,6377.17,6.69,4,2,437.5,Deportes,2
+416,Northrop Bunyard,Portugal,Quintã,9 Eagle Crest Junction,2024-12-31,1,2cf53096-823a-4790-93c4-7fc251cff2ab,2024-08-24,6959.76,8.52,3,2,265.38,Electrónicos,7
+417,Brucie Creer,United States,Omaha,09803 Killdeer Parkway,2024-07-11,2,f1f1fe06-fc25-4fea-9937-f9f4c6a95ba1,2024-10-16,6199.63,5.56,3,3,495.15,Hogar,6
+418,Adela Tate,Morocco,Abadou,15027 Division Point,2024-11-15,2,b0b14cf2-9ea6-4228-8f27-288a3d08cfee,2024-08-09,4562.68,11.03,4,1,138.6,Electrónicos,10
+,Stu Durrad,Morocco,Martil,32 Schurz Road,2024-10-20,1,e9cb6f95-64aa-4a92-8888-f0d0703c12fa,2024-05-11,8310.29,11.8,2,2,197.57,Salud,9
+420,Heath Girodias,Poland,Tuchów,37803 Gerald Terrace,2024-04-21,3,a45ff62d-953f-4ff3-a32f-71facea73f19,2024-03-20,2139.87,12.74,1,3,402.68,Salud,12
+421,Van Hansbury,Ukraine,Rodatychi,92 Kennedy Junction,2024-11-11,2,991902ce-74db-4de4-89f1-d30742699fb3,2024-08-28,8896.4,7.05,2,3,469.56,Hogar,12
+422,Aurelie Samett,China,Jinluo,24 Northland Drive,2024-03-12,2,37812811-8c28-49e2-b8b6-48a8ea5bdc18,2024-06-28,8992.41,6.85,3,3,101.65,Electrónicos,9
+,Catlaina Goslin,China,Yongjiang,2 Arrowood Point,2024-02-21,1,44045fbf-fd66-4774-a28a-47ff3435f370,2024-04-28,8670.86,6.8,3,1,174.91,Salud,7
+424,Cliff Skeldon,Ukraine,Chornomors’ke,551 Sutteridge Street,2024-07-19,1,1e74fa3c-fcd8-4cc4-bb98-6f8a5a824a88,2024-07-05,5068.88,12.46,2,1,411.14,Salud,14
+425,Fredia Gerding,Japan,Dazaifu,00901 Lillian Drive,2024-04-07,2,b4455057-28b4-4b3a-b8e3-ef684a50ee2e,2024-12-03,4323.85,18.33,3,2,405.91,Electrónicos,11
+426,Zia Cobello,China,Beitan,9691 Calypso Point,2024-05-08,1,47d9b9bd-85b5-4502-9bfd-ce34fe1f2325,2025-01-24,1296.04,8.71,2,3,283.35,Hogar,2
+427,Jenna Studholme,Yemen,Sāh,1 Manley Alley,2024-08-28,1,2a9a47bb-cf88-45cb-92c6-18df2bad5489,2024-10-03,8157.81,8.27,1,1,258.82,Hogar,13
+428,Monro Late,United States,Seattle,96787 Pepper Wood Center,2024-11-18,1,8e7473d4-da35-45b9-a7cb-a612533cb3a3,2024-09-08,2030.11,18.24,4,1,427.78,Ropa,3
+,Beltran Readhead,China,Jianxincun,694 Brown Avenue,2024-03-10,2,089db6e2-0f20-49d6-a782-e06b440285d1,2024-07-20,6086.61,6.74,3,1,52.85,Electrónicos,11
+,Krysta Lashford,Afghanistan,Sangar Sarāy,7 Hoepker Parkway,2024-07-17,3,786e9c44-dbed-47b2-a937-df3d3b90b958,2024-04-02,6681.31,14.18,1,1,308.49,Ropa,2
+,Enrica Bogey,China,Jielin,991 Ridgeview Alley,2024-10-16,3,78dafbb9-a5f2-4b77-92fe-89c6b115e8bf,2025-01-30,1573.52,5.02,1,1,321.54,Electrónicos,13
+432,Henry Chaffyn,Lebanon,Baalbek,2342 Del Sol Junction,2024-04-15,1,bf896cd6-127b-409b-86d2-7696e260b16a,2024-12-28,3712.85,14.99,1,2,77.36,Electrónicos,5
+,Aleece Prott,Bolivia,Colomi,17 Charing Cross Junction,2024-05-25,2,cf762491-5059-4a4a-89ac-f7f900d17f4b,2024-10-27,4969.59,13.38,3,1,121.29,Electrónicos,11
+,Mabel Jordi,Thailand,Ta Phraya,0133 Packers Pass,2024-08-31,3,232185fa-50d3-462f-903d-4290611986f2,2024-03-17,8509.39,19.58,3,2,136.32,Ropa,8
+435,Cecile Witcherley,Indonesia,Bonak,04744 Veith Parkway,2024-03-27,3,70bdaf55-9389-4aa6-8959-0eebd375844d,2025-01-10,2383.98,10.07,1,1,196.62,Ropa,15
+436,Zack McGeever,Indonesia,Awar-awar,36 Orin Road,2024-07-20,2,0bc27140-b240-4174-aa61-b3f7c6f1f83c,2024-08-30,2788.33,13.41,3,3,177.95,Electrónicos,7
+437,Burr Elcoat,Portugal,Lameiras,33 Sunbrook Hill,2024-03-15,2,2df890e5-e6ae-4c8a-bf6d-d9e31f3f0f35,2024-12-05,6571.59,17.15,4,3,226.08,Hogar,6
+,Johannah Darmody,Indonesia,Krajan Sale,02 Lerdahl Court,2024-06-08,2,ffb8858c-a33b-4c40-85a0-d4adfb616e0e,2024-02-24,8041.73,19.41,2,1,24.03,Ropa,10
+,Lind Hughlock,China,Luoshan,873 Maryland Park,2024-04-02,1,ce750ef0-c265-4802-bb0c-fd1bc88964d3,2025-02-02,9310.57,10.07,2,3,490.2,Ropa,2
+,Monte Ferronel,Indonesia,Losari,199 Eastlawn Terrace,2024-11-05,1,d3db57b3-3b31-4f56-b025-dbe3b66177f3,2024-06-04,8315.83,7.62,1,1,457.28,Ropa,4
+441,Lorin Wheadon,Ukraine,Zdolbuniv,4308 Northview Road,2024-03-21,2,3554d4a6-90e0-434b-b195-f1012fe1dab7,2024-09-01,7911.06,17.42,3,1,365.21,Electrónicos,8
+442,Fan Ellum,Indonesia,Nggesa,099 Rigney Junction,2024-04-20,2,1e447a5c-3001-46c2-bc88-fe4926ed9a48,2024-12-27,4971.54,16.2,3,3,279.37,Hogar,12
+443,Stacee Ipgrave,Zambia,Chambishi,30 Hayes Terrace,2024-03-28,3,bc2dc8f5-d9f1-4ffa-8ef9-76d1ebd8030b,2024-09-12,5794.79,6.87,1,3,219.04,Salud,4
+444,Gerick McMillan,Canada,Banff,2960 Scott Lane,2024-03-02,2,60c4b906-59a7-44e5-8345-23182c8e21b4,2024-05-11,4542.62,11.03,1,2,65.35,Hogar,1
+445,Ramonda Blodgetts,Togo,Sotouboua,97 Stoughton Pass,2024-08-09,2,ad446d06-c788-4084-a1f1-92823839129a,2024-09-10,5522.67,11.5,1,2,454.82,Ropa,6
+446,Sarene Garland,Portugal,Alcoutim,670 Muir Road,2024-03-24,1,99e28089-3a26-4bb4-a687-6c0e26ccc0cf,2024-07-26,8253.1,10.59,4,3,380.11,Ropa,14
+447,Joel Murfett,Argentina,Las Junturas,9 Susan Avenue,2024-07-25,2,01f753bc-d068-4c0d-b11c-bcaec8a043a1,2024-05-02,1839.33,8.3,3,3,272.27,Hogar,7
+448,Nerty Flott,Indonesia,Blokdesa Situgede,344 Porter Circle,2024-11-16,3,e3f4ff28-b80d-4109-871f-8d93fc7e3f55,2024-06-25,5041.38,14.42,1,1,359.26,Hogar,10
+,Robinette Lawling,Czech Republic,Klenčí pod Čerchovem,826 Barnett Alley,2024-06-03,2,e928ba89-d7fe-472b-bb72-bb409062d75c,2024-05-09,3158.59,16.34,2,3,221.65,Hogar,7
+450,Shem Hawkridge,Poland,Barlinek,4 Butternut Way,2024-03-07,3,c9cab33e-37af-49a6-a25d-31dca02307e2,2024-10-11,534.12,17.97,3,1,143.63,Ropa,1
+,Luella Gaw,Russia,Beloye,35 David Court,2024-12-16,2,0f33ba1d-4d01-41f1-9ced-af37d9f4a20b,2024-03-21,8861.33,5.73,1,1,479.65,Ropa,7
+452,Tait Baffin,Iran,Tāybād,91 Chive Trail,2025-01-22,2,febcc2d9-2f67-4da9-8226-a9646432ae44,2024-10-25,5322.13,16.13,3,2,99.47,Hogar,8
+453,Ashlen Semeradova,United States,Tulsa,47 Magdeline Hill,2025-02-03,2,bd8c8617-4cf6-4a66-9791-6233e9767fb1,2024-09-20,7231.1,19.8,4,3,192.59,Electrónicos,4
+,Kitty Dicky,China,Fanhu,1 Shelley Street,2024-07-26,3,6b236394-0720-4c5a-95c2-b862998dd653,2024-12-12,5254.01,7.72,4,2,146.93,Ropa,3
+455,Peggy Bruggen,Rwanda,Gikongoro,34422 Arizona Junction,2024-09-01,1,47aed080-4e69-4d1f-8584-b6e7fbc8890f,2024-03-13,9956.36,5.71,4,2,98.49,Ropa,11
+456,Alejandro McArley,China,Jianshe,525 Corry Parkway,2024-09-23,2,ded580f3-497c-4823-a284-d2585e130706,2024-09-20,8409.04,9.5,4,1,19.42,Deportes,14
+457,Ailee Painten,Kyrgyzstan,Belovodskoye,5 Tennessee Pass,2024-11-19,2,115ba5e5-b761-48f5-9601-438d4d7cf54e,2024-11-23,1712.5,16.56,1,3,299.55,Ropa,12
+,Kati Bardill,Ethiopia,Debre Zeyit,1 Susan Junction,2024-12-22,3,3affca89-dee1-4e11-92e3-b2d6cf9c5524,2025-01-07,4794.65,10.56,4,1,200.27,Electrónicos,5
+459,Renado Le Claire,Thailand,Si Wilai,15400 Trailsway Alley,2024-03-30,3,1b365c42-7915-4cb0-a85f-8554d6e1d9cd,2024-03-09,3507.57,11.71,2,2,132.07,Deportes,15
+460,Deanne Bellanger,Panama,Agua Buena,2 Commercial Place,2024-09-28,1,13a30fb5-6667-46f0-9ea8-95fa5f13d6da,2024-10-29,7561.34,19.95,3,3,481.28,Ropa,12
+461,Herminia Silbermann,Georgia,Ts’khinvali,9858 Monterey Center,2024-04-29,1,7d0b9e4a-948b-4748-8ed4-a6c4beb65a46,2024-10-09,1163.42,13.5,1,3,335.37,Salud,9
+,Clio Bifield,Palestinian Territory,Tayāsīr,9131 Bayside Street,2024-09-08,2,b03c4681-2047-48a9-8d40-c1b2c657e7b1,2024-08-01,7911.74,16.9,3,1,234.54,Hogar,12
+463,Laughton Cantillion,Sweden,Visby,914 Thackeray Way,2024-09-25,3,c01cd946-4ce8-4fd2-883a-c12a35768e42,2024-10-18,1564.15,6.91,1,1,322.28,Deportes,12
+,Dalston Causton,Canada,Sarnia,8588 Dennis Plaza,2024-07-29,1,6d8a2b75-cd58-49ea-90cc-0ae6b15a36a4,2024-04-21,8159.16,10.1,3,2,184.74,Salud,7
+,Alic Westberg,Thailand,Phan Thong,916 Warrior Avenue,2024-07-09,1,a722d215-977f-4981-bfb6-9967599a8d62,2024-04-01,5277.71,15.81,2,2,157.73,Hogar,3
+466,Emelen Huckerbe,Brazil,Silva Jardim,55363 Pepper Wood Street,2024-08-24,1,50fc7284-38b7-4b8b-9927-ce5dc3983e16,2025-02-05,6718.37,19.92,3,3,375.09,Ropa,3
+467,Leopold Mance,Spain,Santa Cruz De Tenerife,71 Hagan Plaza,2024-02-19,3,7cf6085f-d09c-4944-a9b4-5e887e9ee7fd,2024-08-03,3048.7,17.64,1,2,5.8,Hogar,12
+468,Derwin Bottleson,Ivory Coast,Adiaké,61943 Oneill Crossing,2024-05-16,3,928f3060-23b4-4f03-8758-f823a8149570,2024-11-10,8396.73,13.62,1,2,234.11,Salud,6
+469,Saidee Glendining,United States,Seminole,1996 Moulton Place,2024-11-21,1,709ee971-4f48-4bb9-82ae-489ab1cc04ba,2024-09-19,9617.04,15.87,1,3,476.45,Electrónicos,10
+470,Em Varker,Indonesia,Gunajaya,34 Oak Place,2024-08-13,2,dd197f9c-47fb-4825-930b-c92d8f491c1c,2025-02-01,2475.42,9.8,3,3,28.62,Ropa,8
+471,Cherice Iacovacci,China,Zhenqian,14 Judy Junction,2024-10-31,3,a4a120fa-db30-4068-9e38-795244e3fdbf,2024-08-13,996.29,9.8,3,2,155.84,Hogar,10
+472,Filippa Willatt,Uganda,Kaliro,9615 Browning Crossing,2024-08-12,3,0160aa66-8d18-4a9d-80df-aa0fa8472bd2,2024-07-04,5622.14,15.3,1,1,290.29,Hogar,5
+473,Freemon Ducker,Croatia,Vojnić,04289 Homewood Street,2024-05-11,2,093d40c4-ba41-4273-9d86-9b055aded864,2024-08-25,1475.68,11.95,2,1,105.81,Deportes,15
+,Florenza Pawelec,Greece,Áno Kopanákion,2 Killdeer Street,2024-06-28,3,f4af965b-b7c4-41f9-9e43-066d1faa0b2d,2024-07-30,2815.87,7.73,2,2,282.02,Ropa,5
+,Galven Closs,Brazil,Mamanguape,943 Bashford Terrace,2024-09-17,3,7a6f836c-d189-4c70-afbe-98af093c830f,2024-12-01,9834.91,12.31,2,2,422.64,Electrónicos,12
+,Ardenia Turvey,Canada,Fox Creek,1451 Twin Pines Lane,2024-08-11,1,f3808b25-af31-4212-862d-9885feb46cb6,2024-04-18,1939.77,18.08,4,1,147.86,Ropa,6
+477,Sherlock Mant,Poland,Baćkowice,7 Drewry Trail,2024-03-23,3,eff478f8-5bfe-4c3b-9140-1a1bf82ba7fc,2024-08-11,5436.2,17.92,4,3,379.29,Hogar,1
+478,Piper Durtnel,Indonesia,Bukabu,436 Blackbird Avenue,2024-05-07,1,7567d7b8-af99-402b-b35b-06f45e479cfe,2024-03-25,6539.78,17.75,4,1,225.7,Hogar,10
+479,Kingsly Nuzzi,France,Évreux,2892 Crownhardt Place,2024-10-05,3,a49cc794-96ab-4f02-9fb6-7f9cdcdb348b,2024-06-25,9597.48,8.83,1,3,354.21,Salud,12
+480,Karel Casbourne,Philippines,Cawayan,52 Garrison Street,2024-05-06,1,a13ca4de-5480-42e1-90eb-abc197c1a009,2024-06-25,2438.8,6.85,3,2,379.86,Hogar,9
+481,Sophie Iggalden,Azerbaijan,Pushkino,12 Westport Hill,2024-11-15,2,bfac89ab-8e76-4435-8849-b3b87d87b741,2024-09-08,5757.92,14.76,3,1,429.08,Ropa,5
+482,Dorthy Emslie,Czech Republic,Hovorany,96330 Mcguire Lane,2024-11-27,1,c0a8bf77-9eb8-4e09-b5c3-0bc2cad09770,2024-03-26,2467.32,13.05,1,3,239.13,Deportes,15
+483,Arron Torresi,United States,Louisville,22 Thackeray Drive,2024-07-05,3,8a9bdd5c-0b2d-459b-a81e-a14c603fec34,2024-09-14,4918.16,19.34,2,1,425.38,Deportes,11
+484,Nap Trittam,Sweden,Motala,82558 Parkside Court,2024-02-25,2,2b03f4df-1bdd-4f46-a8ef-50eee4c87320,2024-11-24,9155.46,17.78,4,3,477.65,Hogar,5
+485,Faye Charman,Japan,Kuroishi,92 Elka Crossing,2024-04-25,1,d7cff6d3-e65d-4786-8945-edd7486ef4d4,2024-09-22,2674.93,19.17,4,2,391.1,Hogar,9
+486,Randie Kimble,China,Lizhai,680 Clarendon Way,2024-12-08,3,33ed304b-9f8c-405a-87b6-ac1e036975bc,2024-08-22,8147.78,13.4,3,3,140.17,Salud,7
+487,Bert Barnbrook,Philippines,Sibucao,9 Lotheville Avenue,2024-11-16,2,5b87fa84-7ca9-4012-9a21-3fee86a33e7b,2024-10-07,8840.03,14.52,4,1,319.78,Ropa,3
+488,Maximilian Novis,China,Miliangju,3 Lighthouse Bay Street,2024-06-29,2,1f4faa76-18cf-4d72-89c7-e3f5446ddfcd,2024-12-01,590.88,14.11,1,1,296.09,Ropa,11
+489,Georgy Lyne,Japan,Hiji,6907 Green Ridge Crossing,2024-03-25,2,9c0317a0-8c87-4d7c-81e8-f42941bc1655,2024-11-11,5672.04,10.07,4,2,112.21,Deportes,9
+,Rori Treslove,China,Jiuchi,69537 Hayes Plaza,2024-05-19,2,b9b1fba1-41f5-407d-bf71-bc8c1f02cf2b,2024-11-07,1304.71,14.67,3,2,108.99,Salud,11
+,Eirena Seamon,South Africa,Kraaifontein,1 Chive Place,2024-12-10,3,3ae815aa-1ca7-4862-9436-74d543ca2838,2024-11-12,4327.99,18.52,1,2,392.49,Deportes,13
+492,Moe Vango,China,Yuncao,04240 Prairie Rose Lane,2024-05-27,1,3c94ac9e-f812-488e-8334-39346ef4a854,2025-01-07,3121.35,13.07,3,3,337.04,Deportes,10
+493,Montague Parkman,Peru,La Tinguiña,8109 Michigan Circle,2024-03-14,1,ca2f4bd3-9c02-45e7-9432-9c7a51a00fbd,2025-02-02,3301.13,5.48,1,1,82.71,Hogar,5
+494,Tracie Surgey,Mexico,La Aurora,63 Northport Center,2025-02-07,2,aa1dcd06-bb8a-4c7c-bd23-eb0dbcf171ff,2024-07-12,3294.94,16.79,3,1,110.34,Hogar,9
+495,Carolynn Blake,New Zealand,North Shore,306 Morning Pass,2024-09-12,2,b15419bc-c22d-458d-97a5-ee8e6f83a0f7,2024-09-23,3381.5,9.52,4,3,314.14,Electrónicos,15
+,Jobi Laxen,Ireland,Ashford,92 Golf Junction,2024-11-24,2,e69269a1-4f47-4408-8f77-6acf55da541d,2024-09-26,1227.55,17.67,3,1,53.41,Electrónicos,3
+497,Eleonora Buchanan,Indonesia,Waekolong,70869 7th Center,2024-11-26,1,a2b5da22-6ab9-454f-a175-024987ee7ccc,2024-03-02,7072.47,14.46,3,2,416.21,Salud,5
+498,Jedediah Gohn,Chile,Talca,6715 Clove Center,2024-02-25,1,124946e0-e916-4a42-a448-ca698f453ba8,2024-07-23,3596.45,15.29,1,1,203.74,Deportes,11
+,Edsel Harrill,Egypt,Al Ḩāmūl,2 Susan Drive,2024-06-02,2,93aa24f9-db9e-40b5-9533-2104af561387,2024-04-25,5765.27,11.53,3,1,137.8,Electrónicos,14
+500,Cherish Dunstall,China,Zoumaling,788 Ridgeway Avenue,2024-06-02,3,0f6dbce9-0613-4167-a298-be38f9591516,2024-12-21,6537.32,14.61,3,1,20.57,Ropa,1
+501,Petronille Meeks,France,Strasbourg,2 Maple Wood Junction,2024-07-20,3,9d4a3602-216f-4457-ad5f-9539ef7f4651,2024-08-27,8684.71,13.03,1,1,283.39,Deportes,15
+502,Julius Margery,Cyprus,Yeri,7823 Oxford Center,2024-10-28,1,6039e5fb-70f7-43e4-9709-672e7f3a9511,2024-05-21,2884.7,10.06,2,1,494.72,Electrónicos,9
+503,Nickola Lippatt,China,Hengzhou,41 Ilene Place,2024-06-10,2,38d78a4f-f843-46f3-90cd-2c6d26662c1c,2024-04-23,6778.91,13.87,4,2,24.31,Salud,3
+504,Quentin Clarson,Saint Kitts and Nevis,Newcastle,11237 Green Ridge Lane,2024-09-07,1,cf11b122-ac84-4d28-8a22-e08fd4c8e99e,2024-03-21,1821.53,7.07,1,2,235.35,Salud,10
+505,Mickey Lages,Mexico,Hidalgo,6479 Park Meadow Point,2024-04-22,1,74a76f2f-29ed-45af-82e1-39804226212d,2024-04-08,3170.91,10.13,1,3,310.33,Hogar,15
+,Claudina Tiery,China,Huangwei,52282 Vidon Circle,2024-09-06,2,37a8236b-3217-4888-b3ae-3effa81e5567,2024-05-30,8931.11,13.98,1,2,5.49,Electrónicos,13
+,Judah Prestage,Malta,Vittoriosa,80565 Graedel Parkway,2024-04-06,2,0f2a29de-1136-4a40-b89f-b68934d383b7,2024-11-07,582.7,18.76,1,3,236.69,Ropa,11
+508,Barbette Litel,Argentina,Valcheta,5168 Armistice Circle,2024-11-15,3,d1fcacbc-fdb8-4ed7-be8c-91f56654d1b1,2024-02-27,6660.36,18.74,4,1,88.17,Electrónicos,9
+509,Osborne Safont,Guatemala,San Rafael Petzal,7 Clove Street,2024-12-09,3,1a03fb7e-dabd-4f8a-a84f-b49c652d2d5f,2025-01-12,1308.11,10.27,1,2,142.22,Hogar,8
+510,Henrik Murdy,Bulgaria,Kaynardzha,049 Huxley Parkway,2025-01-24,3,e3bb86e8-f0fa-4984-b345-6de5646d923c,2024-03-06,181.44,9.13,2,3,79.04,Deportes,10
+,Teador Grimestone,Argentina,El Carril,391 Haas Crossing,2024-10-30,2,29d1fc41-cca5-40bd-83b7-5ef3289e9579,2024-09-24,2996.44,17.06,2,3,120.68,Deportes,11
+,Bea Cronin,Indonesia,Napu,623 Prairie Rose Point,2024-07-21,3,d64afa01-a141-4243-aa75-3e6d880db6fd,2024-06-02,4189.53,15.45,1,2,290.77,Electrónicos,8
+513,Anthia Howle,Russia,Krasnolesnyy,1028 Petterle Alley,2024-08-05,1,fc67b605-dfa6-4280-84f6-fecece015350,2025-01-15,2613.54,6.76,3,3,458.58,Ropa,10
+514,Syman Spradbrow,Indonesia,Kota Trieng,04218 Vidon Hill,2024-07-24,1,66416c07-c2e9-462a-b7c3-dba7ce68b3eb,2024-11-05,1075.88,11.05,3,1,52.0,Deportes,9
+515,Thia Gaddes,China,Xicun,4719 School Circle,2024-05-31,2,070d1760-82af-4dd6-85dc-8687cab43f50,2024-05-01,5479.19,19.41,2,3,175.77,Salud,12
+,Issiah Ebbrell,Mexico,Benito Juarez,75357 Annamark Road,2024-12-07,3,5e640144-611a-46e5-9a87-90164b03b26e,2024-12-14,7952.26,9.74,1,1,38.55,Salud,5
+517,Alric Cavee,Egypt,Marsa Alam,34509 Village Green Court,2024-12-24,3,c337b965-cfe6-4dd2-91c8-2417cc163c7c,2024-06-01,9501.12,13.07,2,1,491.0,Salud,2
+518,Vitoria MacFarlane,Sweden,Ljungskile,66 Sutherland Avenue,2024-08-30,2,778138e5-e74e-49af-9494-81f4e57a642d,2024-12-23,2984.66,12.56,1,3,456.2,Hogar,3
+,Sibley Mitford,Philippines,Santa Rita,4489 Crest Line Street,2024-08-08,3,0d2df6c3-2441-43fd-a6d8-0966bd684dd3,2024-09-10,7788.08,12.3,3,2,483.61,Salud,2
+520,Consolata Winchcomb,China,Gangkoujie,9 Lerdahl Crossing,2024-12-13,1,3543a0e6-97ad-4432-a967-16a91c151500,2024-11-30,4401.24,16.62,4,2,232.45,Electrónicos,11
+521,Noami Kem,Indonesia,Banaran,5 Dwight Circle,2024-03-20,2,f119d1e3-6e17-4a4f-907f-524c53d20c88,2024-09-06,6978.93,16.01,1,3,477.29,Ropa,1
+522,Danny Jozefiak,Russia,Uchaly,7907 Mosinee Junction,2024-07-17,2,a4159d6e-bd71-42ed-8c76-54cdc34e376a,2024-09-05,8460.14,8.27,4,2,363.34,Hogar,9
+,Linoel Abramson,Sweden,Sundbyberg,93294 Clove Point,2024-03-27,1,8ac9bc0e-ead2-4a07-9c69-026e2808e18b,2025-02-08,2175.07,8.77,2,1,455.88,Hogar,5
+,Heinrick Louche,United States,Columbus,29 Anderson Circle,2024-02-18,2,dcf1f76d-c76f-467e-bf54-cb3fbd78a97b,2024-07-25,4782.85,13.74,1,2,328.87,Salud,12
+525,Tamarra Plunket,Poland,Działdowo,94 Bellgrove Junction,2025-01-29,1,18b56abb-7f36-4e9b-9164-46477da8f950,2024-05-31,5923.45,6.54,4,1,96.6,Ropa,7
+526,Ulric McIlwrath,Indonesia,Krajan Dua Patempuran,5 Springs Pass,2024-10-06,3,3d8ec638-756b-4d47-89d1-0fb990c68509,2024-04-06,6792.03,19.63,1,2,443.56,Electrónicos,8
+,Janice Banford,Thailand,Khanu Woralaksaburi,0 Homewood Lane,2024-02-29,2,b14f42bc-1fe7-4c47-a434-f0706ac5d113,2025-01-27,9183.03,12.17,3,2,8.79,Ropa,11
+528,Bronnie Dunster,United States,Milwaukee,62 Utah Alley,2024-09-05,3,5c2b848d-6cc6-4190-8d6a-ca64811a8841,2025-02-01,1968.1,12.52,1,1,117.34,Electrónicos,4
+529,Abbie Jakubski,Portugal,Vera Cruz,4 Tennyson Pass,2024-07-08,2,20caca70-e493-4aff-acdd-08a4f986cc11,2024-08-13,2081.81,16.28,2,2,117.95,Ropa,10
+530,Alano Prisley,Brazil,Camocim,742 Eastlawn Court,2025-01-04,1,3f8d5c21-df67-4fdf-8bec-90b952764891,2025-02-16,6933.01,16.17,1,3,29.74,Electrónicos,7
+,Ruddy Milner,United States,Farmington,092 Larry Drive,2024-07-27,3,beb7b3cc-cab6-408e-af9f-086bdc321ca1,2024-07-30,793.43,7.42,1,3,362.67,Deportes,15
+532,Anni Dumbare,Russia,Gorno-Altaysk,02026 Cordelia Trail,2024-10-24,1,258b4488-59dd-4be2-a8c9-51ee5b5c610a,2024-03-17,1054.91,19.07,2,2,307.99,Ropa,7
+533,Felic Baddoe,Indonesia,Pulautemiang,277 Roth Street,2024-03-28,1,322ffda0-142a-41e8-b6ae-60d8bb255016,2024-07-01,434.03,14.01,4,1,352.49,Salud,9
+534,Jermaine Cumberlidge,China,Deqing,0 Melvin Junction,2025-02-04,1,725df40c-256f-4509-b7c4-95b1edfab426,2024-04-22,4437.45,7.08,1,3,37.52,Ropa,6
+,Roseline Devereu,Russia,Yayva,5 North Place,2024-03-23,1,1990d306-9750-463a-b7cc-d3cb191c2bf8,2024-04-13,6550.2,17.28,4,1,177.03,Salud,10
+,Madge Champkins,Belarus,Plyeshchanitsy,3 Green Ridge Junction,2024-05-24,1,c6f26282-0746-4b6b-942a-df2c04024059,2024-08-26,4883.42,17.25,3,1,464.63,Salud,15
+537,Olly Moodie,United States,Chicago,012 Vera Circle,2024-05-15,2,fd2a2fe0-d4ba-46b7-afb1-d8eb4a8a70eb,2024-11-29,3564.78,16.37,2,2,291.39,Hogar,9
+538,Cybill Rawcliffe,France,Dole,16 Caliangt Point,2024-04-04,3,0b67d8e8-7dcd-4056-892e-f0e1086f2b5e,2024-07-01,6115.91,11.38,3,3,344.98,Ropa,1
+,Terence Jiri,Russia,Kaduy,72 Oak Drive,2024-10-21,2,89333621-0b9c-47df-80f8-5dd9975c27fd,2024-02-23,4490.97,12.6,1,1,331.24,Ropa,1
+540,Ebenezer Damarell,China,Yong’an,9 Green Hill,2024-07-07,1,6ea0fa28-1d5f-46c1-b1f2-34090864bda9,2024-10-06,7743.12,14.81,2,2,165.95,Deportes,11
+,Pauly Kiraly,Brazil,Schroeder,3 Southridge Street,2024-05-07,3,43b825dd-c1b0-4f0b-8f61-a443289076fb,2024-09-29,4283.6,17.72,1,2,414.43,Salud,15
+542,Kristofer Abels,Sweden,Tullinge,0 Maple Pass,2024-03-07,1,7d6297f0-eacd-4816-945d-6256dfeee67d,2024-11-25,5684.32,16.75,2,1,109.75,Ropa,5
+543,Netta Dresse,Slovenia,Kidričevo,0998 Chinook Circle,2024-06-19,2,7cf370e5-bf6d-404d-9596-e0051427228b,2024-03-20,3889.08,19.15,4,1,428.2,Electrónicos,12
+,Rikki Fawkes,Philippines,Cabay,2 Cascade Drive,2024-11-04,3,f4f6fc9f-6b3e-43ea-9aa7-51447b6e90ca,2024-12-25,7038.62,12.34,1,3,19.98,Ropa,5
+545,Glynda Vasilevich,Argentina,Rinconada,67 Tomscot Circle,2024-12-04,2,20154e7b-c4da-484b-8858-e77a2d29c213,2024-07-03,5279.94,10.07,4,1,291.82,Electrónicos,12
+546,Charin Moscon,China,Minshan,606 Dwight Street,2024-09-15,2,6ad592ac-da27-4ab2-8942-9b93f5e61087,2024-06-29,4875.23,11.12,2,3,179.25,Deportes,6
+,Zsazsa Sabine,China,Huangbu,178 Logan Trail,2024-07-02,1,ffd11897-7591-457d-bee5-50ab36096c0e,2024-11-11,9243.06,19.03,2,3,244.96,Electrónicos,11
+,Roselin Coller,Russia,Ordzhonikidzevskiy,7 Sachs Hill,2024-08-02,3,d94a0964-05a5-456b-b5ed-21b9fd469f5c,2024-09-24,2967.0,6.59,1,1,493.05,Electrónicos,6
+549,Mordy Fettiplace,China,Taishanmiao,2 Lerdahl Point,2024-08-15,2,65e2fd97-0b64-4304-a68c-2f6460985ce8,2025-01-31,6489.12,12.83,1,3,215.81,Electrónicos,13
+550,Cosetta Terrill,China,Dengteke,127 Spohn Point,2024-02-24,3,9ff58b45-1d3a-4987-864c-e63a70b7b45c,2024-02-24,6135.05,19.42,2,1,490.59,Electrónicos,9
+551,Benito Heelis,Philippines,Nambalan,02 Messerschmidt Drive,2024-04-08,3,d85c5f8a-e71b-4719-9a54-2fad57e3dd91,2024-03-19,6170.5,15.99,3,3,128.6,Ropa,12
+,Batsheva Kneeland,Lebanon,Bcharré,39062 Beilfuss Parkway,2024-04-17,3,ffea2974-63af-4b74-a094-d460fd4f909b,2024-04-15,7048.12,5.54,1,2,499.72,Salud,9
+553,Frieda Barukh,United States,Louisville,9 Carey Point,2024-07-07,1,0317aee7-6c71-41ff-a8a8-d72950ab8e14,2024-12-13,6431.61,19.96,1,1,297.16,Salud,4
+554,Avivah Harburtson,Sweden,Helsingborg,50 Farwell Street,2024-11-18,2,a7c59a75-05f0-4068-8b19-132f2e07ee65,2024-12-05,106.07,15.71,4,3,127.91,Electrónicos,14
+555,Alastair Elton,Bosnia and Herzegovina,Ugljevik,30270 Forster Place,2024-02-17,1,dd1092d7-919d-465f-a4ec-39c2b7b82879,2024-07-12,9105.13,5.61,3,3,393.09,Hogar,15
+556,Bondie Foukx,Colombia,Palmar de Varela,71 John Wall Point,2024-10-23,3,a522e585-0cc4-451b-9114-6b1c2a4330f4,2025-01-29,6408.4,9.85,1,3,196.79,Ropa,15
+557,Rosabel Aldam,Philippines,Romblon,0510 Fremont Drive,2024-11-16,3,b6f5c29f-eba1-4bc9-99fe-158f222be537,2024-04-06,4985.23,14.03,2,3,71.86,Electrónicos,3
+,Ardra Wadforth,United States,Aurora,2458 Heffernan Avenue,2024-12-07,2,6abe3b36-90e6-4026-a8c1-0677f887a7a5,2024-05-13,3506.32,16.3,3,1,370.02,Hogar,2
+,Orson Gounod,Indonesia,Pajung,16 Farmco Crossing,2024-04-01,1,5cf2e367-fd41-4726-8952-c2724815f891,2024-08-31,7989.51,19.36,3,1,351.57,Ropa,1
+560,Billy MacLennan,Poland,Chłapowo,21 Arkansas Parkway,2024-12-03,2,a179440d-565a-4d30-afd9-0ebdb3e2c6bc,2024-07-16,9734.35,16.66,2,2,101.71,Hogar,13
+561,Olivette Drinkale,China,Henglian,38 Shoshone Road,2024-10-11,3,26d7b5b2-e956-4f47-b716-3b93be358a10,2024-07-20,1777.49,8.28,3,2,441.32,Electrónicos,15
+562,Kerry Hovert,Brazil,Boa Viagem,0035 Hagan Avenue,2024-06-03,3,10f37244-ac85-4d77-a789-257cc85c3a13,2024-07-05,3782.09,12.13,2,1,340.26,Deportes,6
+563,Warde Pennuzzi,Indonesia,Kadugede,5 Oxford Court,2024-07-05,3,40d7376e-3487-4802-a877-6e71951d9bac,2024-05-20,6783.16,5.47,3,3,182.24,Salud,8
+564,Gabriel Josselson,Poland,Łopuszna,3 Kings Center,2025-01-04,2,d49a2c67-838b-407e-a75f-55b0e000b562,2024-10-18,287.9,7.17,1,1,357.08,Salud,4
+,Shawn Gyurko,China,Lab,009 Moland Circle,2024-05-01,2,9c9bf72d-b77d-417f-9fdc-cc6cb0b80a54,2024-07-17,8903.06,13.03,1,1,3.79,Ropa,11
+,Jennee Roswarn,Brazil,Sena Madureira,06 Garrison Way,2024-04-06,1,2b95fdd8-158a-46ee-a42d-936816e63cab,2024-05-08,1697.85,13.99,3,3,118.91,Salud,5
+,Link Tebbutt,Ukraine,Pnikut,1 Redwing Circle,2024-06-02,3,5b72be0a-c634-4e4d-a292-19177077aa62,2024-07-07,6212.11,19.22,4,3,10.45,Deportes,2
+568,Kanya McKennan,China,Shankeng,96 Lyons Alley,2024-05-24,2,9c81fb02-9cf9-4d69-8c01-3fa2c4b8a703,2024-08-11,6998.47,9.83,1,1,489.95,Salud,4
+569,Sauncho Rolstone,China,Luoyuan,28 Jana Trail,2024-03-18,1,454d8318-28c9-4b07-813e-b96cd619d286,2025-01-04,2180.36,8.03,4,3,135.41,Hogar,13
+570,Miguelita Clayson,Sweden,Nora,30012 Fulton Point,2024-11-28,1,241bf361-90c4-4417-b0da-bb0e84d26892,2024-02-25,9255.39,14.85,3,2,466.26,Electrónicos,12
+571,Lars Ditch,Paraguay,Los Cedrales,24673 Heath Pass,2024-04-04,2,cee9500e-1da5-4b10-a482-041e10449890,2024-04-22,5949.46,12.82,2,2,90.01,Hogar,7
+572,Haskell Mattingson,Japan,Isesaki,82645 Evergreen Hill,2024-02-19,1,56e59102-d67c-4bd0-a7b0-ca54f5741279,2024-10-13,4990.74,12.53,1,2,369.38,Deportes,7
+,Jacklyn Avrahamov,Uganda,Ngora,7570 Pine View Trail,2024-08-03,1,c3cae983-6f4d-46af-b23e-00601ef2ecea,2024-10-13,6097.08,10.93,1,3,437.78,Deportes,1
+574,Stavro Maskall,United States,Jacksonville,64 Meadow Vale Plaza,2025-01-11,2,004cb283-7377-408a-981e-7ca6790553cf,2024-05-26,9013.27,18.2,2,3,462.35,Salud,15
+,Vikky Iacoboni,Indonesia,Cilangla,4096 Mallard Drive,2024-05-08,2,92eeb8c0-3fdf-4e3b-ae4f-426e939c6b53,2024-08-02,5622.67,13.67,1,3,341.98,Deportes,14
+,Nalani Catchpole,Brazil,Cosmópolis,54 Oak Hill,2024-07-08,3,1f42844b-3c30-4082-9abb-7934390a9476,2024-04-21,9644.04,19.18,4,2,389.06,Electrónicos,12
+,Hadley MacKaig,Russia,Polyarnyye Zori,38690 Forest Dale Place,2024-12-26,2,cf542bfd-f171-40a5-bba0-d310000bc40e,2025-01-03,2825.82,19.47,4,1,242.87,Electrónicos,5
+578,Nola Domerque,Tunisia,Dar Chabanne,466 Clemons Road,2024-03-27,1,91538747-fb71-4141-a289-3143feaf3d16,2024-12-12,3972.11,19.18,4,1,138.25,Ropa,9
+,Aurelea Roisen,China,Lidong,6 Dwight Parkway,2024-11-25,1,5685a6c0-c34c-4e65-bff8-92f06d36325c,2025-02-06,3447.5,5.49,4,3,467.64,Ropa,7
+580,Fitzgerald Beastall,Morocco,Tiouli,8871 Warbler Court,2024-09-20,2,196a9f36-648d-4467-9aab-999c01f7d82c,2024-07-01,9179.59,5.72,4,2,241.05,Deportes,11
+581,Moira Cowmeadow,Nigeria,Wushishi,30234 Washington Point,2024-02-22,2,6649af44-1539-4efb-9b09-4931f589b189,2024-10-16,589.9,15.41,4,3,465.07,Deportes,5
+582,Terrill Frantzeni,Brazil,Maracaçumé,52 Vermont Alley,2025-01-27,1,08c4353c-7f5d-4145-983f-254eec0edfba,2024-07-16,5232.96,13.46,3,3,197.47,Salud,1
+583,Willi Vitet,Ukraine,Blyznyuky,4 Del Sol Alley,2025-01-11,1,11ef31ae-d0a9-49bf-8bb8-6dfc3335daf8,2025-01-03,8595.87,8.11,3,2,152.59,Hogar,8
+584,Juliette Cordingley,China,Xincheng,87523 Oakridge Court,2024-05-26,3,acb38cf6-74de-434e-ade4-ff795281629c,2024-08-15,5358.13,8.34,2,2,193.78,Deportes,10
+585,Ferdinanda Hambling,Mexico,Benito Juarez,047 Vernon Drive,2024-07-05,1,ddbef01e-cb30-4203-b853-b277dd9b64e6,2024-11-30,1908.14,17.55,2,3,250.88,Electrónicos,7
+586,Cathy Lloyd-Williams,Indonesia,Dukuhmencek Lor,7 Banding Trail,2024-09-01,2,73a66103-2caa-42fb-9ec2-deff8dc00fc7,2024-09-01,9483.64,14.29,2,1,226.24,Deportes,2
+587,Boy Stiell,Poland,Gwoźnica Górna,42201 Calypso Street,2024-07-13,3,b9b38c03-6340-4c37-8a7e-6f0b7d1bf4ee,2024-11-24,1185.64,18.41,1,1,293.22,Hogar,13
+,Dunn Giordano,Brazil,Estância,1 Killdeer Park,2024-09-27,2,76a1067d-d5b6-47ea-952e-e7053cb68e11,2024-07-17,9416.21,5.85,2,2,70.38,Deportes,12
+589,Cristionna Kennedy,Portugal,Trafaria,2 Carberry Center,2024-05-01,1,aab7528e-2afc-4ab1-9d16-c3f661b8a166,2024-05-02,9930.41,18.39,1,2,443.62,Electrónicos,6
+590,Cedric Gonsalvo,China,Hongqi,49 Northfield Road,2024-04-16,2,40442221-6ae6-425c-8d51-b3bb31dd6753,2025-01-24,2532.37,19.29,2,2,475.28,Salud,7
+591,Joan Vaudre,Brazil,Brasília,6104 Sunbrook Street,2024-10-08,2,5d24505e-6b84-4ad6-816d-22921c92ddec,2024-06-29,1558.16,15.74,3,3,55.52,Salud,1
+592,Mitchel Broome,Kyrgyzstan,Tokmok,619 Eagan Street,2024-12-01,1,5ddf4607-5235-4913-91b1-b36b20e297df,2024-04-20,5173.01,15.09,2,2,1.08,Ropa,12
+,Philippine Crombie,Norway,Moss,88 Westerfield Parkway,2024-09-04,3,b06a761f-3a24-4158-8c48-0664cbdde907,2024-08-02,364.58,6.84,2,2,329.41,Hogar,7
+,Cosette Pavolini,China,Wanli,1 Holy Cross Circle,2024-06-29,2,8c6031eb-ca34-474d-a3af-cd2bf1b8b9cc,2024-11-21,6020.42,14.78,2,2,121.61,Electrónicos,8
+595,Ogden Pearne,Philippines,Valencia,235 Haas Parkway,2025-01-21,3,40231d36-45c8-48a5-8e1c-fa2021e891fe,2024-08-06,5609.43,14.56,4,2,274.7,Hogar,15
+596,Fremont Walch,El Salvador,San Juan Opico,8 Kedzie Road,2024-02-29,3,5bd1c051-d62e-455e-9873-2bd2f6fe714e,2024-11-05,2901.03,9.6,1,3,72.02,Electrónicos,14
+,Rycca Stive,Mexico,Infonavit,4 Blackbird Way,2024-06-07,1,412e80e8-f283-45f6-9531-287e8da84c7b,2024-03-06,6272.85,17.43,2,2,217.16,Ropa,1
+598,Sheree Vickors,China,Houping,50537 Buena Vista Plaza,2024-06-27,2,a91af977-68b4-4587-9368-889b233031a7,2024-10-07,1236.26,8.03,1,3,143.74,Ropa,13
+599,Aristotle Boost,Brazil,Palmas,282 Pawling Road,2024-07-24,2,863b63e9-32b2-4ff8-8cee-30dcdb9f18f7,2024-08-26,5684.77,9.46,2,3,363.89,Deportes,8
+600,Chickie Newson,Philippines,Mindupok,3 Stang Circle,2024-08-06,2,b9d30dc7-55ed-46d7-910b-6ee4c5d520ff,2024-12-17,5370.86,12.96,3,2,489.55,Electrónicos,14
+601,Charita Meagh,Uganda,Kyegegwa,05986 Carberry Pass,2024-06-17,1,0258e7b7-2324-41fe-98d1-abd53178d07f,2024-03-31,818.79,13.91,4,3,78.87,Electrónicos,1
+602,Caesar Poller,China,Baochang,07368 Nova Lane,2024-05-05,1,d573d52e-2541-477f-9e5d-12c87bb94c73,2024-05-13,3257.81,15.78,3,3,133.2,Ropa,12
+,Gretal Grayham,Yemen,Tarīm,72 La Follette Parkway,2024-06-29,2,380ec9b7-cb0d-426c-bf2d-327d26c5f7fd,2024-09-17,207.3,11.84,4,1,353.21,Ropa,12
+604,Durant Grievson,China,Anyu,99 Bluestem Crossing,2025-02-15,1,f7db8554-3663-4030-a6a8-96b196222675,2024-12-03,3393.07,19.68,4,3,350.06,Electrónicos,3
+605,Gale Castellucci,Malaysia,Kota Kinabalu,29888 Derek Alley,2024-11-06,1,6eab0da5-cbc5-44e7-ad5c-ae0b73844411,2024-11-19,6687.07,11.38,2,2,489.73,Electrónicos,7
+606,Launce Oke,Japan,Oyabe,86618 Myrtle Lane,2024-08-03,3,b8003ff9-8806-4d79-9ec0-ebe0945ec6af,2024-07-14,3664.36,5.51,2,1,134.22,Salud,13
+607,Jessi Dussy,Ireland,Birr,80490 Truax Drive,2024-07-12,1,3a23a8db-9b0e-4a0a-a19e-f7390b0d23e7,2024-07-08,8027.66,10.3,2,3,60.83,Salud,6
+608,Pedro Weber,Indonesia,Tonjongsari,6 Mendota Court,2024-04-23,2,27d7a9b4-ca30-4890-a2e7-0867ad795ff9,2024-06-28,3079.53,9.46,2,1,258.33,Electrónicos,8
+609,Standford Cleaveland,Armenia,Goris,0109 Pennsylvania Street,2024-04-06,3,e16ec0a3-16b1-4b7f-afb0-f686b89e4d3d,2024-04-05,391.62,11.42,1,3,65.24,Hogar,1
+610,Rollie Honywill,Argentina,Santa Catalina - Dique Lujan,29594 Scott Lane,2024-08-09,1,daa6f4a2-9a33-4a60-a10e-e9281ae9ae6c,2024-07-18,2836.99,13.17,3,1,17.09,Salud,8
+,Nikolaus Barthot,Cuba,Minas de Matahambre,55069 Katie Park,2024-12-28,3,683e7ae2-92ac-448f-b8d9-0ab53d3f7070,2024-11-02,4699.23,9.51,2,1,277.39,Ropa,13
+612,Emera Passingham,China,Zhongxian,8 Mariners Cove Crossing,2024-03-07,3,7c69b0f6-7825-46ec-9380-4212d32bf6fa,2024-11-21,4224.8,12.31,4,1,108.87,Salud,2
+613,Jermaine Dacre,Japan,Nara-shi,5 Boyd Crossing,2024-06-06,1,1e9afcd2-6e16-4a57-9f62-549e086bcf7c,2025-02-01,1202.86,18.75,2,1,356.34,Salud,1
+614,Rosabella Newick,Indonesia,Weetombo,34022 Sachtjen Street,2025-02-05,3,73cc90d0-08f3-46af-90d8-fa327bf822a8,2024-04-06,570.38,18.0,2,2,190.79,Electrónicos,8
+,Antonino Gawthrope,Ireland,Tullyallen,15 Dixon Terrace,2025-01-31,3,cdcf12f9-df0f-4020-9851-75111847b7c1,2024-07-31,639.03,17.53,3,3,97.7,Salud,3
+616,Brandy Bree,China,Huancheng,21 Nova Trail,2024-08-04,2,7881a06b-9077-41cc-88b3-83e3bd8554a6,2024-08-28,8561.82,17.2,1,1,383.42,Hogar,8
+,Arleyne de Leon,Czech Republic,Zruč nad Sázavou,1691 Victoria Park,2024-08-29,1,0cdd4e64-f778-4c5d-bb7e-f234a7dc62cf,2024-10-08,9594.68,9.27,2,2,490.26,Electrónicos,14
+618,Callean Bottomore,Philippines,Padre Burgos,5 Barby Park,2024-08-15,1,0208aa81-a073-4f17-978b-73f0778feb2b,2024-06-23,4279.93,14.99,3,1,107.54,Ropa,12
+,Aguie Tomanek,Indonesia,Bendungan,922 Tennessee Center,2024-09-13,1,3a7026f0-c28e-4d80-bb0b-805899c24c39,2024-09-02,435.6,19.87,2,2,64.29,Hogar,6
+620,Nelle Tabourel,China,Huangqiang,562 Trailsway Place,2024-03-03,3,7d971c50-ccbb-4929-b9c1-eca7978efd64,2024-12-23,8904.78,14.0,4,1,448.08,Ropa,7
+621,Bearnard Parmer,Jordan,Ḩātim,639 Eastwood Plaza,2024-08-12,1,f6bbbc66-0b38-4a84-be18-5d7c684a8963,2024-06-04,5807.47,10.09,2,1,290.52,Salud,13
+622,Allegra Crombie,Portugal,Canelas,74 Utah Court,2024-09-09,1,752520f7-59db-4cee-a254-aa499565aee8,2024-09-24,3501.96,17.4,3,3,116.53,Hogar,4
+623,Sashenka Belsher,China,Qinghe,52 Bayside Drive,2024-05-16,2,c5334888-ad80-437d-aadb-d6b34b5739c3,2024-07-01,1910.22,11.73,4,2,432.02,Hogar,9
+624,Saxe Rego,Peru,Llusco,06890 Loomis Road,2024-12-03,1,70dabd99-92d2-4ad3-8c27-c559f84106e5,2024-03-24,6786.61,17.3,2,2,312.91,Deportes,2
+,Zebadiah Dressel,Philippines,Panitian,5 Longview Point,2024-10-03,2,0e6736c1-9335-4a70-b4bd-646eb677b892,2024-04-23,3360.59,17.93,2,2,53.75,Salud,8
+626,Moina Gilcriest,Japan,Minato,82700 Arapahoe Avenue,2024-05-06,1,49234eda-3120-4da6-928a-a162b9cc33e0,2024-05-14,2052.27,10.37,2,2,88.95,Electrónicos,10
+,Beverley Donnellan,Kenya,Lodwar,64 Lyons Alley,2024-07-11,2,2be994eb-4183-4b92-baca-7645b68d42d2,2024-09-04,1415.65,14.83,3,3,188.08,Ropa,6
+628,Hew McGannon,Brazil,Paripiranga,073 Cody Road,2025-01-16,2,019f6416-aa35-422a-b13c-09fe91044d59,2024-05-26,618.41,10.51,1,3,288.57,Salud,12
+,Ulrich Delea,United States,Oklahoma City,3811 Declaration Drive,2024-12-01,2,4101d83f-5241-45fe-8e5d-5fd98266e741,2024-09-15,8171.09,8.02,3,3,244.11,Hogar,14
+630,Vincents Resun,Brazil,Bertioga,36210 Jay Road,2025-01-08,2,d34a44aa-915e-41fa-ae3b-62cd79a61e88,2024-09-11,3922.0,9.67,1,1,120.22,Hogar,8
+631,Kele Milham,China,Hekou,24 Veith Park,2024-10-03,1,127c7a5e-37e9-4d1e-8cd4-22627d9dc3ae,2024-04-26,2107.39,19.33,2,3,159.17,Salud,15
+632,Kleon De Francesco,Albania,Guri i Zi,4 Westridge Trail,2024-02-20,3,4b1ffd6d-825a-4669-aca0-8e33fa200441,2024-07-27,3462.23,7.47,1,3,142.9,Hogar,10
+633,Corry Saltsberger,Philippines,Tayum,2541 Carey Park,2024-06-19,3,ef691bb7-2a96-414d-ab67-3f333998ca13,2024-09-26,837.55,18.85,4,2,274.18,Salud,2
+634,Morna Vogeller,China,Honglai,80560 Dryden Center,2024-09-11,2,0a11eb7b-a084-44a7-b16a-f337daea9cda,2024-07-06,5721.43,13.31,4,3,381.8,Electrónicos,15
+635,Toni Aslam,China,Kizil,66 Bobwhite Center,2025-02-13,2,8a1764a8-b04f-4cac-b6ce-504150792555,2024-12-14,2787.25,18.07,1,1,264.2,Electrónicos,3
+636,Lucina Rawls,China,Peicheng,428 High Crossing Trail,2024-12-10,1,e58b3c5c-1485-4dcf-9f18-534c0319d235,2024-04-08,6834.16,16.03,1,1,199.16,Electrónicos,7
+637,Rudy Schubbert,Paraguay,San Juan Bautista,52 Jenifer Junction,2024-10-03,1,97f8eafd-2d9b-4a9f-8b7d-4ec8cf97acc2,2025-01-07,151.92,13.93,4,3,304.43,Salud,13
+,Almeda Insull,China,Tangshan,3504 Susan Pass,2025-01-04,3,038dbc59-505b-4973-b904-4c38677ced00,2024-02-22,669.81,14.45,1,2,307.54,Ropa,10
+639,Faulkner Touhig,China,Zhouzhuang,2 Grover Drive,2024-10-05,1,d0131895-5cd4-4606-8f15-9877d0794e5d,2024-10-04,3622.44,5.42,4,3,380.64,Electrónicos,9
+640,Ada Danahar,Sweden,Göteborg,99762 Lerdahl Pass,2024-10-01,3,8326453a-60ae-4b80-b586-e0cc0d8b733c,2024-05-19,577.09,8.55,2,3,289.64,Ropa,3
+641,Linette Huc,Colombia,Yopal,7 Veith Terrace,2024-05-09,2,2743add7-4e38-4643-b271-65ed04972824,2025-01-09,8231.8,19.09,1,3,204.2,Ropa,1
+642,Crissie Cook,South Africa,Bothaville,67 Hagan Avenue,2025-01-02,1,24115633-43dd-4eea-bd69-eeb26186021a,2024-04-22,2573.7,12.74,4,2,68.64,Electrónicos,10
+643,Dalton Juckes,Ukraine,Dykan’ka,3206 6th Parkway,2024-08-26,1,de05a684-1621-485f-b4c4-4555aa844e7f,2025-02-16,1064.15,19.75,2,2,215.43,Salud,1
+644,Sibilla Fanshawe,Philippines,Claveria,070 Fieldstone Court,2024-12-27,1,7ed14664-43eb-4a1b-a49c-4b328469e58a,2024-10-27,3454.65,15.41,2,1,407.72,Deportes,9
+645,Jemmie Hoyer,Qatar,Fuwayriţ,17626 Pleasure Point,2024-12-20,1,da1e9a33-f6b4-4daf-90f8-55fea19d5a58,2024-05-29,3780.9,10.26,2,3,281.85,Hogar,6
+,Cecilla Sulman,Sweden,Ystad,34313 Lighthouse Bay Drive,2024-08-04,3,da00a6bf-09b0-4ec1-b82c-a8c04fe4ce2c,2024-11-07,1323.54,16.42,4,2,269.94,Hogar,13
+647,Alfy Hane,Costa Rica,Naranjo,9 Havey Drive,2024-12-19,1,e7855144-9c4b-4f38-8608-c92a4534c911,2024-04-05,9753.12,15.37,2,3,343.79,Ropa,13
+648,Emmott Rego,United States,Miami,297 Nova Pass,2024-12-31,3,008e2b99-3652-4439-b2a0-400e7c0cbbb5,2024-04-09,3038.48,10.33,3,3,131.76,Deportes,10
+649,Lilli Woolveridge,Vietnam,Quận Mười,03953 3rd Avenue,2024-06-30,3,601a056a-0e9c-4ae6-a96b-dc408a007794,2024-03-12,5468.78,18.0,1,1,413.98,Electrónicos,6
+650,Alvina Twinberrow,Portugal,Cential,22719 Paget Street,2024-10-01,3,89178ec2-7b07-4baa-8494-6737da7ca493,2024-07-06,4997.06,14.37,1,3,287.37,Salud,3
+651,Antonino Shrimpton,Indonesia,Cintawana,14535 Delaware Pass,2024-03-30,1,c16f8d24-a5a5-41f5-8774-910a9b282ae4,2024-09-03,1411.41,7.32,2,3,106.34,Deportes,15
+652,Zulema Case,Indonesia,Ciawitali,18879 Farmco Park,2024-08-17,1,fbd175f3-37e6-43f6-a124-b02b471d7842,2024-12-03,5887.83,14.8,4,3,211.0,Deportes,1
+653,Dorolice Zealy,China,Baimangpu,78459 Coolidge Court,2025-01-11,1,4b321970-c5c8-44ab-b42e-13069e6ab919,2024-03-12,4050.84,7.56,1,1,423.14,Ropa,12
+654,Fanni Kingshott,Indonesia,Kenyau,35242 Glacier Hill Avenue,2025-01-13,3,01ab8f6c-5d45-4b3c-a433-4bc4c54b82ad,2024-04-21,615.65,11.09,2,3,465.84,Deportes,10
+655,Shanta Takos,China,Liupai,6784 Kensington Crossing,2024-03-24,1,26c8722d-4b75-4721-93c9-cb1a652bb22e,2024-11-29,779.11,18.18,3,1,15.61,Deportes,11
+656,Olivier Bend,Japan,Minokamo,6244 Toban Way,2024-09-21,2,af4a529a-a17f-4201-97bc-b83fed36df86,2024-07-15,6119.66,5.73,1,3,150.68,Deportes,15
+657,Candace Digman,Czech Republic,Frýdek-Místek,82253 Farwell Terrace,2024-11-30,3,76136714-5bef-4b1b-a519-3e4340b0d458,2024-07-15,4674.22,18.41,2,2,357.4,Salud,14
+658,Stacy O'Quin,Palestinian Territory,Ḩuwwārah,3345 Lakeland Way,2024-12-24,1,95d39af4-b0eb-4646-a8b6-9e967c632a04,2024-03-16,4453.53,13.11,1,2,231.01,Ropa,4
+659,Cathlene Rowsell,Malaysia,Ipoh,45 Dunning Avenue,2024-05-22,3,62d558b2-357d-43ab-96e5-4cb7445439c8,2024-04-29,1911.3,16.28,1,2,391.17,Ropa,7
+660,Thorn Windus,Indonesia,Wongka,132 Starling Park,2025-01-16,3,74e30a8f-cba0-4a93-a46f-aa7a2386d377,2024-07-01,8399.27,12.4,4,3,439.58,Ropa,12
+661,Marisa Lanfear,Indonesia,Kaliwates,39 Namekagon Junction,2024-04-15,2,96fcdbed-7dfd-470a-878c-80aacbde9efe,2024-05-05,6309.57,15.2,4,3,203.88,Hogar,11
+662,Valentin Partrick,United Kingdom,Thorpe,52 Holmberg Point,2024-04-19,2,85b40691-6ae0-404e-9548-7507942e0ed2,2025-01-13,4547.77,7.62,3,2,292.34,Salud,6
+,Ermengarde McConnell,Poland,Wilga,5626 Warbler Avenue,2025-02-12,3,3e8366d9-472d-4355-9196-444876cc4cb8,2024-10-11,8050.1,16.4,2,3,57.78,Electrónicos,5
+664,Reena Lukes,China,Aimin,529 Center Court,2024-04-27,3,7862b595-2fe3-459f-acd1-2ff0e6a9b512,2024-11-19,1020.9,15.63,2,1,302.79,Ropa,12
+,Ignacio Bartak,Puerto Rico,Ponce,0 Tennessee Pass,2024-11-25,2,7b5b5db7-8a83-4432-8e97-e738e8119741,2024-11-20,4855.8,12.97,4,2,245.77,Ropa,3
+666,Gualterio Manna,Mexico,San Miguel,46 Fairview Street,2024-05-08,3,41b5c7f5-2109-4e33-b463-2c7b3e976a75,2024-07-24,1114.51,8.36,1,1,176.8,Electrónicos,14
+667,Wilmette Nuscha,China,Qianpai,9 Monterey Center,2025-01-23,1,4357adce-b0e7-4511-8641-7f8ce1e21217,2024-12-25,8975.08,15.24,3,3,358.36,Ropa,4
+,Inna Berrey,Japan,Tatsunochō-tominaga,15 Thompson Junction,2025-01-13,2,74949747-ad5f-4fc3-afc6-08f0a0f005b3,2024-07-23,9548.84,13.34,3,3,327.69,Electrónicos,6
+669,Kassi Vise,Sweden,Vaggeryd,9 Maryland Park,2024-06-15,1,8273d860-d482-46ee-996d-89f87d350913,2024-09-03,5489.32,17.81,4,3,71.42,Deportes,11
+670,Zita Fynn,France,Le Mans,98 Cascade Trail,2024-08-25,1,0ef9664c-3960-41da-b5ce-5b384be968a4,2024-04-01,3808.51,9.83,1,3,393.92,Deportes,11
+671,Geneva Rastall,Bhutan,Daga,341 Menomonie Plaza,2024-11-07,2,a5492979-0a6e-4844-8b9f-f2a5f7593685,2024-12-06,9908.39,19.02,1,2,60.6,Salud,13
+,Alaster Hassett,Indonesia,Cihaladan,62 Anzinger Terrace,2024-09-27,1,224cd66d-94ef-497e-b17f-6479febfecb6,2025-01-29,2892.15,16.19,2,1,344.89,Ropa,5
+,Rolfe Filochov,Russia,Bol’shoy Karay,00 Green Avenue,2024-03-15,2,1be5b80a-3ad0-4c34-83e0-d7a7840ba22e,2025-01-28,5203.6,11.2,1,2,201.93,Hogar,14
+674,Stanislaw Frick,Kenya,Muhoroni,186 Ronald Regan Alley,2024-04-26,2,5b974abc-77f2-43b0-9002-352351501f3c,2024-10-30,9808.06,7.77,3,1,207.45,Hogar,8
+,Dody Ruckert,Czech Republic,Velké Němčice,3481 Garrison Hill,2024-11-29,2,23a37510-282a-4115-9d17-1bc70a56dfd5,2024-08-18,3846.54,12.8,1,2,306.5,Electrónicos,2
+,Emmery Tarpey,South Africa,Ventersdorp,31 John Wall Plaza,2024-09-03,2,fe539c22-4db0-4f9e-954c-26e9def8020f,2024-09-03,2287.2,7.16,4,3,407.94,Hogar,8
+677,Far Poore,Norway,Frei,75788 Morningstar Trail,2024-06-02,3,64495495-4fbc-4657-929f-8cd560f3f6eb,2024-10-27,8952.74,13.82,4,1,66.12,Deportes,4
+678,Kinna Pristnor,Indonesia,Bulangan,2 Claremont Crossing,2025-01-21,1,3144075e-d1f1-45ca-a0f8-75dc4ed86807,2024-07-12,1250.15,5.2,3,2,217.48,Deportes,7
+679,Barr Kays,Albania,Cerava,786 Morrow Street,2024-12-19,1,6b462deb-b0df-40f2-bdff-3047909155b6,2024-03-23,7984.1,17.71,1,2,462.56,Hogar,11
+680,Luisa Meeny,China,Wuluquele,34718 Waxwing Circle,2025-02-14,3,7b426983-9c4f-4556-b7d3-b6b13e6f7d6e,2024-06-24,7564.11,15.6,2,3,294.82,Deportes,10
+681,Welch Taggerty,China,Baijiang,58 School Court,2024-05-27,3,d23571db-a4d8-4881-8602-f48f9968415f,2024-03-05,758.58,15.78,1,2,187.06,Deportes,9
+682,Cchaddie Durtnell,Sweden,Falun,0457 Sullivan Hill,2024-05-13,1,065e181f-299b-4f88-9426-c75a8145eb88,2024-09-14,7841.12,9.74,4,3,446.94,Salud,15
+,Orelie Hierro,Ukraine,Veselynove,5979 Mallory Road,2024-10-17,1,2c489d46-dc76-4060-ab99-e3469c284159,2024-09-20,9504.65,8.2,4,1,214.24,Hogar,8
+684,Leoine Yegorshin,Zimbabwe,Mount Darwin,30 Transport Place,2024-05-15,1,08831074-b63b-4c17-9562-a574bb2fb914,2024-09-30,9300.42,7.64,1,2,361.45,Ropa,14
+685,Paten Cahillane,Russia,Nizhniy Bestyakh,92 Farmco Lane,2024-06-04,2,c7c838b9-f0d0-4e4b-a77f-000e14dce7e9,2024-04-04,7690.02,6.84,4,3,357.15,Ropa,15
+686,Minnaminnie Notman,Brazil,Juripiranga,004 Spaight Pass,2024-10-13,2,53f19a6d-b844-4691-99c6-9e9a38cfb7c4,2025-01-25,4399.98,5.42,4,2,476.43,Deportes,8
+687,Jere Molloy,Macedonia,Negotino,05 Elmside Junction,2024-09-28,1,e60b2660-b33b-418a-a0cd-46815ffa1946,2024-11-02,4341.78,12.51,3,2,255.33,Salud,13
+,Artair Anthonies,Poland,Jeziorzany,30 Fisk Avenue,2024-03-13,1,335baddc-3f2c-415c-bb91-e62a74e68451,2024-04-08,1207.73,6.49,1,1,450.24,Deportes,13
+,Hamlin Kenwood,China,Laojieji,2 Bayside Pass,2024-03-21,3,85c5721d-3c1c-4d27-971b-57683cfda990,2024-03-23,870.63,9.25,3,3,327.45,Deportes,3
+,Renee Overpool,Indonesia,Oetuke,7 Aberg Court,2024-07-11,2,64b7a92c-0c1b-4637-baea-d9c65349c9db,2024-07-21,7822.88,17.37,4,3,47.51,Hogar,4
+,Elenore Isles,Brazil,Quatro Barras,73 Northland Road,2024-04-14,2,7c32bc10-42e8-4479-9d13-8d6a6b7a3f63,2024-05-16,6798.79,6.43,4,2,63.83,Deportes,1
+692,Garret Jopke,Poland,Kuryłówka,2448 Corry Pass,2024-07-05,2,5d1b5f07-a4d6-4b7c-9b00-af0b0baf5ef0,2024-09-19,4587.32,9.04,3,2,207.28,Hogar,15
+693,Arabelle Gorrick,Indonesia,Lenakapa,889 Johnson Drive,2024-06-30,2,297c7978-6bba-4a5e-a1a7-5ad2c0d46807,2024-11-14,626.13,8.77,1,1,105.22,Deportes,9
+,Creigh Saby,Peru,El Parco District,14 Sundown Point,2025-02-09,1,3c2715eb-7a46-4bb1-a182-2b0ce98a0099,2024-08-22,1440.59,19.72,3,3,225.36,Salud,1
+695,Isobel Billie,China,Gongpo,0327 Nancy Terrace,2024-12-05,3,19b90b0e-b441-4706-b215-cbe83f036826,2024-03-27,9726.05,19.89,3,2,237.63,Hogar,15
+,Alfredo Leathe,Indonesia,Alukama,67856 Mcbride Plaza,2024-09-11,2,c9daac90-9749-4cb4-b717-8766cf24eb34,2024-09-25,8305.89,11.61,1,2,118.5,Hogar,10
+,Bride Doll,France,Saint-Louis,4963 Sugar Terrace,2024-06-29,3,faf96731-ae6c-4bad-8f04-96fae8633e9f,2024-07-12,6629.15,17.57,2,2,444.08,Hogar,14
+698,Zaccaria O'Dreain,China,Cunliji,80 Ronald Regan Avenue,2025-01-27,3,5739292f-6bc4-4003-b03f-db3dd7648f77,2024-03-19,8568.3,14.39,1,2,361.97,Deportes,5
+699,Laryssa Giovannilli,Canada,Jasper Park Lodge,8344 Montana Drive,2024-08-09,2,d4554d18-1d1b-418f-aeb2-2b77281b16b8,2024-04-30,7865.63,5.5,1,2,434.16,Deportes,5
+700,Verna Gilchrest,Philippines,San Guillermo,68 Saint Paul Court,2024-05-05,3,fc44fdeb-c87c-413c-a320-47d399f834c5,2024-06-21,4199.41,14.76,3,3,208.62,Electrónicos,3
+,Arnoldo Durtnall,China,Dongdu,257 Magdeline Park,2024-12-29,1,4539655b-5549-45a7-bc5f-e0eb97429152,2024-07-04,8901.53,6.07,3,2,188.89,Salud,12
+,Kathryn Adan,Poland,Łaszczów,7015 Larry Drive,2025-01-15,1,ed87f456-0155-4b71-84f9-b2804d2cc3db,2024-08-30,9471.15,18.85,3,3,241.83,Hogar,7
+,Ingeberg Melwall,Philippines,Causwagan,10 Bartillon Crossing,2024-05-28,3,154e52e8-e768-4bce-a0bc-d42a0fa44583,2024-08-21,6570.08,11.96,2,1,190.67,Electrónicos,15
+704,Colas Angric,Brazil,Uruguaiana,8 Dwight Center,2025-02-03,1,d4daca93-5ef1-4ec2-a6cd-c7b105894642,2025-01-14,8126.4,5.15,4,3,362.21,Ropa,1
+,Byrom Bartolijn,Indonesia,Cirangga Kidul,49 Weeping Birch Trail,2024-11-16,1,dadc5c37-d6c8-4c6b-a1ef-71d46424f3d0,2024-12-09,3233.61,10.93,3,3,432.77,Salud,2
+706,Ahmed O'Dowd,Indonesia,Matumadua,61104 Walton Park,2025-02-01,2,80a42eee-9a9b-43a4-8d98-91a9da741303,2024-09-17,4798.96,7.97,4,2,308.2,Ropa,8
+707,Heinrik Strangeway,United States,Oklahoma City,86 Magdeline Center,2024-10-04,3,fc19738c-c983-461b-a1ce-74cfb32ffe95,2024-09-24,5067.74,12.58,1,1,2.18,Electrónicos,3
+708,Brandon Reef,Bolivia,Charagua,77 1st Center,2025-01-10,1,a0fe9564-e0b0-4a30-9507-2bbcc3392e7f,2024-08-18,3254.86,15.22,2,3,341.22,Salud,10
+709,Gates Tilford,Portugal,Arcena,9153 Killdeer Lane,2024-05-15,2,5d1a95b8-a6b9-44d3-af5a-1ad2cbf6b074,2025-01-31,5712.77,16.72,2,3,374.31,Electrónicos,13
+710,Adler Flacknell,Indonesia,Cikawunggading,4 Graceland Trail,2024-06-11,2,f52f62be-1dde-4511-8b33-7ef6bbb0a64b,2024-12-16,1046.26,18.87,2,1,241.43,Electrónicos,13
+711,Kare Nestoruk,China,Wan’an,1756 Rusk Lane,2024-10-19,2,193b6aa0-0ad6-44ea-a8b9-37d91da0fed6,2024-03-10,7357.65,6.68,1,1,82.92,Ropa,13
+712,Brigid Fontelles,Russia,Vereya,2 Rutledge Terrace,2024-02-19,1,e47380d3-41f2-4b62-b43a-27f3b9730461,2024-12-06,4048.85,6.96,3,3,480.95,Salud,7
+713,Birk Scamadine,China,Wangjing,4449 Myrtle Alley,2024-09-28,1,5288195e-a349-4872-a35d-d16d3f1ead15,2024-10-05,2370.22,8.35,4,3,260.32,Hogar,12
+,Myrna Bragger,Afghanistan,Baghlān,04833 Lakeland Park,2024-02-19,3,3f4bfccd-3f89-4956-8e40-152ec19515f3,2024-05-20,6819.85,6.87,2,2,354.01,Electrónicos,13
+715,Donetta Gibbonson,Iraq,‘Afak,0 Lillian Lane,2024-12-12,1,cb8d1a0d-f02a-40af-9ad3-1b933cdf70f2,2024-10-17,4637.0,9.72,2,2,196.01,Ropa,12
+716,Linus Iban,Poland,Mirsk,8447 Chinook Plaza,2024-08-19,3,4fde5488-38d5-4f38-904c-df1074846c43,2025-02-05,1397.83,16.0,1,1,345.97,Hogar,13
+,Hurleigh Hebblewaite,Cuba,Jobabo,0654 Hayes Way,2024-03-27,1,ce48f46c-8058-4ede-87a4-da6e1479c1d8,2024-02-29,452.81,17.47,3,1,105.54,Electrónicos,15
+718,Gasper Bienvenu,China,Henglu,6 Declaration Court,2024-06-16,3,c84a2379-a242-44ed-9966-6ee42a8f5849,2024-03-11,1401.31,5.13,4,1,313.74,Hogar,1
+719,Arthur Yellowley,Morocco,Chichaoua,39 Carpenter Parkway,2024-02-20,2,a4bda764-4466-43da-a755-844a9bb5246a,2024-09-04,1189.65,9.77,4,2,27.05,Deportes,14
+,Briana Calafate,Indonesia,Arjasari,01 Badeau Trail,2025-01-30,1,910dffde-75f0-450b-8541-be610dc62a1b,2024-09-18,3382.99,18.51,2,1,190.29,Ropa,6
+,Johnette Menhci,Comoros,Vanadjou,680 Rutledge Point,2025-02-01,1,64d29b74-1070-4b64-9d5e-5df6c352fbb2,2024-06-14,5369.57,14.86,4,3,27.33,Ropa,5
+,Chev Jockle,China,Shibi,74 Vera Way,2024-05-05,1,c1ea1fe5-5d88-4cfc-ab47-7d48a9ee949e,2024-12-13,3763.07,18.47,1,3,103.02,Salud,12
+723,Roxi Lennard,China,Zhongjiapu,686 Bartelt Avenue,2024-02-20,3,1299d05b-d77f-41ad-a5c4-6e40d816fa63,2024-05-12,7296.28,17.05,3,2,304.76,Deportes,11
+724,Jasmina Husher,Indonesia,Jalupang Dua,34 Maywood Junction,2025-01-27,1,dd456654-8628-4791-a1b6-6230a63ad29d,2024-09-25,7858.1,19.78,2,1,243.56,Deportes,8
+725,Killian De Metz,Mexico,Rancho Nuevo,0752 Porter Center,2024-05-05,2,d8d6aad0-503e-4d1c-9571-c33f4f7f9494,2024-05-22,4893.69,19.92,1,3,93.53,Ropa,1
+,Lezley Christie,France,Niort,0 Hallows Drive,2024-08-09,1,136ec513-8264-4560-bc28-e20028a929b4,2024-09-23,4733.34,13.59,4,1,153.29,Ropa,1
+,Orton O'Reilly,China,Xiangdong,35397 Kim Crossing,2024-05-04,2,47702e1e-7b7a-4dba-869a-88213d45617f,2024-05-29,3327.29,14.1,1,3,173.65,Salud,12
+728,Gussi Trusty,Indonesia,Kadubincarung,7657 Moose Point,2024-06-13,3,2efe9596-24b6-4a74-bc90-0d6020dae36d,2024-09-06,7690.83,9.19,2,2,150.13,Electrónicos,14
+729,Charlotta McTrustram,Italy,Genova,16560 Jackson Hill,2024-06-19,2,962c8c13-0a00-4b51-bd52-eebd4fdb305d,2024-08-07,8588.41,5.56,1,2,196.5,Electrónicos,2
+730,Benedikt Furse,Philippines,Upper San Mateo,699 Larry Alley,2024-05-11,3,c3b7c4f9-5c92-46f8-8324-b33c6153a5b6,2024-12-31,9518.54,14.75,1,2,79.36,Deportes,7
+,Caren Jarvis,Sweden,Älvsbyn,68 Lakeland Plaza,2024-04-24,2,569e8df3-014b-40f3-bc2f-76fe6a70b8c7,2024-05-22,5826.38,17.73,1,2,107.82,Hogar,14
+732,Judon Shury,China,Xiaolou,33722 Dwight Crossing,2024-09-17,1,cb4505f2-8f8a-4a3d-b065-e8bed0479a84,2024-06-04,4562.68,16.09,3,1,378.91,Hogar,6
+733,Hilarius Viste,Poland,Błaszki,82 Larry Drive,2024-12-05,1,d8df40cf-b045-4db6-b205-e316ed84208d,2024-11-30,3361.67,13.45,1,3,443.94,Electrónicos,2
+,Tristan Pepineaux,Russia,Budenovetc,4 Red Cloud Trail,2024-05-10,2,b6cd7292-393a-4298-98e9-b2512bd7b9f7,2024-04-10,5010.69,17.2,1,3,472.27,Deportes,11
+735,Fleming Goode,Macedonia,Матејче,0 Esch Parkway,2024-11-30,3,aab1945d-9fdf-4beb-8753-f9e3c2600350,2025-01-04,3832.82,17.25,3,2,125.26,Hogar,11
+736,Alfred Suarez,China,Futian,3 Kings Avenue,2024-06-01,3,545a4115-367a-4ec2-bbfa-e19fb85f744d,2024-09-25,649.67,11.89,4,2,90.14,Salud,7
+,Tish Bales,Indonesia,Andekantor,5866 Oxford Hill,2024-03-06,2,8ad71e73-4575-4d20-a094-3bd305e55fbb,2024-08-04,6709.25,7.26,2,2,255.99,Hogar,12
+738,Aryn Richardin,Indonesia,Mlonggo,6 Maple Wood Terrace,2024-11-08,3,3519c157-ffa1-4716-9a95-e18f23df858b,2024-12-05,957.89,13.04,2,3,135.54,Ropa,2
+739,Ronnie Bampfield,Indonesia,Bakan,92 Longview Parkway,2024-04-30,2,94561e6b-3542-4f40-a40d-cc546f1b6252,2024-08-22,2392.69,10.84,2,2,312.87,Hogar,5
+740,Reinaldos Doxey,Czech Republic,Rychvald,9 Kipling Circle,2024-09-11,2,b482c928-c3bc-4f57-a4d2-92ce4fabf578,2024-12-07,2569.92,16.48,1,1,469.78,Electrónicos,14
+741,Alanna Pinnigar,China,Hualin,57 Westport Avenue,2024-03-26,1,95b29a0b-a3c1-41f9-aabe-133c49793fac,2024-12-23,8736.21,9.7,1,1,50.96,Ropa,2
+742,Mill Berrigan,Spain,Logroño,8299 Bartelt Lane,2025-01-27,2,45430e23-ebee-40fa-bb96-c45d5ba27b79,2024-09-03,1136.82,13.26,3,1,138.91,Ropa,6
+,Vergil Kobus,China,Balbagay,805 Dayton Center,2024-08-04,2,f864cf83-3059-4788-98d1-4e0bce2d4fe9,2024-04-10,3418.71,15.32,2,2,127.63,Salud,14
+,Zackariah Skeggs,Greece,Eleftheroúpolis,7 Lakewood Street,2024-10-29,1,f00c4926-165a-4d9f-bfb6-14b650154e0d,2025-01-21,8213.5,13.79,3,1,475.84,Hogar,5
+,Dorotea Mogey,Thailand,Rattanawapi,25068 Northview Pass,2024-03-21,3,263c706a-8df1-46c2-8b99-31404a9ac25f,2024-03-27,2489.15,18.69,4,2,491.09,Deportes,2
+,Angelle Vaun,Latvia,Jūrmala,71 Mendota Center,2024-10-19,2,4853c8c9-2599-4030-ba82-d4c18671b502,2025-01-28,1403.38,5.09,2,1,229.34,Hogar,7
+747,Gardy Georgot,Thailand,Bang Klam,18 Orin Way,2024-09-17,3,7e2f90b1-aa85-41c4-83f5-bf66de99d7d7,2025-01-11,581.23,5.31,3,1,390.55,Hogar,1
+,Julio Dominiak,China,Cennan,35754 Northfield Plaza,2024-08-09,2,ca9013e4-de8c-46f7-af21-ce6bac2b5cac,2025-01-18,8700.32,9.78,3,1,441.67,Salud,11
+,Crystal Hansed,Brazil,Sinop,5 Prentice Alley,2024-03-01,2,2e2ecf41-63a1-459c-8dad-547ca798be1d,2024-05-18,6584.19,5.45,1,3,277.37,Salud,13
+750,Warner Churchin,Croatia,Cerna,551 Bartillon Center,2024-09-21,2,33831543-66f6-408f-a5c5-b5acfc6a929d,2025-02-08,6022.98,19.8,1,3,412.08,Electrónicos,12
+,Caron Ginni,France,Tarbes,91 Thierer Crossing,2024-12-05,2,a0f07a11-426a-4323-a9a4-130db92eb962,2025-02-12,2339.2,15.78,4,3,385.55,Salud,3
+752,Denise Vittery,Cuba,Amancio,31 Kropf Drive,2024-10-28,2,28e0e435-e166-4faf-b1cf-cab63714238b,2025-01-02,738.56,11.59,4,1,82.71,Ropa,15
+753,Rivalee Pithcock,Afghanistan,Bāgh-e Maīdān,22 Memorial Court,2024-09-23,2,cd02ecf4-4973-4e11-a0df-ba64a151a3aa,2024-11-11,5960.26,16.71,2,3,411.76,Hogar,2
+754,Staford Aslen,Poland,Żarów,019 Messerschmidt Lane,2024-11-27,1,ad964861-fb43-4f8e-8c08-c578034db0f4,2024-11-02,4514.2,7.29,3,1,306.17,Salud,15
+,Lorin Croutear,Slovenia,Turnišče,98794 Hanover Point,2024-07-03,1,792c2f18-a155-496b-844f-bd95a5e3c7fd,2024-03-05,6542.94,10.82,4,2,492.62,Deportes,11
+756,Rog Pech,Indonesia,Maroanging,8293 Lighthouse Bay Park,2024-09-18,1,e858cf1d-178f-4087-b489-9d8f8c787218,2024-10-20,7968.03,18.21,3,2,103.5,Salud,9
+757,Irvine Ind,Indonesia,Banyuurip,630 Lotheville Trail,2024-09-28,1,88c2a93c-0bf9-4d1c-a61c-704e1cad7d25,2024-04-30,8949.61,11.0,2,1,263.66,Deportes,7
+758,Rogerio MacColm,China,Nankang,450 Sheridan Plaza,2024-07-10,2,2243b699-64f7-40f7-9a7d-7dd2c60c3aa8,2024-10-23,1949.27,7.66,3,2,6.39,Hogar,7
+759,Sibyl Mewe,Russia,Kochevo,187 Westend Crossing,2024-10-22,3,61bd0e6b-6f63-43a2-810f-a03115ac5981,2024-10-16,3701.99,11.26,2,2,92.09,Deportes,8
+760,Jaynell Douse,Indonesia,Kertahayu,248 Colorado Lane,2024-05-05,3,595a76ed-c2c5-485e-b3c5-469d2eb15485,2024-05-07,8558.52,8.03,1,1,449.59,Deportes,9
+761,Mable Cotterel,Colombia,Aracataca,970 Service Street,2024-08-13,3,c7a09b8b-1409-4f66-a719-5d81d9e70e8d,2024-12-27,626.51,16.41,4,3,25.58,Deportes,13
+762,Idelle Trynor,Palestinian Territory,Qarāwat Banī Zayd,47915 Farwell Road,2024-06-10,2,87835849-8078-4249-928a-03f5e058175a,2024-07-19,3916.25,16.21,3,1,263.02,Electrónicos,7
+763,Janela Daniely,Angola,Nzeto,4 Grim Place,2024-09-17,2,a43de151-dbc6-45d5-996e-b28abbafd2c1,2025-02-10,8145.97,10.76,3,3,20.99,Electrónicos,12
+764,Sigmund Diss,Sweden,Stockholm,68481 Lakewood Terrace,2024-09-06,3,8aff50ae-33c9-43ef-9453-c526c25acffb,2025-01-30,2672.24,16.11,4,2,181.0,Ropa,15
+765,Dulcy Serjent,Poland,Wisznice,8576 Green Terrace,2024-11-21,2,2cb5ca1e-ce91-41fa-8f9d-123c8da3006a,2024-05-26,5121.02,9.06,1,1,490.45,Ropa,6
+,Cad Swyn,China,Gaotian,41964 Granby Lane,2024-05-12,3,f1ea53c3-bd17-4439-a0e7-312fab1e8b68,2024-11-19,9233.58,10.26,2,1,348.01,Deportes,14
+767,Winnifred Kalaher,Philippines,Bahay Pare,8349 Oriole Center,2024-03-03,3,a60b0714-170f-42f5-a2b3-52817433aa6f,2024-11-16,9172.4,5.03,2,3,327.91,Salud,5
+,Rhody Maffioni,France,Puget-sur-Argens,1541 Green Ridge Court,2025-01-24,3,afc43d57-acc9-42e4-a187-45892c46f14b,2024-04-22,7395.54,19.86,4,1,268.8,Electrónicos,10
+769,Ladonna Kyffin,Afghanistan,Kafir Qala,22172 Nobel Way,2024-04-09,3,a19038cf-6ede-4f38-bda5-39c50056326b,2024-05-17,923.54,18.5,4,1,308.36,Ropa,3
+770,Aaron Janoch,China,Yuanmen,3085 Golden Leaf Parkway,2024-12-18,2,0f423c74-ef9a-4a91-9d58-292d6baebe73,2024-11-27,8129.39,19.75,2,2,420.16,Deportes,13
+771,Lynelle Heinlein,Indonesia,Perjuangan,735 Oakridge Terrace,2024-11-30,2,4796a327-fcc0-4c9f-b493-bae3d4f31058,2024-02-26,3008.95,5.38,3,3,62.72,Deportes,8
+772,Ilario Blodgett,Portugal,Aldeia,7 Sommers Lane,2024-09-25,2,24fb8fac-aba4-4396-ace5-0912b1a226d5,2024-09-06,7371.01,7.54,2,2,150.07,Salud,2
+773,Kalli Fallow,Mexico,Morelos,2 Schurz Plaza,2024-07-30,1,486d808b-6ad2-4cc3-8164-7f13999f0c1c,2024-12-20,2412.39,8.79,1,3,172.67,Ropa,4
+774,Steward Burbury,China,Huichang,6881 Mandrake Terrace,2025-02-13,3,2769a1dc-9503-4f57-bfc9-bab63d0f6c3f,2024-03-11,7114.4,13.43,4,2,64.57,Salud,13
+,Maxi Deverock,Philippines,Del Monte,7318 Lighthouse Bay Point,2024-09-21,1,cd6fc0cf-134e-4ff1-bd8a-136abf63678f,2025-01-25,4635.51,18.81,1,2,227.16,Electrónicos,13
+776,Mercie Patient,Russia,Dyurtyuli,0552 Troy Pass,2024-10-05,2,3781ecd2-87ee-4815-88c8-de43295ce037,2024-09-11,3227.75,14.0,2,1,146.1,Deportes,9
+777,Carl Gissing,Portugal,Soito,91 Thierer Court,2024-04-05,1,82d72c7d-3c6a-4c21-bc62-546b59e878c1,2024-10-02,364.35,17.4,3,2,335.37,Electrónicos,9
+778,Peggie Hammerton,Russia,Volkhovskiy,547 Express Lane,2024-08-26,2,c6778f84-9a4e-43b1-8791-c4d8f7661acf,2024-03-22,1140.3,14.44,1,1,206.89,Deportes,1
+,Darrelle Willmont,Indonesia,Sioah,91 Fulton Park,2024-08-22,1,3be0a4c3-e69b-420d-96cf-36a5ec05ab4f,2024-02-25,2089.77,14.24,3,3,406.19,Ropa,11
+780,Lyndsey Fillan,Sweden,Solna,6 Anderson Junction,2024-06-09,1,4d838a16-abce-4c27-b23a-81c6c8748cc8,2024-06-08,8610.49,16.21,4,2,160.34,Hogar,3
+781,Astrid Duran,China,Qinggang,02 Michigan Parkway,2024-08-27,3,3b9d5502-1701-4da9-b335-44e086ae8c0b,2024-12-13,7231.77,11.1,1,2,247.86,Ropa,15
+782,Dianemarie Gliddon,North Korea,Kowŏn-ŭp,217 High Crossing Way,2024-03-26,2,1c61b16b-2b93-4bce-a8b7-91b0e010a355,2024-07-03,4458.67,8.37,3,3,25.74,Electrónicos,15
+783,Olivie Saurin,Canada,Sainte-Anne-des-Monts,63898 Southridge Street,2024-05-24,2,2887ef86-ae85-4aaa-9a65-54343dc87725,2024-09-02,5138.01,6.81,4,2,290.93,Electrónicos,11
+784,Herminia Jurisic,China,Zhajin,7 Colorado Plaza,2024-02-24,3,b3139b8d-0b7f-4f13-ab0b-8ea73e3876d7,2024-08-22,4635.07,7.66,2,3,223.88,Ropa,11
+785,Fawne Lenard,Azerbaijan,Zaqatala,84693 Dwight Lane,2024-06-16,3,d334195e-c61b-4327-aa6f-937a693dbba1,2024-10-24,2964.55,12.64,1,1,76.85,Salud,2
+786,Pepe Fitzer,China,Liujiachang,86 Menomonie Plaza,2024-08-09,3,a6c2ef99-5343-4036-b1e1-a56561fd9e13,2024-03-05,5399.54,5.68,3,2,209.13,Salud,4
+,Dulcinea Meaddowcroft,Colombia,Montelíbano,43989 Lunder Circle,2024-04-15,2,7074e872-13f7-44b7-b3a3-2600c71a32aa,2024-08-01,8204.5,8.77,3,2,97.48,Ropa,11
+,Dorthea Salerno,Portugal,Carvalhais,2115 Maywood Park,2024-04-16,1,cd7d6c2f-df06-4ecc-b23c-3bf3f03d1964,2024-05-13,5211.55,18.98,1,1,21.39,Ropa,1
+,Sebastian Coots,Colombia,Canalete,6531 Vernon Crossing,2024-06-23,3,09daafd5-8f11-47f5-92bd-333c8006fc59,2024-07-21,8303.82,15.96,2,3,461.76,Electrónicos,13
+790,Chickie Glascott,Greece,Kavásilas,274 Westridge Junction,2024-04-21,1,4b60d00f-3659-42ab-9f3a-eb2fca8291f3,2024-07-11,2075.41,13.63,4,2,104.5,Hogar,15
+,Stan Chaim,Philippines,Cabiao,27 Truax Lane,2024-12-29,2,b5f34f01-baf5-4494-bbc7-9f7a2652b5be,2024-05-12,7045.46,12.25,3,3,380.45,Ropa,10
+792,Mame Dunkerley,Honduras,Corquín,8 Bunting Junction,2024-12-01,1,d73bb00d-8da2-400c-afc2-a2c3deb82c10,2024-05-09,1725.44,8.28,3,2,260.33,Hogar,4
+793,Dario Winckles,China,Wanzu,1 Leroy Circle,2024-10-30,3,5a0ec354-6df4-4f45-9f70-f7d24c7ca06e,2024-04-13,8885.58,7.66,4,3,192.61,Salud,8
+794,Dominga Upston,Indonesia,Biris Daja,0 Sachs Hill,2024-03-25,2,a9576925-7ecc-47cf-8e9f-e060b1c50501,2024-09-07,2212.77,7.81,3,1,351.38,Electrónicos,12
+795,Noam Badder,Argentina,Villa Las Rosas,7 Dryden Circle,2024-07-25,3,d46a315a-ee7b-44fd-b9ae-6ed10bb8549c,2025-01-22,9974.64,10.79,2,3,197.62,Salud,4
+796,Bernardine Goch,Russia,Khandagayty,655 La Follette Way,2024-04-08,3,5353c5c4-6d4d-4d4d-b9fa-86d0a6888807,2025-02-06,927.93,12.16,1,2,160.01,Hogar,14
+,Richie Shallow,France,Paris 15,73 Crownhardt Avenue,2024-07-21,1,9f807f16-2790-4b23-a2e9-6334ba23eea8,2024-12-11,6923.19,19.34,4,1,312.8,Salud,15
+798,Walt Rillatt,Canada,Moncton,79783 Glacier Hill Place,2024-07-28,3,878827f1-d8af-44ad-bd42-dc4e4ec8e1b6,2024-08-12,1754.45,15.42,4,1,462.87,Salud,11
+799,Pembroke Zoppie,Nigeria,Abeokuta,411 Killdeer Trail,2024-07-29,3,c43b7b0f-1d5f-4a02-b639-51462fb440e0,2025-01-22,7299.47,15.87,1,3,338.85,Deportes,11
+,Sharona Corking,Czech Republic,Valašská Bystřice,602 Grayhawk Trail,2024-06-26,1,f19c3d76-3398-43bf-8731-15165cb25fe4,2025-01-24,1720.29,19.77,4,3,68.52,Deportes,15
+801,Brockie Rois,Brazil,Astorga,859 Stone Corner Street,2024-12-27,2,47994966-c286-46af-8025-0af9bfadf605,2025-01-08,7456.41,12.93,2,3,99.83,Electrónicos,13
+802,Greg Berrane,Japan,Hamakita,7990 Declaration Crossing,2024-05-04,1,c2ca537d-3fb6-4fcf-9e63-d7ede35be2bf,2024-12-22,2327.89,17.02,3,3,379.14,Deportes,5
+803,Alberta Massow,United States,San Diego,32 Sheridan Crossing,2024-09-01,1,92b089a2-cb55-4cef-9367-d3d4f45a4a8d,2025-01-24,4187.35,16.69,3,1,164.33,Salud,12
+804,Fabiano Sex,China,Donglu,95302 Park Meadow Avenue,2024-07-20,3,e418c0b7-b9dc-4ccc-be10-e83dc04c1e2a,2024-06-17,9151.36,5.75,2,1,266.85,Hogar,10
+805,Kevan Gebbie,France,Longwy,88 Waxwing Avenue,2024-04-05,3,e97a1668-1adc-4a36-a646-ad90a22f6d99,2024-06-25,7604.11,7.64,2,3,100.09,Ropa,3
+806,Thaxter Franceschi,Jamaica,Stony Hill,0 Beilfuss Lane,2024-08-04,1,d3f79f68-7940-48bf-83d1-14d78a579277,2024-07-31,3178.6,19.38,2,2,80.42,Salud,15
+807,Manya Biggans,Portugal,Casa Nova,43 5th Point,2024-05-26,2,ca95986c-3eae-454d-b608-066cb237b150,2024-04-18,8099.55,12.21,4,1,393.86,Hogar,7
+808,Dennie Nursey,Honduras,El Triunfo,7990 Corry Trail,2024-04-21,2,68380e18-75c0-4ff9-b0a2-4699ff5b043d,2025-01-02,9071.06,7.23,4,3,4.48,Salud,11
+809,Niall Giraudy,Russia,Megion,8093 Jenna Avenue,2024-03-13,2,7488198f-11a7-41b2-9300-e09e76ec622a,2024-06-26,8451.71,9.16,2,3,455.63,Deportes,7
+,Tadd Goodboddy,Kuwait,Ar Riqqah,1 Stuart Crossing,2024-05-05,2,2aa50c7d-0fd6-4830-a213-107c91050c66,2024-08-29,3947.7,7.66,1,1,90.03,Ropa,8
+811,Etti Mardle,Netherlands,Ridderkerk,41 Del Mar Lane,2024-06-19,3,a1b286fd-a4e2-435c-8db1-e03c2a69f3e7,2024-11-04,3257.81,13.74,3,2,243.03,Deportes,14
+,Lawton Lothean,China,Qiaolin,6 Mitchell Drive,2024-05-08,3,4f5af134-a655-419a-b251-b504842a3553,2024-08-18,6425.95,11.85,2,2,408.59,Hogar,8
+,Abe Omond,China,Hekou,04 Gateway Terrace,2024-10-10,2,919173c9-5f79-486c-8e6a-ba9c438ea213,2024-05-04,4704.32,18.95,2,3,38.86,Ropa,6
+814,Yolane Challiss,Haiti,Gros Morne,26 Amoth Hill,2024-11-01,3,38b388e7-2122-4b4c-acce-7d12a1998f69,2024-03-14,4482.26,11.29,4,2,326.38,Deportes,11
+,Fiorenze Elmhurst,Montenegro,Lipci,083 Chive Hill,2025-02-04,3,efcd6e16-b372-4f2d-8126-4e66c6ae0d2c,2024-06-21,4223.22,13.47,2,2,28.98,Hogar,2
+,Christel Able,Laos,Vientiane,83770 1st Circle,2024-06-04,3,44197f93-9ddf-46da-84ce-64a26e2b94b9,2024-03-26,6956.93,6.74,1,3,346.59,Ropa,11
+817,Rickey Caveau,Nigeria,Gagarawa,82770 Portage Center,2025-01-05,3,13624a23-2c17-41b8-904d-29a45f581a21,2024-06-12,8121.54,14.92,4,3,432.28,Electrónicos,14
+818,Marlow Morhall,Croatia,Smokvica,28102 Oneill Trail,2024-03-24,3,41a7c72c-be37-451e-a412-89c48ba08e54,2024-03-26,935.96,10.61,4,3,428.04,Electrónicos,1
+819,Annabella Urpeth,Indonesia,Cikomara,40937 Prairieview Way,2024-07-25,2,61c6e17d-3b02-4751-a6bf-4bd03769b286,2024-03-12,247.21,12.18,2,2,277.8,Deportes,12
+,Siusan Boyland,China,Tomorlog,310 Pine View Avenue,2024-03-29,2,08c4eba6-1081-4cd1-8503-9e968a3eebb7,2024-09-11,9850.89,17.52,1,3,304.9,Electrónicos,12
+821,Arnold Churchouse,Poland,Kobylanka,23257 Buell Drive,2024-10-14,1,7e98ea21-e28a-4e62-99eb-38c6c2e1a512,2024-05-10,5951.53,19.81,1,3,281.6,Deportes,2
+,Genna Staddart,Sri Lanka,Horana South,28425 Tony Way,2024-03-27,1,001d1480-f2f8-46f1-8196-869908a0fa4e,2024-12-10,3172.15,19.26,4,3,484.6,Ropa,2
+,Poppy Bosche,Nigeria,Siluko,0606 Meadow Valley Trail,2024-07-07,3,ecffe0c8-c044-4d13-8748-e7dcdf6cff04,2024-04-23,8351.97,19.5,3,3,440.15,Electrónicos,6
+824,Consalve Wintour,Indonesia,Baran,66 New Castle Circle,2024-11-28,1,1757ef70-47cf-465a-9b5a-1374d08aa272,2024-12-16,5715.78,11.68,2,3,396.12,Electrónicos,7
+825,Nehemiah Killingworth,China,Muyi,27 Annamark Place,2024-02-18,1,de1d70e9-98fd-4bf4-9ec9-4c67fe452d4f,2024-07-26,8306.97,8.62,1,1,487.66,Ropa,4
+,Pat McLernon,China,Pengbu,1 Nelson Point,2024-12-02,3,a359a4e9-a364-48fa-b5f8-b40fb4daeb6f,2025-01-18,6754.59,19.63,2,2,203.15,Salud,9
+,Gaynor Aldine,Madagascar,Ambilobe,763 Manufacturers Drive,2024-10-02,1,0c32405e-c681-4faa-9b76-242ae7b1fde1,2024-11-17,2204.34,7.05,1,3,164.43,Salud,7
+828,Norma Buswell,Indonesia,Badung,5232 Mayer Court,2024-04-21,2,43f8e220-d2bf-4276-aa4a-a5e5915a133c,2024-03-27,716.16,17.19,1,2,224.94,Hogar,8
+829,Rodolph Bricket,Armenia,Tsaghkaber,8253 Sunfield Drive,2024-02-28,3,66a8ea93-f860-454c-9b9e-561e747015f7,2024-12-02,3835.06,12.99,4,2,337.61,Hogar,3
+830,Mariska Seers,China,Fuxing,28648 Melrose Point,2024-04-30,1,27eb2803-a98d-43c1-8fe5-df6741f8e2c0,2024-07-31,2702.45,12.66,1,3,263.75,Deportes,12
+,Denis Pettwood,China,Balbagay,93 Mayfield Street,2024-04-04,2,4f0a219f-c524-4792-9c35-1c6f6483a334,2024-04-21,8088.52,11.42,3,2,435.84,Salud,2
+832,Morgen MacAnellye,Portugal,Aranhas,8 Ludington Pass,2024-08-06,2,ffe9c8e0-9c7b-4b80-8faa-cbda231e29f5,2024-09-10,2984.68,6.05,3,3,245.69,Electrónicos,2
+833,Alexandrina Kobes,Afghanistan,Andkhōy,89419 Golf View Park,2024-10-31,2,a4121d69-7e23-4014-b1e9-785bebfc2cce,2024-12-02,1016.93,13.75,4,3,63.66,Deportes,8
+834,Zahara Pindell,Colombia,Chaparral,59 Caliangt Circle,2025-02-09,2,cc49f39c-2244-4d42-89d4-02eece41533d,2024-03-28,588.8,11.44,1,2,272.86,Hogar,11
+835,Tova Johansen,Indonesia,Karangbadar Kidul,7 Fallview Lane,2024-05-02,3,388df113-1dd6-4784-acfe-d9985e327723,2025-02-01,3939.19,19.12,2,2,55.31,Electrónicos,1
+,Fairleigh Castaignet,Vietnam,Thị Trấn Lâm,3047 Dryden Road,2024-06-23,3,55496e35-4bf5-4537-b1f6-a91408355a82,2024-10-01,808.08,12.76,4,3,428.97,Hogar,9
+837,Lefty MacCarrick,China,Xiaozhai,6 Texas Center,2024-05-15,2,1c7b81cd-26a8-42c5-af9a-d29c502f73b7,2024-03-09,3907.94,17.21,1,2,100.61,Ropa,10
+,Keven Emmatt,Brazil,São Francisco do Conde,086 Old Gate Street,2024-03-06,3,a255e136-387b-492f-9f90-cf8a071b6490,2024-05-25,5449.73,9.9,1,3,462.19,Salud,15
+839,Liam Sturdy,Mauritius,Souillac,249 Forster Center,2024-05-19,1,f1a88cd7-81c7-4f72-8d98-a7c1e6f6344c,2024-10-12,4527.37,11.74,3,2,369.88,Salud,11
+,Herbie Weed,Brazil,Anguera,34228 Bonner Trail,2025-02-13,2,3332054c-525e-4957-973c-ba61e066f944,2025-02-16,6006.28,11.62,4,1,337.52,Salud,5
+841,Dell Montford,Czech Republic,Hovězí,003 Bay Park,2024-11-13,3,80c6b37b-eadc-453b-a9ae-a4e3cbbe091e,2024-10-13,1420.57,10.24,2,2,421.89,Hogar,11
+842,Anthe Gleave,Sweden,Tullinge,35676 Acker Court,2024-04-27,3,f653f3c7-af72-468c-a67a-cf92177e2e44,2024-05-09,8446.09,5.87,2,3,169.28,Salud,9
+,Glynn Simmank,Sweden,Solna,6850 Express Court,2024-02-26,2,af026828-7cb7-42f3-ae3c-9b9a88de5ca4,2024-05-12,6164.76,13.52,1,1,183.34,Electrónicos,15
+844,Faina Emmison,Russia,Otrado-Kubanskoye,9899 Westend Plaza,2024-12-31,1,898c9beb-41ee-47f2-9ede-f54e700b827f,2024-11-13,3402.14,16.65,2,2,454.88,Salud,2
+845,Candy Peerman,Indonesia,Pojok,572 Continental Alley,2024-04-18,2,14333a95-7e51-4237-87cd-ed094432ae73,2024-10-29,8058.0,16.44,2,2,38.63,Ropa,9
+846,Christa Tokell,Kazakhstan,Pavlodar,36487 Mallory Point,2024-09-05,1,61f707e5-d086-439d-a6c3-cf84310bb75f,2025-01-19,7479.94,6.45,4,2,112.36,Hogar,7
+,Karlene Durtnall,China,Xinhua,9 Butternut Crossing,2024-05-07,3,4df192ed-71ee-41eb-aa69-b15c2f40331b,2024-06-03,4487.25,17.34,2,1,164.01,Ropa,13
+848,Ferdie Houseley,China,Dagsar,9 Green Parkway,2024-08-03,2,833dec80-be6b-4256-a168-5807177a0526,2024-10-09,1573.86,8.58,2,1,144.28,Deportes,3
+,Arleyne Christon,China,Yuandianhui,304 Stephen Point,2024-12-30,2,8766aa86-c3b9-4ae3-9d15-9d6da9693cfb,2024-10-16,2381.49,16.36,3,2,16.27,Deportes,1
+850,Meriel Woolward,China,Yaozhou,75901 Hollow Ridge Trail,2024-04-05,1,7f0a32a7-5b23-4346-acbd-96f76c56dd0a,2024-04-27,4216.86,10.84,4,3,264.14,Ropa,13
+851,Duke Cromblehome,China,Yashiga,4191 Donald Place,2024-06-21,2,dfe261b0-94a9-4330-91bb-78a831713619,2024-10-01,3990.03,19.03,3,1,166.72,Ropa,6
+852,Fredericka Gullam,Chile,Остров Пасхи,30 Hanson Parkway,2024-03-14,2,9017fff3-763d-476a-b130-4a29c51012f4,2024-04-20,2350.26,19.16,3,2,138.52,Hogar,1
+853,Barbaraanne McCowan,Indonesia,Gegernoong,3830 Rutledge Place,2024-05-15,1,b625bb9d-4399-41b6-b102-a0631ddc927d,2024-04-26,6353.26,17.42,2,1,118.6,Deportes,9
+854,Bobine Yegorev,South Africa,Ventersdorp,2 Reinke Court,2024-11-15,2,50327369-090f-48c4-8322-c9106326a2ea,2024-08-24,7795.06,7.1,2,2,438.93,Electrónicos,14
+855,Homere Powter,Czech Republic,Moravský Beroun,9273 Darwin Pass,2024-05-01,3,ee03b51b-154a-4582-b749-c018691abc8e,2024-11-28,6199.49,6.82,4,3,69.4,Electrónicos,12
+856,Arlana Connolly,South Africa,Midrand,36 Grover Center,2024-04-23,3,d2047de7-a786-4b4d-95a3-2b933cdc5abc,2024-05-12,3598.0,6.49,2,1,110.33,Salud,11
+,Kendre Rubinshtein,Luxembourg,Fentange,32040 Mayer Court,2024-05-23,1,f20bda5a-c1a3-433e-96e2-aa579639210c,2025-01-25,8538.61,5.99,3,3,378.17,Hogar,3
+,Joaquin Cossell,Indonesia,Tetebatu,15 Grover Terrace,2024-10-12,1,ebaca41f-1ed0-41d7-a571-186e437377a7,2024-07-16,9715.91,6.86,2,3,141.88,Deportes,12
+859,Nessie Tooke,Morocco,Mechrá Belqsiri,33 Magdeline Court,2024-12-22,2,673c352c-c8a9-45fc-a9a9-febd2c0f7f8d,2024-07-03,3585.7,11.99,3,3,133.97,Ropa,15
+860,Billie Covelle,Portugal,Sabugueiro,5 Anzinger Hill,2024-11-27,1,64e49a99-432f-4de8-bb32-fa767b079393,2024-11-14,3514.04,17.96,4,3,88.16,Ropa,5
+,Vilma Millgate,China,Luzhai,39 Meadow Vale Hill,2024-08-13,1,c733ec29-43cb-4791-96b1-90df3df7aa1d,2025-02-01,3296.72,9.78,4,3,278.0,Salud,2
+862,Suellen Tremellier,Venezuela,Tucupita,50 Mccormick Junction,2024-02-22,1,1f22e10b-f399-4635-9e1b-875161ff52ce,2024-03-25,8526.19,18.7,4,3,432.64,Salud,15
+,Lenci Loughran,Colombia,Rionegro,4627 Stuart Parkway,2024-03-04,1,c028ef65-fc19-4994-acff-909db0fea438,2024-05-18,2275.25,18.22,4,1,57.57,Deportes,2
+,Tymothy Christian,China,Zhen’an,2098 Lawn Crossing,2024-08-24,3,3546e105-7311-46b5-9b84-7b0bbec09fec,2024-12-24,531.43,6.42,3,2,226.85,Hogar,2
+,Marcelo Scates,China,Qiaoxi,2426 Utah Avenue,2024-07-19,2,efed6bc6-ff2d-4a8d-8527-a6b2a2fcc19d,2024-08-01,1509.76,13.08,3,1,119.1,Electrónicos,15
+866,Yankee Bonifazio,Portugal,São Pedro Gafanhoeira,1 Hagan Alley,2024-09-10,2,b0e313ca-4772-48d4-a417-773505d55a10,2024-10-24,2593.66,14.01,3,3,145.46,Ropa,15
+867,Vina Swanton,Indonesia,Gapluk,914 Fremont Pass,2024-08-11,2,1273cfa0-1a1b-4a8a-9f08-d5a94c9a29e8,2024-08-25,8258.84,12.34,1,1,314.58,Ropa,9
+868,Delphinia Copcutt,Sweden,Rättvik,15556 Sullivan Lane,2024-07-06,1,5f6e7800-fc1e-4a9d-b96e-3f85ba3875c5,2024-07-29,8104.24,15.54,4,2,458.62,Hogar,10
+869,Con Buttrick,France,Marne-la-Vallée,075 Swallow Road,2024-12-01,2,9d553198-5682-4753-9dda-9a6afcc355ce,2024-06-24,2181.24,19.8,3,1,296.81,Salud,6
+870,Cornelius Melsome,Argentina,Contraalmirante Cordero,176 Susan Crossing,2025-01-06,2,077d79b5-de64-4395-b76d-10aa9fa374d4,2024-12-31,2064.22,16.33,3,1,226.87,Deportes,3
+871,Car Pfeuffer,Vietnam,Trà Ôn,2530 Vermont Terrace,2024-11-26,2,306d566f-3f7b-4059-b54d-f8741db465b7,2024-08-31,5486.6,11.38,4,2,178.88,Deportes,3
+872,Jana Mabson,Philippines,Biga,36318 Crescent Oaks Parkway,2024-06-12,1,f6126552-0de2-41e8-8332-a34bb350f5b1,2024-11-21,1685.23,12.35,4,2,258.06,Electrónicos,3
+,Sheree Busk,France,Hagondange,881 Walton Alley,2025-01-04,2,7a6617c6-be84-4ee7-9e46-c0ab114cc47c,2025-01-14,3354.11,16.57,1,3,378.73,Deportes,3
+,Egbert Penhalurick,Philippines,Tucuran,02 Hansons Lane,2024-05-01,1,c965ae20-6298-4b39-a46c-950253bb0136,2024-09-29,3240.39,6.85,3,1,98.91,Electrónicos,3
+,Hal Kaming,Sweden,Tullinge,00293 Mockingbird Avenue,2024-04-08,1,d14446df-52cd-4b44-90f4-5db519228278,2024-02-27,3362.42,19.95,4,2,211.68,Deportes,4
+,Borden Weich,Ukraine,Hlyboka,42 Hanson Alley,2024-08-22,3,60cb9dcf-dcec-456b-ba38-ca351b5fc618,2024-08-16,9526.54,18.43,3,1,39.71,Deportes,9
+877,Denys Lassetter,Russia,Uglich,63 6th Terrace,2024-05-01,2,ad06f98e-53ed-4393-a3bc-358a24098f61,2024-05-12,2951.73,13.69,3,3,146.23,Electrónicos,5
+878,Terri Hartle,Indonesia,Hamonggolele,11 Ronald Regan Street,2024-09-25,1,832ca541-5211-4b44-8bc7-00d3d93e8a29,2024-09-16,2046.74,18.9,4,1,326.8,Ropa,4
+879,Johna Cyphus,Croatia,Velika,3 Mallory Hill,2024-10-30,1,d3beb6c2-e68b-49be-aec0-82649aa6d223,2024-11-20,4767.37,13.93,3,3,84.43,Ropa,12
+880,Kanya Terrazzo,Japan,Tatsuno,4 Oriole Center,2024-07-18,1,dbf49ea9-7521-4999-a41e-4a0b689a5b48,2024-10-14,316.37,16.11,1,3,219.74,Electrónicos,12
+881,Chloe Sellens,Indonesia,Kebon,42459 Namekagon Drive,2024-02-19,3,6f2aec6d-0c19-40b6-a842-fef9ae652a06,2024-10-17,5633.78,11.01,1,3,292.22,Hogar,8
+882,Jemima Craise,Portugal,Alhos Vedros,348 Harper Trail,2024-04-02,2,0085bc6e-0db2-47dc-b592-af00c00e4c33,2024-11-13,3398.01,11.05,2,2,48.35,Ropa,13
+883,Catlee Creddon,Egypt,Al Qanāyāt,46606 Stone Corner Circle,2024-03-06,2,ea451a66-252c-42a9-9b87-32bac16eef78,2024-08-12,6980.38,19.61,3,1,65.82,Electrónicos,8
+884,Nissie Dyble,Japan,Omigawa,21271 Pierstorff Junction,2024-08-28,2,40febac6-de0e-4fdd-9e92-5d4e8aa3c597,2024-04-29,8851.92,14.72,4,2,247.88,Hogar,8
+885,Dyann Schiefersten,Portugal,Poiares,8 Brentwood Lane,2024-03-06,1,587bcd88-64b9-4f47-9888-965e1a82c9c1,2024-08-18,8067.87,14.75,2,3,267.78,Hogar,8
+,Yulma Smitheman,Indonesia,Kadubetara,48 Laurel Circle,2025-02-05,2,4d6d2bcb-d145-4619-8683-92ba30edf08a,2024-03-18,3400.86,13.07,4,2,8.48,Electrónicos,13
+,Arvy Daout,China,Gengwan,939 Armistice Hill,2024-04-05,3,45dd52be-ff66-411b-a387-e48f5677e438,2024-12-13,4995.04,18.08,2,1,268.4,Salud,1
+,Mathilda Lehrmann,China,Shuigou,003 Summer Ridge Street,2025-01-18,2,02b33b11-1709-494d-b374-6ec6f6d6e064,2024-07-12,9750.48,14.64,1,2,492.7,Ropa,2
+889,Cornelia Bauduccio,American Samoa,Ta`ū,04 Farragut Lane,2024-07-25,2,8056f819-eff5-4810-ab74-6502dc594c4f,2024-11-30,3014.98,16.1,2,1,31.7,Electrónicos,14
+890,Courtney Borzone,Indonesia,Cipanas,49 Service Junction,2025-01-14,2,b0146040-537c-4e68-a1ab-c01bedbe4fa7,2024-04-24,167.42,18.45,4,1,161.45,Salud,4
+891,Ynes Snodin,Mali,Kolondiéba,55405 Delaware Trail,2024-06-02,1,6b45ee03-9516-412d-8c89-bc03aecad7f5,2025-01-14,8641.28,9.16,3,2,195.39,Deportes,12
+892,Kelsi Castillo,France,Grenoble,9996 Arapahoe Lane,2024-08-29,1,35436c43-48d1-49f9-81b5-a641262f74dc,2024-06-19,9259.37,8.96,2,1,158.55,Salud,11
+,Delia Boatwright,United States,Dallas,08063 Bonner Drive,2024-02-25,3,7f80e4b7-d26c-4516-9c21-dfa66dec3259,2024-12-24,1561.0,11.6,3,2,303.01,Hogar,13
+894,Ive Vidgeon,Guatemala,Chiantla,51268 Wayridge Place,2024-09-18,1,621e8b78-4d4b-4de4-bca2-4a00440b0c87,2024-12-16,302.26,8.99,1,2,217.69,Salud,12
+895,Elisa Mendez,Guinea,Pita,0 Pepper Wood Crossing,2025-01-07,3,297e6593-f0b1-4d5c-926f-866626aa40ab,2024-11-10,9012.1,7.61,4,1,458.85,Deportes,12
+896,Clifford Mehew,Bangladesh,Jamālpur,02 Waubesa Plaza,2025-01-23,1,dd3eb379-1031-4eb5-9940-5beb3a9b5947,2024-02-29,6217.4,7.27,2,2,156.6,Ropa,9
+897,Dallon D'Errico,Sweden,Stockholm,98845 Rockefeller Way,2024-04-20,1,a3c7ed7b-84f2-459d-af5d-202e9e2a2fbe,2024-10-10,9776.07,12.28,2,2,296.34,Hogar,4
+898,Junina Kedward,China,Lifuta,71127 Fallview Point,2024-06-26,3,e74b8a28-8c33-42c1-86b3-aa8bcc05a54a,2024-11-04,2620.46,19.29,4,1,379.51,Hogar,2
+899,Goran Adhams,China,Daduo,042 Cambridge Terrace,2024-05-26,3,769ade7b-368a-4b0f-acb6-5b3c66ce441f,2024-11-08,8326.01,10.59,1,3,404.32,Ropa,15
+,Sella Grube,China,Kuntong,5 Bartelt Point,2025-01-08,3,10ea5ecd-8549-4391-a1be-621bcbc1ecfe,2025-02-13,6634.13,18.03,1,2,338.34,Deportes,12
+901,Beaufort Fumagalli,Peru,Usicayos,97 Coleman Road,2024-03-26,3,b3ffa3b9-070f-431a-978b-105fd15584b1,2024-11-06,6055.75,16.39,1,1,139.44,Salud,7
+902,Almeria Bellew,Portugal,Vale das Mós,315 Bayside Court,2025-01-20,2,2d678a1b-e2a5-4ca6-8cdd-8076f16bdc29,2025-02-01,1361.07,12.95,4,1,26.56,Electrónicos,9
+903,Amie Huggons,Indonesia,Sitiarjo,80135 Sullivan Trail,2024-12-29,1,2d7739fe-a08a-4dc1-a887-3ba0070fa08a,2024-09-04,7222.14,7.68,3,1,143.03,Hogar,6
+904,Deeanne Wolver,Kuwait,Az Zawr,6 Summit Avenue,2024-09-29,1,8efe2c9f-7b9a-4e73-8633-d4a33dc42c4c,2024-02-24,837.28,16.99,1,1,305.62,Deportes,10
+,Lonni Arndtsen,Portugal,Vila do Bispo,9799 Stuart Way,2024-04-13,2,2c702bac-d8ce-45d3-8bcb-690a5604448c,2024-09-18,7761.31,16.84,3,2,410.2,Ropa,9
+906,Tamra Artist,Indonesia,Wahang Dua,79175 Dottie Lane,2024-07-01,2,e5c89a1e-8d66-4cc2-8c3f-352cf705d38a,2024-08-07,5125.93,18.62,2,3,9.05,Hogar,1
+907,Dasya Nuccitelli,Indonesia,Banjar Baleagung,22885 Butternut Trail,2024-08-24,1,6b55ed24-3c1d-4cce-bd51-0133d87d562e,2024-09-18,4776.97,13.78,1,3,168.43,Ropa,1
+908,Joya Bagenal,Bangladesh,Lālmohan,129 Dapin Point,2024-06-01,1,08f41154-8d7c-4faa-bf1a-52d268aa438d,2024-03-31,2816.47,18.41,2,3,398.73,Ropa,7
+,Gisella Durnian,Portugal,Azenhas do Mar,54945 Lawn Pass,2024-07-10,2,54025016-6260-4535-a61d-0e951b8c6005,2024-11-30,9384.18,8.77,1,2,295.59,Electrónicos,15
+910,Etti Itzakovitz,Ireland,Virginia,6945 New Castle Center,2024-12-05,3,5d32ece1-5255-41aa-9722-d5e43b6b8f76,2024-09-17,8943.89,11.01,1,3,142.57,Electrónicos,10
+911,Dell Gorrie,Greece,Kalávryta,6 Commercial Circle,2024-11-13,3,f63c272b-c24c-4b35-ab25-d7357b62ff57,2024-05-01,6850.92,13.21,4,2,192.26,Deportes,5
+912,Gussy Tambling,Portugal,Galveias,27139 Norway Maple Place,2024-09-29,1,74d1963d-997b-49fa-a198-1a494f64bf1f,2024-08-02,3740.26,18.35,1,3,431.74,Deportes,8
+913,Rhea Baldery,Moldova,Ungheni,4331 Ruskin Pass,2024-08-01,1,c1fc119b-7396-49f3-acad-bb6dfca14011,2024-08-08,8299.39,15.11,2,3,271.23,Hogar,14
+914,Sheffie Whopples,Netherlands,Katwijk,3573 Mayfield Crossing,2024-11-29,1,3b9fe8f7-712a-4ac6-aab6-9d9e3a02b418,2024-09-14,772.83,13.08,4,2,188.23,Deportes,1
+915,Chet Fowkes,Malaysia,Ipoh,10 Twin Pines Alley,2024-12-02,3,f3a5e059-f6d8-426f-b665-8390650026d7,2024-06-27,5211.02,10.5,4,3,107.67,Hogar,5
+916,Horten Hun,Russia,Dubinino,5578 Twin Pines Alley,2024-12-29,3,a3240e31-107b-46be-805a-83e366a97a78,2024-12-02,7519.74,11.22,3,2,446.63,Salud,12
+917,Briney Bratchell,Ireland,Dungarvan,3533 Shoshone Street,2024-06-08,3,43031b98-f47f-4f62-8bbc-32559b6acca2,2024-08-29,8670.3,15.77,3,2,340.24,Salud,8
+918,Sylvester Winsbury,Iran,Naqadeh,970 High Crossing Drive,2024-04-04,3,acede028-b472-40f5-9fa5-da279fa19a9c,2025-02-04,9727.5,19.98,2,3,261.04,Ropa,1
+919,Ernestine Risbridge,Guinea-Bissau,Bissau,6 Eggendart Drive,2025-02-01,3,69888de0-6d48-4875-a49e-26cba1501e2a,2024-07-08,5059.24,8.24,3,3,440.89,Ropa,2
+,Hilliard Brecknell,Albania,Vërtop,70694 Duke Lane,2024-09-05,1,c7a6ee46-58df-4169-9e87-ea311cd4451e,2024-10-30,6717.47,13.92,3,1,283.82,Salud,13
+921,Carmina Gimert,Vietnam,Thị Trấn Tam Điệp,46987 Sutherland Parkway,2024-04-20,1,3afff587-b6b6-4538-9107-01a114f8209e,2024-04-23,6163.57,13.33,1,1,429.73,Electrónicos,3
+922,Halsy Smorthit,Nauru,Anibare,2569 Del Mar Court,2024-12-04,3,55acad0c-e09e-40a4-861c-f6932cd6c3c2,2024-09-07,4822.7,6.17,2,2,337.31,Salud,1
+,Josefina Meaking,Russia,Stodolishche,28 Stoughton Street,2024-07-15,3,19e357e2-c1ea-4603-987d-dd457c454b40,2024-06-19,5347.05,15.82,3,1,419.23,Electrónicos,3
+924,Callean Villa,Indonesia,Aemura,43 Maple Wood Circle,2025-01-31,1,baea3a69-d6ef-4f11-a2a8-9344ed280633,2024-04-18,3423.57,5.2,2,3,0.22,Ropa,9
+925,Bertram Piperley,Philippines,Dumlan,281 Roth Place,2024-09-04,2,42042aa3-ed7f-4417-900b-fb998a53bc91,2024-10-27,3588.64,16.3,2,2,217.26,Ropa,3
+,Ernest Mazzia,Indonesia,Bendosari,38344 Gulseth Center,2024-12-13,3,57a6b76a-781b-45a1-acca-8b51651f71ec,2024-11-16,1340.51,18.85,1,3,78.19,Electrónicos,10
+927,Marthena Beentjes,North Korea,Yŏnggwang-ŭp,05064 Rutledge Way,2024-12-30,2,49e5984c-8c04-4963-acde-e6535252a894,2025-01-30,7638.38,10.98,3,3,43.42,Electrónicos,15
+928,Maureen Romney,Philippines,Tudela,91 Novick Parkway,2024-08-25,3,97abf8e5-0b6b-4224-8af5-dc3424c75134,2024-09-10,8985.06,8.25,2,1,301.21,Electrónicos,14
+929,Jerrilyn Brinkler,Indonesia,Cijangkar,3271 Helena Alley,2024-03-12,1,eb4858e6-cfbb-4084-900f-6cb2fe5de280,2024-06-12,9313.48,10.91,3,1,295.56,Salud,7
+930,Tabbie Stannus,Philippines,Vigan,5334 Cherokee Parkway,2024-10-05,2,f5d1311e-d9c7-4e1a-a0e2-613ce8fc5044,2024-10-21,452.18,11.46,1,2,434.89,Hogar,4
+,Emmy Gostage,China,Jishi,7 Dapin Terrace,2025-01-16,2,f1a0c8f2-06c7-4463-b696-24ca08081a10,2024-10-20,1683.67,12.94,2,3,246.56,Hogar,14
+,Deck Stiegers,Croatia,Domašinec,3543 Colorado Street,2024-04-19,2,9efe4917-1815-48a4-bb0d-6579d7747160,2024-03-05,6029.23,12.31,3,3,53.86,Ropa,9
+933,Charmane Bisatt,Greece,Chrysoúpolis,34207 Mallard Plaza,2024-03-21,2,d1fac347-25c0-4be6-9a59-e79f11443436,2024-08-28,9928.5,10.64,2,3,98.87,Electrónicos,7
+934,Dyan Dinsale,Sweden,Stockholm,92129 Nancy Junction,2024-11-08,3,f125525c-c9e2-4fdd-9abe-5c02c9ac4e7b,2024-10-03,6483.13,15.45,4,1,330.17,Salud,6
+,Lamond Deschlein,Indonesia,Sangkulirang,90 Holmberg Plaza,2024-11-18,3,54e38102-fa3c-4275-aae9-acf48d08920d,2024-11-27,2180.96,7.08,3,2,471.9,Salud,13
+,Ian MacCague,Japan,Sendai-shi,439 Petterle Lane,2024-07-05,3,54e795bc-37c3-4ed3-93e6-57997b33b216,2024-09-28,2901.17,8.98,2,2,423.36,Ropa,6
+937,Rani Playle,Poland,Szczurowa,62 Lakewood Hill,2024-09-26,1,11f74084-dd37-4fe4-aacb-f52d7c23208f,2024-12-18,6943.36,6.08,3,3,180.73,Deportes,8
+938,Roobbie Kinnane,Indonesia,Tambarangan,7034 Riverside Park,2024-12-03,2,1f135f61-7151-4429-a345-bac5f94bf9d9,2024-11-23,1636.59,6.69,4,2,12.42,Electrónicos,11
+939,Lonni Ensor,Portugal,Figueira,89118 Butternut Parkway,2024-10-20,3,2abd3ffa-8f7f-4123-a83b-c90c75d193dd,2025-01-22,7925.86,6.99,2,1,86.55,Salud,2
+940,Hortensia Muckloe,Bulgaria,Sozopol,042 Hallows Place,2024-10-10,2,71958732-8c97-415d-88e0-bfba496a1df3,2024-10-31,5062.57,15.34,2,1,451.08,Salud,9
+941,Gradey Gibberd,Syria,Al Mushannaf,7 Scofield Court,2024-12-26,3,45b16974-24ad-4737-8e51-7377e7073ce4,2025-02-04,4967.59,8.11,2,2,317.79,Salud,3
+942,Vin Branchflower,Brazil,Pompéia,6457 Butterfield Pass,2024-02-23,3,0183c966-61a2-4079-953e-739b45716612,2024-03-08,2255.64,6.78,3,1,489.57,Electrónicos,11
+,Mandy Farrer,Philippines,Tayug,936 Roth Drive,2024-05-13,3,19274915-d0e7-4aa7-bccb-70c18c285554,2024-04-05,7268.84,8.27,2,1,446.14,Salud,12
+,Caspar Rickell,China,Huangtian,5298 Calypso Plaza,2024-09-07,3,2154a10c-3597-4350-8262-47bad93a23db,2024-07-25,7017.6,13.99,1,2,92.39,Ropa,5
+945,Quinlan Deluca,Morocco,Moulay Abdallah,5505 Moose Plaza,2024-08-27,1,8fead7c0-b62e-4671-933a-aaa30bcdfd18,2024-04-15,186.45,14.47,1,1,285.13,Hogar,8
+946,Kin Farren,Kazakhstan,Taldykorgan,0 Ridge Oak Alley,2024-10-13,2,afcf51e9-5643-4ca3-930c-9579d9f4e908,2024-08-27,4790.34,12.36,1,1,117.93,Salud,9
+947,Tracey Meneyer,Argentina,Garupá,06 Northport Junction,2024-11-27,1,43ca7725-e05b-4fd4-be15-9283c8e0c4d3,2024-09-23,264.39,11.33,3,2,430.87,Salud,5
+948,Wayland Poll,Belarus,Kastsyukovichy,06143 Victoria Road,2025-01-30,1,0606a7a7-103f-4c83-a9c9-e574b5d38f03,2025-01-31,4563.49,9.34,1,1,198.56,Electrónicos,10
+949,Enos Redmire,United Kingdom,Walton,7 Michigan Avenue,2024-09-24,2,0a21a0af-8bb2-4852-9f2d-b0898d09978a,2024-06-18,2977.07,11.41,3,1,465.63,Salud,2
+950,Elisabet Purveys,Serbia,Pančevo,3 Blaine Hill,2024-04-24,1,7cc71162-a1ea-4f4b-a277-3de5d57501ff,2024-12-03,5803.32,14.04,3,1,178.67,Electrónicos,7
+951,Florencia ffrench Beytagh,Indonesia,Wolowona,8 Arizona Alley,2024-08-22,3,759762c9-ee9f-4bb9-8f4b-0617fbbfa7a1,2024-12-17,1669.14,11.0,2,1,430.09,Electrónicos,10
+952,Gussie Murrill,Indonesia,Jepat Kidul,751 Killdeer Road,2024-10-02,3,f40b2f74-6f66-49b5-9e17-ec03a7c2da84,2025-02-09,3718.28,18.46,2,1,88.69,Salud,7
+,Cammie Tattersall,Russia,Tsurib,1820 Menomonie Court,2024-11-26,1,dea69071-9322-4091-bf11-5911f01cd0dc,2024-05-03,6503.1,5.8,3,3,471.66,Ropa,8
+954,Woodrow Pietzker,Jordan,Ma'an,7987 Moose Lane,2024-08-03,2,a98dcfd5-fdee-4d00-87e7-d41c23b03f64,2024-05-20,1944.11,15.03,2,2,221.47,Hogar,2
+,Ara Schellig,China,Malin,336 Bartillon Circle,2024-12-24,2,a361753a-930a-46e1-b72a-d2ebe9f1e3cb,2024-11-19,9777.92,18.76,3,3,441.87,Salud,1
+956,Arvie De'Ath,China,Ma’an,204 Leroy Alley,2024-05-14,2,2b53ca5d-ab06-4fb2-8e9b-7352b477e52f,2025-02-05,4827.63,6.34,3,2,448.02,Ropa,13
+957,Cale Stribling,Russia,Novominskaya,1 Northview Hill,2024-06-08,2,8e4171e6-cd1e-4a09-9641-570d436b50cc,2024-09-09,1300.58,8.07,1,1,182.43,Salud,3
+958,Elinor Durban,Portugal,Mina de São Domingos,17706 Springs Point,2025-01-16,3,463e4213-aafa-4344-af0c-1c4eebd33a7e,2024-05-11,718.24,19.39,2,3,348.12,Electrónicos,15
+,Dougie Kington,Nigeria,Zungeru,81 Forest Dale Trail,2024-04-02,1,4f07d766-ee34-4238-ae95-f0d75f135167,2024-03-03,5787.08,13.67,1,3,482.38,Ropa,2
+960,Humphrey Vinck,China,Jiuquan,491 Hagan Avenue,2024-12-19,3,f43d8c91-9633-481d-8356-8ea0dcc02170,2024-08-07,4256.87,12.44,3,1,345.66,Ropa,11
+961,Kayne Mungane,Uruguay,Cardal,0 Kensington Street,2024-04-29,1,abddb9a0-a645-4cf1-b967-1569409c383e,2024-09-27,6116.89,15.94,3,3,197.13,Electrónicos,5
+962,Stillmann Agglione,China,Jinta,5 Forest Run Circle,2024-10-09,2,eff77a52-460c-4522-9c53-fbff4f922739,2024-12-29,8587.09,14.88,2,3,30.92,Salud,14
+963,Haskell Finney,Indonesia,Cibojong,15788 Elka Drive,2024-05-08,1,bad0e5bf-c538-4de3-9a60-186fd64f691e,2025-02-14,9226.47,6.83,2,1,210.05,Deportes,3
+964,Loella Cawse,France,Béziers,256 Coleman Hill,2024-07-20,1,d87e86b7-59a2-4484-ab4b-4fdec4607ba3,2024-11-08,9880.21,9.99,4,2,383.05,Hogar,6
+965,Danette Manginot,China,Jinsha,1778 Esch Court,2024-12-17,1,c22791a9-c31c-4bd9-b8d7-7a36ca7bb48a,2025-01-14,288.98,13.94,3,3,423.26,Ropa,4
+,Carroll McCrudden,Portugal,Ribeiro,1522 Garrison Pass,2024-08-06,2,4ff967d9-167c-4cb1-bf5a-17b7441b700d,2024-07-02,8255.45,19.28,3,2,439.27,Ropa,8
+967,Janeva Pennino,Peru,Junín,58 Moulton Way,2024-08-28,1,5b834e2c-d425-42b9-bf24-5e145bb91891,2025-01-16,6363.59,18.22,3,2,131.36,Hogar,9
+968,Warren Petschel,Nicaragua,San José de Cusmapa,2 Village Green Hill,2025-01-08,2,61b1f8d9-6f9f-4119-970d-70703b6810de,2024-04-13,7632.64,11.94,1,1,440.61,Deportes,15
+969,Yuri Asson,Iran,Varazqān,89081 8th Street,2024-11-27,3,0e4e93c5-4b3e-4f80-8757-f8e2536729f9,2024-02-28,7254.06,11.8,2,2,261.97,Deportes,15
+970,Coriss Bardey,Indonesia,Lebak Timur,0550 Sunfield Plaza,2024-08-15,3,4bd4ee09-7bea-4ad5-9f8a-cdeb880527ba,2024-04-19,4185.52,10.43,4,1,426.05,Salud,11
+971,Vicky Powder,Palestinian Territory,Bethlehem,47828 Utah Trail,2024-04-24,1,2d9b3d4f-a204-4609-9bdc-be702ed71357,2024-08-21,276.74,15.76,3,1,62.09,Salud,14
+972,Cleavland St. John,Brazil,Pinheiro,9984 North Trail,2024-07-21,3,625b959d-d993-4695-8e11-7d65f37b2e92,2024-06-11,2998.99,18.56,1,3,9.45,Electrónicos,4
+973,Ruddy Clausen-Thue,China,Sandaogou,4840 Springview Alley,2024-04-27,2,ee21d359-4df0-49c8-802e-c90c860f5adc,2024-07-16,3882.72,17.25,3,2,352.34,Ropa,5
+974,Saundra Allderidge,Azerbaijan,Lankaran,826 Sugar Pass,2024-09-28,1,3212b1d6-be28-4e4a-89e3-0dfa1ad7a3a6,2024-09-28,8577.96,11.34,4,3,26.07,Deportes,3
+975,Lowrance Giacubo,China,Huilong,56786 Springview Crossing,2024-05-15,1,75a98201-4dff-4af3-a5a7-56c85757c68d,2024-05-05,4663.52,19.2,1,3,416.57,Hogar,1
+976,Baird Mulqueen,Tunisia,Menzel Bourguiba,2 Truax Terrace,2024-12-20,1,2b567497-32e8-435c-aba6-d12a6c33eb97,2025-01-16,8481.58,13.15,4,2,80.18,Hogar,3
+977,Olwen Davidavidovics,Ukraine,Markivka,84303 Lukken Street,2025-01-19,1,a4c311fc-6205-4408-8418-4eb34f3bc85a,2024-02-21,5490.61,16.56,4,3,219.84,Electrónicos,8
+978,Sheeree Davidovitz,Indonesia,Sudo,042 Helena Way,2024-07-22,2,01da4650-7644-4bf3-b535-f257e45e51a3,2024-02-17,8690.5,7.55,4,1,189.69,Deportes,12
+979,Anthiathia Ziehms,Sweden,Trollhättan,83611 Browning Trail,2024-09-06,3,30a38fcf-23a3-4e13-858e-78a905f73cee,2024-08-19,2240.91,5.98,4,2,364.97,Ropa,10
+980,Alasteir Robertazzi,Panama,San Vicente de Bique,558 Farragut Plaza,2024-09-10,1,d4104969-ab78-4eb0-8031-22d24cd19ee8,2024-10-02,6068.16,19.39,3,3,285.77,Electrónicos,7
+981,Ferdinande McKimmie,Poland,Pokój,78758 Clove Crossing,2025-02-16,1,19ea5116-a4cd-42f8-a028-95eb7d8362e2,2024-04-14,4950.48,5.26,4,3,436.77,Deportes,7
+982,Loree Priestman,Ecuador,Boca Suno,6 Esker Trail,2025-01-21,3,804549c3-5c99-4bc3-8e8c-423983b40aec,2024-04-09,5065.52,15.78,1,2,471.98,Electrónicos,13
+983,Phaidra Margaritelli,Russia,Rasskazovo,58663 Loomis Junction,2024-08-06,3,485114ec-c0a4-4198-aea2-484fe93d56a2,2024-06-01,9858.77,9.39,3,2,169.87,Deportes,10
+984,Beverlie Durgan,Indonesia,Rancabungur,5922 Fieldstone Lane,2024-12-23,3,fa64e8d6-b4c8-40bd-a538-f5ceecbe738b,2024-05-15,1223.06,9.12,1,2,105.64,Ropa,7
+985,Adara O'Fogerty,Indonesia,Jepat Kidul,25983 Golf Pass,2024-03-18,1,3f34a3cf-a6c7-410a-94be-2e854c04ccc8,2025-02-12,3877.74,17.26,3,3,433.76,Ropa,14
+986,Sonnie Skeeles,Indonesia,Tembeling,5493 Pleasure Plaza,2024-11-21,1,0ef7b1b2-0bf1-4cbd-88d8-2142983a5fd9,2024-03-17,2476.61,15.13,3,2,345.41,Salud,1
+987,Lydia Tollerfield,Russia,Dulyapino,874 Kingsford Junction,2025-01-03,2,5687964e-82e4-4ad9-9bfa-bcd7958d668c,2024-08-23,8949.42,14.38,2,2,491.87,Electrónicos,11
+988,Roberto Mussotti,Indonesia,Krajan Baru,50 Brickson Park Junction,2024-08-17,1,06e86abb-4fa2-4ac7-a791-12d22a287a36,2024-03-28,8341.57,18.54,2,1,6.72,Deportes,3
+989,Georgena Crooke,China,Chengbei,406 Fallview Road,2024-11-17,1,f46b1129-b76c-450c-b55a-d5d7b03b41b5,2024-10-30,1125.56,19.17,4,2,68.15,Hogar,10
+990,Rossie Whitelock,Italy,Milano,8 Muir Way,2024-11-30,3,fe67cdaa-a0d4-4b26-b93f-acbe4186a9a5,2024-02-22,2057.69,10.24,4,2,193.5,Deportes,15
+,Liza Mattson,Czech Republic,Nový Malín,59 Fairview Road,2024-03-13,1,4900a798-b511-482d-87e3-2e737b037c99,2024-07-22,1752.15,8.04,3,1,240.13,Hogar,11
+992,Alric Sawbridge,Bolivia,Charagua,50610 Waywood Avenue,2025-01-20,2,97a2d6e9-b751-4c40-a548-bad0098af58b,2024-12-03,8691.24,9.76,1,2,365.05,Hogar,14
+993,Hildagarde Kuhl,China,Sanxi,19 Brown Alley,2024-08-16,3,a269ee3d-cc15-40fc-a790-94dc5330ac8a,2025-01-31,6465.82,11.52,2,3,108.42,Salud,1
+,Zarah Piwall,China,Lingqiao,08 Fisk Place,2024-09-30,2,6ffc2e30-cc27-41b0-a884-78741b6ec51b,2024-09-16,9625.39,16.59,2,1,19.05,Ropa,13
+995,Braden Wank,China,Shaba,4 Jenifer Alley,2024-10-04,3,e5f9acc1-526d-4072-aad9-9aaef559d8d9,2024-12-31,2300.29,7.96,1,1,104.49,Salud,6
+996,Vania Daniells,Philippines,Candoni,74287 Susan Trail,2025-01-06,2,a9d2a53b-8bc9-4208-a5b2-0b81c20ef10d,2024-07-30,3656.83,6.48,1,2,51.25,Hogar,1
+997,Laetitia Ouldcott,New Zealand,Winton,39 Sherman Crossing,2025-01-10,1,2418ddc4-3948-41ca-8d53-60fd9bcaf3fa,2024-05-03,8907.26,13.2,4,1,384.93,Electrónicos,4
+,Deane Extal,Czech Republic,Cheb,93602 Kropf Drive,2024-09-13,3,63856c67-cab5-4817-b14e-9b6e9fcc4bc8,2024-06-05,1436.93,18.84,1,1,409.09,Electrónicos,10
+999,Claude Ashness,Russia,Romanovskaya,43328 Novick Avenue,2024-07-23,3,b2035b24-b951-409b-9de4-b0d9a37e8ee9,2024-03-23,6372.45,19.52,4,2,179.13,Electrónicos,1
+1000,Roseanne Rigard,China,Amgalang,98 New Castle Place,2024-03-19,1,dcc18264-5f85-4aee-b6c9-6bf0bbb63930,2024-04-09,9484.89,11.6,1,1,468.46,Salud,13
+,Sharona Corking,Czech Republic,Valašská Bystřice,602 Grayhawk Trail,2024-06-26,1,f19c3d76-3398-43bf-8731-15165cb25fe4,2025-01-24,1720.29,19.77,4,3,68.52,Deportes,15
+801,Brockie Rois,Brazil,Astorga,859 Stone Corner Street,2024-12-27,2,47994966-c286-46af-8025-0af9bfadf605,2025-01-08,7456.41,12.93,2,3,99.83,Electrónicos,13
+802,Greg Berrane,Japan,Hamakita,7990 Declaration Crossing,2024-05-04,1,c2ca537d-3fb6-4fcf-9e63-d7ede35be2bf,2024-12-22,2327.89,17.02,3,3,379.14,Deportes,5
+803,Alberta Massow,United States,San Diego,32 Sheridan Crossing,2024-09-01,1,92b089a2-cb55-4cef-9367-d3d4f45a4a8d,2025-01-24,4187.35,16.69,3,1,164.33,Salud,12
+804,Fabiano Sex,China,Donglu,95302 Park Meadow Avenue,2024-07-20,3,e418c0b7-b9dc-4ccc-be10-e83dc04c1e2a,2024-06-17,9151.36,5.75,2,1,266.85,Hogar,10
+805,Kevan Gebbie,France,Longwy,88 Waxwing Avenue,2024-04-05,3,e97a1668-1adc-4a36-a646-ad90a22f6d99,2024-06-25,7604.11,7.64,2,3,100.09,Ropa,3
+806,Thaxter Franceschi,Jamaica,Stony Hill,0 Beilfuss Lane,2024-08-04,1,d3f79f68-7940-48bf-83d1-14d78a579277,2024-07-31,3178.6,19.38,2,2,80.42,Salud,15
+807,Manya Biggans,Portugal,Casa Nova,43 5th Point,2024-05-26,2,ca95986c-3eae-454d-b608-066cb237b150,2024-04-18,8099.55,12.21,4,1,393.86,Hogar,7
+808,Dennie Nursey,Honduras,El Triunfo,7990 Corry Trail,2024-04-21,2,68380e18-75c0-4ff9-b0a2-4699ff5b043d,2025-01-02,9071.06,7.23,4,3,4.48,Salud,11
+809,Niall Giraudy,Russia,Megion,8093 Jenna Avenue,2024-03-13,2,7488198f-11a7-41b2-9300-e09e76ec622a,2024-06-26,8451.71,9.16,2,3,455.63,Deportes,7
+,Tadd Goodboddy,Kuwait,Ar Riqqah,1 Stuart Crossing,2024-05-05,2,2aa50c7d-0fd6-4830-a213-107c91050c66,2024-08-29,3947.7,7.66,1,1,90.03,Ropa,8
+811,Etti Mardle,Netherlands,Ridderkerk,41 Del Mar Lane,2024-06-19,3,a1b286fd-a4e2-435c-8db1-e03c2a69f3e7,2024-11-04,3257.81,13.74,3,2,243.03,Deportes,14
+,Lawton Lothean,China,Qiaolin,6 Mitchell Drive,2024-05-08,3,4f5af134-a655-419a-b251-b504842a3553,2024-08-18,6425.95,11.85,2,2,408.59,Hogar,8
+,Abe Omond,China,Hekou,04 Gateway Terrace,2024-10-10,2,919173c9-5f79-486c-8e6a-ba9c438ea213,2024-05-04,4704.32,18.95,2,3,38.86,Ropa,6
+814,Yolane Challiss,Haiti,Gros Morne,26 Amoth Hill,2024-11-01,3,38b388e7-2122-4b4c-acce-7d12a1998f69,2024-03-14,4482.26,11.29,4,2,326.38,Deportes,11
+,Fiorenze Elmhurst,Montenegro,Lipci,083 Chive Hill,2025-02-04,3,efcd6e16-b372-4f2d-8126-4e66c6ae0d2c,2024-06-21,4223.22,13.47,2,2,28.98,Hogar,2
+,Christel Able,Laos,Vientiane,83770 1st Circle,2024-06-04,3,44197f93-9ddf-46da-84ce-64a26e2b94b9,2024-03-26,6956.93,6.74,1,3,346.59,Ropa,11
+817,Rickey Caveau,Nigeria,Gagarawa,82770 Portage Center,2025-01-05,3,13624a23-2c17-41b8-904d-29a45f581a21,2024-06-12,8121.54,14.92,4,3,432.28,Electrónicos,14
+818,Marlow Morhall,Croatia,Smokvica,28102 Oneill Trail,2024-03-24,3,41a7c72c-be37-451e-a412-89c48ba08e54,2024-03-26,935.96,10.61,4,3,428.04,Electrónicos,1
+819,Annabella Urpeth,Indonesia,Cikomara,40937 Prairieview Way,2024-07-25,2,61c6e17d-3b02-4751-a6bf-4bd03769b286,2024-03-12,247.21,12.18,2,2,277.8,Deportes,12
+,Siusan Boyland,China,Tomorlog,310 Pine View Avenue,2024-03-29,2,08c4eba6-1081-4cd1-8503-9e968a3eebb7,2024-09-11,9850.89,17.52,1,3,304.9,Electrónicos,12
+821,Arnold Churchouse,Poland,Kobylanka,23257 Buell Drive,2024-10-14,1,7e98ea21-e28a-4e62-99eb-38c6c2e1a512,2024-05-10,5951.53,19.81,1,3,281.6,Deportes,2
+,Genna Staddart,Sri Lanka,Horana South,28425 Tony Way,2024-03-27,1,001d1480-f2f8-46f1-8196-869908a0fa4e,2024-12-10,3172.15,19.26,4,3,484.6,Ropa,2
+,Poppy Bosche,Nigeria,Siluko,0606 Meadow Valley Trail,2024-07-07,3,ecffe0c8-c044-4d13-8748-e7dcdf6cff04,2024-04-23,8351.97,19.5,3,3,440.15,Electrónicos,6
+824,Consalve Wintour,Indonesia,Baran,66 New Castle Circle,2024-11-28,1,1757ef70-47cf-465a-9b5a-1374d08aa272,2024-12-16,5715.78,11.68,2,3,396.12,Electrónicos,7
+825,Nehemiah Killingworth,China,Muyi,27 Annamark Place,2024-02-18,1,de1d70e9-98fd-4bf4-9ec9-4c67fe452d4f,2024-07-26,8306.97,8.62,1,1,487.66,Ropa,4
+,Pat McLernon,China,Pengbu,1 Nelson Point,2024-12-02,3,a359a4e9-a364-48fa-b5f8-b40fb4daeb6f,2025-01-18,6754.59,19.63,2,2,203.15,Salud,9
+,Gaynor Aldine,Madagascar,Ambilobe,763 Manufacturers Drive,2024-10-02,1,0c32405e-c681-4faa-9b76-242ae7b1fde1,2024-11-17,2204.34,7.05,1,3,164.43,Salud,7
+828,Norma Buswell,Indonesia,Badung,5232 Mayer Court,2024-04-21,2,43f8e220-d2bf-4276-aa4a-a5e5915a133c,2024-03-27,716.16,17.19,1,2,224.94,Hogar,8
+829,Rodolph Bricket,Armenia,Tsaghkaber,8253 Sunfield Drive,2024-02-28,3,66a8ea93-f860-454c-9b9e-561e747015f7,2024-12-02,3835.06,12.99,4,2,337.61,Hogar,3
+830,Mariska Seers,China,Fuxing,28648 Melrose Point,2024-04-30,1,27eb2803-a98d-43c1-8fe5-df6741f8e2c0,2024-07-31,2702.45,12.66,1,3,263.75,Deportes,12
+,Denis Pettwood,China,Balbagay,93 Mayfield Street,2024-04-04,2,4f0a219f-c524-4792-9c35-1c6f6483a334,2024-04-21,8088.52,11.42,3,2,435.84,Salud,2
+832,Morgen MacAnellye,Portugal,Aranhas,8 Ludington Pass,2024-08-06,2,ffe9c8e0-9c7b-4b80-8faa-cbda231e29f5,2024-09-10,2984.68,6.05,3,3,245.69,Electrónicos,2
+833,Alexandrina Kobes,Afghanistan,Andkhōy,89419 Golf View Park,2024-10-31,2,a4121d69-7e23-4014-b1e9-785bebfc2cce,2024-12-02,1016.93,13.75,4,3,63.66,Deportes,8
+834,Zahara Pindell,Colombia,Chaparral,59 Caliangt Circle,2025-02-09,2,cc49f39c-2244-4d42-89d4-02eece41533d,2024-03-28,588.8,11.44,1,2,272.86,Hogar,11
+835,Tova Johansen,Indonesia,Karangbadar Kidul,7 Fallview Lane,2024-05-02,3,388df113-1dd6-4784-acfe-d9985e327723,2025-02-01,3939.19,19.12,2,2,55.31,Electrónicos,1
+,Fairleigh Castaignet,Vietnam,Thị Trấn Lâm,3047 Dryden Road,2024-06-23,3,55496e35-4bf5-4537-b1f6-a91408355a82,2024-10-01,808.08,12.76,4,3,428.97,Hogar,9
+837,Lefty MacCarrick,China,Xiaozhai,6 Texas Center,2024-05-15,2,1c7b81cd-26a8-42c5-af9a-d29c502f73b7,2024-03-09,3907.94,17.21,1,2,100.61,Ropa,10
+,Keven Emmatt,Brazil,São Francisco do Conde,086 Old Gate Street,2024-03-06,3,a255e136-387b-492f-9f90-cf8a071b6490,2024-05-25,5449.73,9.9,1,3,462.19,Salud,15
+839,Liam Sturdy,Mauritius,Souillac,249 Forster Center,2024-05-19,1,f1a88cd7-81c7-4f72-8d98-a7c1e6f6344c,2024-10-12,4527.37,11.74,3,2,369.88,Salud,11
+,Herbie Weed,Brazil,Anguera,34228 Bonner Trail,2025-02-13,2,3332054c-525e-4957-973c-ba61e066f944,2025-02-16,6006.28,11.62,4,1,337.52,Salud,5
+841,Dell Montford,Czech Republic,Hovězí,003 Bay Park,2024-11-13,3,80c6b37b-eadc-453b-a9ae-a4e3cbbe091e,2024-10-13,1420.57,10.24,2,2,421.89,Hogar,11
+842,Anthe Gleave,Sweden,Tullinge,35676 Acker Court,2024-04-27,3,f653f3c7-af72-468c-a67a-cf92177e2e44,2024-05-09,8446.09,5.87,2,3,169.28,Salud,9
+,Glynn Simmank,Sweden,Solna,6850 Express Court,2024-02-26,2,af026828-7cb7-42f3-ae3c-9b9a88de5ca4,2024-05-12,6164.76,13.52,1,1,183.34,Electrónicos,15
+844,Faina Emmison,Russia,Otrado-Kubanskoye,9899 Westend Plaza,2024-12-31,1,898c9beb-41ee-47f2-9ede-f54e700b827f,2024-11-13,3402.14,16.65,2,2,454.88,Salud,2
+845,Candy Peerman,Indonesia,Pojok,572 Continental Alley,2024-04-18,2,14333a95-7e51-4237-87cd-ed094432ae73,2024-10-29,8058.0,16.44,2,2,38.63,Ropa,9
+846,Christa Tokell,Kazakhstan,Pavlodar,36487 Mallory Point,2024-09-05,1,61f707e5-d086-439d-a6c3-cf84310bb75f,2025-01-19,7479.94,6.45,4,2,112.36,Hogar,7
+,Karlene Durtnall,China,Xinhua,9 Butternut Crossing,2024-05-07,3,4df192ed-71ee-41eb-aa69-b15c2f40331b,2024-06-03,4487.25,17.34,2,1,164.01,Ropa,13
+848,Ferdie Houseley,China,Dagsar,9 Green Parkway,2024-08-03,2,833dec80-be6b-4256-a168-5807177a0526,2024-10-09,1573.86,8.58,2,1,144.28,Deportes,3
+,Arleyne Christon,China,Yuandianhui,304 Stephen Point,2024-12-30,2,8766aa86-c3b9-4ae3-9d15-9d6da9693cfb,2024-10-16,2381.49,16.36,3,2,16.27,Deportes,1
+850,Meriel Woolward,China,Yaozhou,75901 Hollow Ridge Trail,2024-04-05,1,7f0a32a7-5b23-4346-acbd-96f76c56dd0a,2024-04-27,4216.86,10.84,4,3,264.14,Ropa,13
+851,Duke Cromblehome,China,Yashiga,4191 Donald Place,2024-06-21,2,dfe261b0-94a9-4330-91bb-78a831713619,2024-10-01,3990.03,19.03,3,1,166.72,Ropa,6
+852,Fredericka Gullam,Chile,Остров Пасхи,30 Hanson Parkway,2024-03-14,2,9017fff3-763d-476a-b130-4a29c51012f4,2024-04-20,2350.26,19.16,3,2,138.52,Hogar,1
+853,Barbaraanne McCowan,Indonesia,Gegernoong,3830 Rutledge Place,2024-05-15,1,b625bb9d-4399-41b6-b102-a0631ddc927d,2024-04-26,6353.26,17.42,2,1,118.6,Deportes,9
+854,Bobine Yegorev,South Africa,Ventersdorp,2 Reinke Court,2024-11-15,2,50327369-090f-48c4-8322-c9106326a2ea,2024-08-24,7795.06,7.1,2,2,438.93,Electrónicos,14
+855,Homere Powter,Czech Republic,Moravský Beroun,9273 Darwin Pass,2024-05-01,3,ee03b51b-154a-4582-b749-c018691abc8e,2024-11-28,6199.49,6.82,4,3,69.4,Electrónicos,12
+856,Arlana Connolly,South Africa,Midrand,36 Grover Center,2024-04-23,3,d2047de7-a786-4b4d-95a3-2b933cdc5abc,2024-05-12,3598.0,6.49,2,1,110.33,Salud,11
+,Kendre Rubinshtein,Luxembourg,Fentange,32040 Mayer Court,2024-05-23,1,f20bda5a-c1a3-433e-96e2-aa579639210c,2025-01-25,8538.61,5.99,3,3,378.17,Hogar,3
+,Joaquin Cossell,Indonesia,Tetebatu,15 Grover Terrace,2024-10-12,1,ebaca41f-1ed0-41d7-a571-186e437377a7,2024-07-16,9715.91,6.86,2,3,141.88,Deportes,12
+859,Nessie Tooke,Morocco,Mechrá Belqsiri,33 Magdeline Court,2024-12-22,2,673c352c-c8a9-45fc-a9a9-febd2c0f7f8d,2024-07-03,3585.7,11.99,3,3,133.97,Ropa,15
+860,Billie Covelle,Portugal,Sabugueiro,5 Anzinger Hill,2024-11-27,1,64e49a99-432f-4de8-bb32-fa767b079393,2024-11-14,3514.04,17.96,4,3,88.16,Ropa,5
+,Vilma Millgate,China,Luzhai,39 Meadow Vale Hill,2024-08-13,1,c733ec29-43cb-4791-96b1-90df3df7aa1d,2025-02-01,3296.72,9.78,4,3,278.0,Salud,2
+862,Suellen Tremellier,Venezuela,Tucupita,50 Mccormick Junction,2024-02-22,1,1f22e10b-f399-4635-9e1b-875161ff52ce,2024-03-25,8526.19,18.7,4,3,432.64,Salud,15
+,Lenci Loughran,Colombia,Rionegro,4627 Stuart Parkway,2024-03-04,1,c028ef65-fc19-4994-acff-909db0fea438,2024-05-18,2275.25,18.22,4,1,57.57,Deportes,2
+,Tymothy Christian,China,Zhen’an,2098 Lawn Crossing,2024-08-24,3,3546e105-7311-46b5-9b84-7b0bbec09fec,2024-12-24,531.43,6.42,3,2,226.85,Hogar,2
+,Marcelo Scates,China,Qiaoxi,2426 Utah Avenue,2024-07-19,2,efed6bc6-ff2d-4a8d-8527-a6b2a2fcc19d,2024-08-01,1509.76,13.08,3,1,119.1,Electrónicos,15
+866,Yankee Bonifazio,Portugal,São Pedro Gafanhoeira,1 Hagan Alley,2024-09-10,2,b0e313ca-4772-48d4-a417-773505d55a10,2024-10-24,2593.66,14.01,3,3,145.46,Ropa,15
+867,Vina Swanton,Indonesia,Gapluk,914 Fremont Pass,2024-08-11,2,1273cfa0-1a1b-4a8a-9f08-d5a94c9a29e8,2024-08-25,8258.84,12.34,1,1,314.58,Ropa,9
+868,Delphinia Copcutt,Sweden,Rättvik,15556 Sullivan Lane,2024-07-06,1,5f6e7800-fc1e-4a9d-b96e-3f85ba3875c5,2024-07-29,8104.24,15.54,4,2,458.62,Hogar,10
+869,Con Buttrick,France,Marne-la-Vallée,075 Swallow Road,2024-12-01,2,9d553198-5682-4753-9dda-9a6afcc355ce,2024-06-24,2181.24,19.8,3,1,296.81,Salud,6
+870,Cornelius Melsome,Argentina,Contraalmirante Cordero,176 Susan Crossing,2025-01-06,2,077d79b5-de64-4395-b76d-10aa9fa374d4,2024-12-31,2064.22,16.33,3,1,226.87,Deportes,3
+871,Car Pfeuffer,Vietnam,Trà Ôn,2530 Vermont Terrace,2024-11-26,2,306d566f-3f7b-4059-b54d-f8741db465b7,2024-08-31,5486.6,11.38,4,2,178.88,Deportes,3
+872,Jana Mabson,Philippines,Biga,36318 Crescent Oaks Parkway,2024-06-12,1,f6126552-0de2-41e8-8332-a34bb350f5b1,2024-11-21,1685.23,12.35,4,2,258.06,Electrónicos,3
+,Sheree Busk,France,Hagondange,881 Walton Alley,2025-01-04,2,7a6617c6-be84-4ee7-9e46-c0ab114cc47c,2025-01-14,3354.11,16.57,1,3,378.73,Deportes,3
+,Egbert Penhalurick,Philippines,Tucuran,02 Hansons Lane,2024-05-01,1,c965ae20-6298-4b39-a46c-950253bb0136,2024-09-29,3240.39,6.85,3,1,98.91,Electrónicos,3
+,Hal Kaming,Sweden,Tullinge,00293 Mockingbird Avenue,2024-04-08,1,d14446df-52cd-4b44-90f4-5db519228278,2024-02-27,3362.42,19.95,4,2,211.68,Deportes,4
+,Borden Weich,Ukraine,Hlyboka,42 Hanson Alley,2024-08-22,3,60cb9dcf-dcec-456b-ba38-ca351b5fc618,2024-08-16,9526.54,18.43,3,1,39.71,Deportes,9
+877,Denys Lassetter,Russia,Uglich,63 6th Terrace,2024-05-01,2,ad06f98e-53ed-4393-a3bc-358a24098f61,2024-05-12,2951.73,13.69,3,3,146.23,Electrónicos,5
+878,Terri Hartle,Indonesia,Hamonggolele,11 Ronald Regan Street,2024-09-25,1,832ca541-5211-4b44-8bc7-00d3d93e8a29,2024-09-16,2046.74,18.9,4,1,326.8,Ropa,4
+879,Johna Cyphus,Croatia,Velika,3 Mallory Hill,2024-10-30,1,d3beb6c2-e68b-49be-aec0-82649aa6d223,2024-11-20,4767.37,13.93,3,3,84.43,Ropa,12
+880,Kanya Terrazzo,Japan,Tatsuno,4 Oriole Center,2024-07-18,1,dbf49ea9-7521-4999-a41e-4a0b689a5b48,2024-10-14,316.37,16.11,1,3,219.74,Electrónicos,12
+881,Chloe Sellens,Indonesia,Kebon,42459 Namekagon Drive,2024-02-19,3,6f2aec6d-0c19-40b6-a842-fef9ae652a06,2024-10-17,5633.78,11.01,1,3,292.22,Hogar,8
+882,Jemima Craise,Portugal,Alhos Vedros,348 Harper Trail,2024-04-02,2,0085bc6e-0db2-47dc-b592-af00c00e4c33,2024-11-13,3398.01,11.05,2,2,48.35,Ropa,13
+883,Catlee Creddon,Egypt,Al Qanāyāt,46606 Stone Corner Circle,2024-03-06,2,ea451a66-252c-42a9-9b87-32bac16eef78,2024-08-12,6980.38,19.61,3,1,65.82,Electrónicos,8
+884,Nissie Dyble,Japan,Omigawa,21271 Pierstorff Junction,2024-08-28,2,40febac6-de0e-4fdd-9e92-5d4e8aa3c597,2024-04-29,8851.92,14.72,4,2,247.88,Hogar,8
+885,Dyann Schiefersten,Portugal,Poiares,8 Brentwood Lane,2024-03-06,1,587bcd88-64b9-4f47-9888-965e1a82c9c1,2024-08-18,8067.87,14.75,2,3,267.78,Hogar,8
+,Yulma Smitheman,Indonesia,Kadubetara,48 Laurel Circle,2025-02-05,2,4d6d2bcb-d145-4619-8683-92ba30edf08a,2024-03-18,3400.86,13.07,4,2,8.48,Electrónicos,13
+,Arvy Daout,China,Gengwan,939 Armistice Hill,2024-04-05,3,45dd52be-ff66-411b-a387-e48f5677e438,2024-12-13,4995.04,18.08,2,1,268.4,Salud,1
+,Mathilda Lehrmann,China,Shuigou,003 Summer Ridge Street,2025-01-18,2,02b33b11-1709-494d-b374-6ec6f6d6e064,2024-07-12,9750.48,14.64,1,2,492.7,Ropa,2
+889,Cornelia Bauduccio,American Samoa,Ta`ū,04 Farragut Lane,2024-07-25,2,8056f819-eff5-4810-ab74-6502dc594c4f,2024-11-30,3014.98,16.1,2,1,31.7,Electrónicos,14
+890,Courtney Borzone,Indonesia,Cipanas,49 Service Junction,2025-01-14,2,b0146040-537c-4e68-a1ab-c01bedbe4fa7,2024-04-24,167.42,18.45,4,1,161.45,Salud,4
+891,Ynes Snodin,Mali,Kolondiéba,55405 Delaware Trail,2024-06-02,1,6b45ee03-9516-412d-8c89-bc03aecad7f5,2025-01-14,8641.28,9.16,3,2,195.39,Deportes,12
+892,Kelsi Castillo,France,Grenoble,9996 Arapahoe Lane,2024-08-29,1,35436c43-48d1-49f9-81b5-a641262f74dc,2024-06-19,9259.37,8.96,2,1,158.55,Salud,11
+,Delia Boatwright,United States,Dallas,08063 Bonner Drive,2024-02-25,3,7f80e4b7-d26c-4516-9c21-dfa66dec3259,2024-12-24,1561.0,11.6,3,2,303.01,Hogar,13
+894,Ive Vidgeon,Guatemala,Chiantla,51268 Wayridge Place,2024-09-18,1,621e8b78-4d4b-4de4-bca2-4a00440b0c87,2024-12-16,302.26,8.99,1,2,217.69,Salud,12
+895,Elisa Mendez,Guinea,Pita,0 Pepper Wood Crossing,2025-01-07,3,297e6593-f0b1-4d5c-926f-866626aa40ab,2024-11-10,9012.1,7.61,4,1,458.85,Deportes,12
+896,Clifford Mehew,Bangladesh,Jamālpur,02 Waubesa Plaza,2025-01-23,1,dd3eb379-1031-4eb5-9940-5beb3a9b5947,2024-02-29,6217.4,7.27,2,2,156.6,Ropa,9
+897,Dallon D'Errico,Sweden,Stockholm,98845 Rockefeller Way,2024-04-20,1,a3c7ed7b-84f2-459d-af5d-202e9e2a2fbe,2024-10-10,9776.07,12.28,2,2,296.34,Hogar,4
+898,Junina Kedward,China,Lifuta,71127 Fallview Point,2024-06-26,3,e74b8a28-8c33-42c1-86b3-aa8bcc05a54a,2024-11-04,2620.46,19.29,4,1,379.51,Hogar,2
+899,Goran Adhams,China,Daduo,042 Cambridge Terrace,2024-05-26,3,769ade7b-368a-4b0f-acb6-5b3c66ce441f,2024-11-08,8326.01,10.59,1,3,404.32,Ropa,15
+,Sella Grube,China,Kuntong,5 Bartelt Point,2025-01-08,3,10ea5ecd-8549-4391-a1be-621bcbc1ecfe,2025-02-13,6634.13,18.03,1,2,338.34,Deportes,12
+901,Beaufort Fumagalli,Peru,Usicayos,97 Coleman Road,2024-03-26,3,b3ffa3b9-070f-431a-978b-105fd15584b1,2024-11-06,6055.75,16.39,1,1,139.44,Salud,7
+902,Almeria Bellew,Portugal,Vale das Mós,315 Bayside Court,2025-01-20,2,2d678a1b-e2a5-4ca6-8cdd-8076f16bdc29,2025-02-01,1361.07,12.95,4,1,26.56,Electrónicos,9
+903,Amie Huggons,Indonesia,Sitiarjo,80135 Sullivan Trail,2024-12-29,1,2d7739fe-a08a-4dc1-a887-3ba0070fa08a,2024-09-04,7222.14,7.68,3,1,143.03,Hogar,6
+904,Deeanne Wolver,Kuwait,Az Zawr,6 Summit Avenue,2024-09-29,1,8efe2c9f-7b9a-4e73-8633-d4a33dc42c4c,2024-02-24,837.28,16.99,1,1,305.62,Deportes,10
+,Lonni Arndtsen,Portugal,Vila do Bispo,9799 Stuart Way,2024-04-13,2,2c702bac-d8ce-45d3-8bcb-690a5604448c,2024-09-18,7761.31,16.84,3,2,410.2,Ropa,9
+906,Tamra Artist,Indonesia,Wahang Dua,79175 Dottie Lane,2024-07-01,2,e5c89a1e-8d66-4cc2-8c3f-352cf705d38a,2024-08-07,5125.93,18.62,2,3,9.05,Hogar,1
+907,Dasya Nuccitelli,Indonesia,Banjar Baleagung,22885 Butternut Trail,2024-08-24,1,6b55ed24-3c1d-4cce-bd51-0133d87d562e,2024-09-18,4776.97,13.78,1,3,168.43,Ropa,1
+908,Joya Bagenal,Bangladesh,Lālmohan,129 Dapin Point,2024-06-01,1,08f41154-8d7c-4faa-bf1a-52d268aa438d,2024-03-31,2816.47,18.41,2,3,398.73,Ropa,7
+,Gisella Durnian,Portugal,Azenhas do Mar,54945 Lawn Pass,2024-07-10,2,54025016-6260-4535-a61d-0e951b8c6005,2024-11-30,9384.18,8.77,1,2,295.59,Electrónicos,15
+910,Etti Itzakovitz,Ireland,Virginia,6945 New Castle Center,2024-12-05,3,5d32ece1-5255-41aa-9722-d5e43b6b8f76,2024-09-17,8943.89,11.01,1,3,142.57,Electrónicos,10
+911,Dell Gorrie,Greece,Kalávryta,6 Commercial Circle,2024-11-13,3,f63c272b-c24c-4b35-ab25-d7357b62ff57,2024-05-01,6850.92,13.21,4,2,192.26,Deportes,5
+912,Gussy Tambling,Portugal,Galveias,27139 Norway Maple Place,2024-09-29,1,74d1963d-997b-49fa-a198-1a494f64bf1f,2024-08-02,3740.26,18.35,1,3,431.74,Deportes,8
+913,Rhea Baldery,Moldova,Ungheni,4331 Ruskin Pass,2024-08-01,1,c1fc119b-7396-49f3-acad-bb6dfca14011,2024-08-08,8299.39,15.11,2,3,271.23,Hogar,14
+914,Sheffie Whopples,Netherlands,Katwijk,3573 Mayfield Crossing,2024-11-29,1,3b9fe8f7-712a-4ac6-aab6-9d9e3a02b418,2024-09-14,772.83,13.08,4,2,188.23,Deportes,1
+915,Chet Fowkes,Malaysia,Ipoh,10 Twin Pines Alley,2024-12-02,3,f3a5e059-f6d8-426f-b665-8390650026d7,2024-06-27,5211.02,10.5,4,3,107.67,Hogar,5
+916,Horten Hun,Russia,Dubinino,5578 Twin Pines Alley,2024-12-29,3,a3240e31-107b-46be-805a-83e366a97a78,2024-12-02,7519.74,11.22,3,2,446.63,Salud,12
+917,Briney Bratchell,Ireland,Dungarvan,3533 Shoshone Street,2024-06-08,3,43031b98-f47f-4f62-8bbc-32559b6acca2,2024-08-29,8670.3,15.77,3,2,340.24,Salud,8
+918,Sylvester Winsbury,Iran,Naqadeh,970 High Crossing Drive,2024-04-04,3,acede028-b472-40f5-9fa5-da279fa19a9c,2025-02-04,9727.5,19.98,2,3,261.04,Ropa,1
+919,Ernestine Risbridge,Guinea-Bissau,Bissau,6 Eggendart Drive,2025-02-01,3,69888de0-6d48-4875-a49e-26cba1501e2a,2024-07-08,5059.24,8.24,3,3,440.89,Ropa,2
+,Hilliard Brecknell,Albania,Vërtop,70694 Duke Lane,2024-09-05,1,c7a6ee46-58df-4169-9e87-ea311cd4451e,2024-10-30,6717.47,13.92,3,1,283.82,Salud,13
+921,Carmina Gimert,Vietnam,Thị Trấn Tam Điệp,46987 Sutherland Parkway,2024-04-20,1,3afff587-b6b6-4538-9107-01a114f8209e,2024-04-23,6163.57,13.33,1,1,429.73,Electrónicos,3
+922,Halsy Smorthit,Nauru,Anibare,2569 Del Mar Court,2024-12-04,3,55acad0c-e09e-40a4-861c-f6932cd6c3c2,2024-09-07,4822.7,6.17,2,2,337.31,Salud,1
+,Josefina Meaking,Russia,Stodolishche,28 Stoughton Street,2024-07-15,3,19e357e2-c1ea-4603-987d-dd457c454b40,2024-06-19,5347.05,15.82,3,1,419.23,Electrónicos,3
+924,Callean Villa,Indonesia,Aemura,43 Maple Wood Circle,2025-01-31,1,baea3a69-d6ef-4f11-a2a8-9344ed280633,2024-04-18,3423.57,5.2,2,3,0.22,Ropa,9
+925,Bertram Piperley,Philippines,Dumlan,281 Roth Place,2024-09-04,2,42042aa3-ed7f-4417-900b-fb998a53bc91,2024-10-27,3588.64,16.3,2,2,217.26,Ropa,3
+,Ernest Mazzia,Indonesia,Bendosari,38344 Gulseth Center,2024-12-13,3,57a6b76a-781b-45a1-acca-8b51651f71ec,2024-11-16,1340.51,18.85,1,3,78.19,Electrónicos,10
+927,Marthena Beentjes,North Korea,Yŏnggwang-ŭp,05064 Rutledge Way,2024-12-30,2,49e5984c-8c04-4963-acde-e6535252a894,2025-01-30,7638.38,10.98,3,3,43.42,Electrónicos,15
+928,Maureen Romney,Philippines,Tudela,91 Novick Parkway,2024-08-25,3,97abf8e5-0b6b-4224-8af5-dc3424c75134,2024-09-10,8985.06,8.25,2,1,301.21,Electrónicos,14
+929,Jerrilyn Brinkler,Indonesia,Cijangkar,3271 Helena Alley,2024-03-12,1,eb4858e6-cfbb-4084-900f-6cb2fe5de280,2024-06-12,9313.48,10.91,3,1,295.56,Salud,7
+930,Tabbie Stannus,Philippines,Vigan,5334 Cherokee Parkway,2024-10-05,2,f5d1311e-d9c7-4e1a-a0e2-613ce8fc5044,2024-10-21,452.18,11.46,1,2,434.89,Hogar,4
+,Emmy Gostage,China,Jishi,7 Dapin Terrace,2025-01-16,2,f1a0c8f2-06c7-4463-b696-24ca08081a10,2024-10-20,1683.67,12.94,2,3,246.56,Hogar,14
+,Deck Stiegers,Croatia,Domašinec,3543 Colorado Street,2024-04-19,2,9efe4917-1815-48a4-bb0d-6579d7747160,2024-03-05,6029.23,12.31,3,3,53.86,Ropa,9
+933,Charmane Bisatt,Greece,Chrysoúpolis,34207 Mallard Plaza,2024-03-21,2,d1fac347-25c0-4be6-9a59-e79f11443436,2024-08-28,9928.5,10.64,2,3,98.87,Electrónicos,7
+934,Dyan Dinsale,Sweden,Stockholm,92129 Nancy Junction,2024-11-08,3,f125525c-c9e2-4fdd-9abe-5c02c9ac4e7b,2024-10-03,6483.13,15.45,4,1,330.17,Salud,6
+,Lamond Deschlein,Indonesia,Sangkulirang,90 Holmberg Plaza,2024-11-18,3,54e38102-fa3c-4275-aae9-acf48d08920d,2024-11-27,2180.96,7.08,3,2,471.9,Salud,13
+,Ian MacCague,Japan,Sendai-shi,439 Petterle Lane,2024-07-05,3,54e795bc-37c3-4ed3-93e6-57997b33b216,2024-09-28,2901.17,8.98,2,2,423.36,Ropa,6
+937,Rani Playle,Poland,Szczurowa,62 Lakewood Hill,2024-09-26,1,11f74084-dd37-4fe4-aacb-f52d7c23208f,2024-12-18,6943.36,6.08,3,3,180.73,Deportes,8
+938,Roobbie Kinnane,Indonesia,Tambarangan,7034 Riverside Park,2024-12-03,2,1f135f61-7151-4429-a345-bac5f94bf9d9,2024-11-23,1636.59,6.69,4,2,12.42,Electrónicos,11
+939,Lonni Ensor,Portugal,Figueira,89118 Butternut Parkway,2024-10-20,3,2abd3ffa-8f7f-4123-a83b-c90c75d193dd,2025-01-22,7925.86,6.99,2,1,86.55,Salud,2
+940,Hortensia Muckloe,Bulgaria,Sozopol,042 Hallows Place,2024-10-10,2,71958732-8c97-415d-88e0-bfba496a1df3,2024-10-31,5062.57,15.34,2,1,451.08,Salud,9
+941,Gradey Gibberd,Syria,Al Mushannaf,7 Scofield Court,2024-12-26,3,45b16974-24ad-4737-8e51-7377e7073ce4,2025-02-04,4967.59,8.11,2,2,317.79,Salud,3
+942,Vin Branchflower,Brazil,Pompéia,6457 Butterfield Pass,2024-02-23,3,0183c966-61a2-4079-953e-739b45716612,2024-03-08,2255.64,6.78,3,1,489.57,Electrónicos,11
+,Mandy Farrer,Philippines,Tayug,936 Roth Drive,2024-05-13,3,19274915-d0e7-4aa7-bccb-70c18c285554,2024-04-05,7268.84,8.27,2,1,446.14,Salud,12
+,Caspar Rickell,China,Huangtian,5298 Calypso Plaza,2024-09-07,3,2154a10c-3597-4350-8262-47bad93a23db,2024-07-25,7017.6,13.99,1,2,92.39,Ropa,5
+945,Quinlan Deluca,Morocco,Moulay Abdallah,5505 Moose Plaza,2024-08-27,1,8fead7c0-b62e-4671-933a-aaa30bcdfd18,2024-04-15,186.45,14.47,1,1,285.13,Hogar,8
+946,Kin Farren,Kazakhstan,Taldykorgan,0 Ridge Oak Alley,2024-10-13,2,afcf51e9-5643-4ca3-930c-9579d9f4e908,2024-08-27,4790.34,12.36,1,1,117.93,Salud,9
+947,Tracey Meneyer,Argentina,Garupá,06 Northport Junction,2024-11-27,1,43ca7725-e05b-4fd4-be15-9283c8e0c4d3,2024-09-23,264.39,11.33,3,2,430.87,Salud,5
+948,Wayland Poll,Belarus,Kastsyukovichy,06143 Victoria Road,2025-01-30,1,0606a7a7-103f-4c83-a9c9-e574b5d38f03,2025-01-31,4563.49,9.34,1,1,198.56,Electrónicos,10
+949,Enos Redmire,United Kingdom,Walton,7 Michigan Avenue,2024-09-24,2,0a21a0af-8bb2-4852-9f2d-b0898d09978a,2024-06-18,2977.07,11.41,3,1,465.63,Salud,2
+950,Elisabet Purveys,Serbia,Pančevo,3 Blaine Hill,2024-04-24,1,7cc71162-a1ea-4f4b-a277-3de5d57501ff,2024-12-03,5803.32,14.04,3,1,178.67,Electrónicos,7
+951,Florencia ffrench Beytagh,Indonesia,Wolowona,8 Arizona Alley,2024-08-22,3,759762c9-ee9f-4bb9-8f4b-0617fbbfa7a1,2024-12-17,1669.14,11.0,2,1,430.09,Electrónicos,10
+952,Gussie Murrill,Indonesia,Jepat Kidul,751 Killdeer Road,2024-10-02,3,f40b2f74-6f66-49b5-9e17-ec03a7c2da84,2025-02-09,3718.28,18.46,2,1,88.69,Salud,7
+,Cammie Tattersall,Russia,Tsurib,1820 Menomonie Court,2024-11-26,1,dea69071-9322-4091-bf11-5911f01cd0dc,2024-05-03,6503.1,5.8,3,3,471.66,Ropa,8
+954,Woodrow Pietzker,Jordan,Ma'an,7987 Moose Lane,2024-08-03,2,a98dcfd5-fdee-4d00-87e7-d41c23b03f64,2024-05-20,1944.11,15.03,2,2,221.47,Hogar,2
+,Ara Schellig,China,Malin,336 Bartillon Circle,2024-12-24,2,a361753a-930a-46e1-b72a-d2ebe9f1e3cb,2024-11-19,9777.92,18.76,3,3,441.87,Salud,1
+956,Arvie De'Ath,China,Ma’an,204 Leroy Alley,2024-05-14,2,2b53ca5d-ab06-4fb2-8e9b-7352b477e52f,2025-02-05,4827.63,6.34,3,2,448.02,Ropa,13
+957,Cale Stribling,Russia,Novominskaya,1 Northview Hill,2024-06-08,2,8e4171e6-cd1e-4a09-9641-570d436b50cc,2024-09-09,1300.58,8.07,1,1,182.43,Salud,3
+958,Elinor Durban,Portugal,Mina de São Domingos,17706 Springs Point,2025-01-16,3,463e4213-aafa-4344-af0c-1c4eebd33a7e,2024-05-11,718.24,19.39,2,3,348.12,Electrónicos,15
+,Dougie Kington,Nigeria,Zungeru,81 Forest Dale Trail,2024-04-02,1,4f07d766-ee34-4238-ae95-f0d75f135167,2024-03-03,5787.08,13.67,1,3,482.38,Ropa,2
+960,Humphrey Vinck,China,Jiuquan,491 Hagan Avenue,2024-12-19,3,f43d8c91-9633-481d-8356-8ea0dcc02170,2024-08-07,4256.87,12.44,3,1,345.66,Ropa,11
+961,Kayne Mungane,Uruguay,Cardal,0 Kensington Street,2024-04-29,1,abddb9a0-a645-4cf1-b967-1569409c383e,2024-09-27,6116.89,15.94,3,3,197.13,Electrónicos,5
+962,Stillmann Agglione,China,Jinta,5 Forest Run Circle,2024-10-09,2,eff77a52-460c-4522-9c53-fbff4f922739,2024-12-29,8587.09,14.88,2,3,30.92,Salud,14
+963,Haskell Finney,Indonesia,Cibojong,15788 Elka Drive,2024-05-08,1,bad0e5bf-c538-4de3-9a60-186fd64f691e,2025-02-14,9226.47,6.83,2,1,210.05,Deportes,3
+964,Loella Cawse,France,Béziers,256 Coleman Hill,2024-07-20,1,d87e86b7-59a2-4484-ab4b-4fdec4607ba3,2024-11-08,9880.21,9.99,4,2,383.05,Hogar,6
+965,Danette Manginot,China,Jinsha,1778 Esch Court,2024-12-17,1,c22791a9-c31c-4bd9-b8d7-7a36ca7bb48a,2025-01-14,288.98,13.94,3,3,423.26,Ropa,4
+,Carroll McCrudden,Portugal,Ribeiro,1522 Garrison Pass,2024-08-06,2,4ff967d9-167c-4cb1-bf5a-17b7441b700d,2024-07-02,8255.45,19.28,3,2,439.27,Ropa,8
+967,Janeva Pennino,Peru,Junín,58 Moulton Way,2024-08-28,1,5b834e2c-d425-42b9-bf24-5e145bb91891,2025-01-16,6363.59,18.22,3,2,131.36,Hogar,9
+968,Warren Petschel,Nicaragua,San José de Cusmapa,2 Village Green Hill,2025-01-08,2,61b1f8d9-6f9f-4119-970d-70703b6810de,2024-04-13,7632.64,11.94,1,1,440.61,Deportes,15
+969,Yuri Asson,Iran,Varazqān,89081 8th Street,2024-11-27,3,0e4e93c5-4b3e-4f80-8757-f8e2536729f9,2024-02-28,7254.06,11.8,2,2,261.97,Deportes,15
+970,Coriss Bardey,Indonesia,Lebak Timur,0550 Sunfield Plaza,2024-08-15,3,4bd4ee09-7bea-4ad5-9f8a-cdeb880527ba,2024-04-19,4185.52,10.43,4,1,426.05,Salud,11
+971,Vicky Powder,Palestinian Territory,Bethlehem,47828 Utah Trail,2024-04-24,1,2d9b3d4f-a204-4609-9bdc-be702ed71357,2024-08-21,276.74,15.76,3,1,62.09,Salud,14
+972,Cleavland St. John,Brazil,Pinheiro,9984 North Trail,2024-07-21,3,625b959d-d993-4695-8e11-7d65f37b2e92,2024-06-11,2998.99,18.56,1,3,9.45,Electrónicos,4
+973,Ruddy Clausen-Thue,China,Sandaogou,4840 Springview Alley,2024-04-27,2,ee21d359-4df0-49c8-802e-c90c860f5adc,2024-07-16,3882.72,17.25,3,2,352.34,Ropa,5
+974,Saundra Allderidge,Azerbaijan,Lankaran,826 Sugar Pass,2024-09-28,1,3212b1d6-be28-4e4a-89e3-0dfa1ad7a3a6,2024-09-28,8577.96,11.34,4,3,26.07,Deportes,3
+975,Lowrance Giacubo,China,Huilong,56786 Springview Crossing,2024-05-15,1,75a98201-4dff-4af3-a5a7-56c85757c68d,2024-05-05,4663.52,19.2,1,3,416.57,Hogar,1
+976,Baird Mulqueen,Tunisia,Menzel Bourguiba,2 Truax Terrace,2024-12-20,1,2b567497-32e8-435c-aba6-d12a6c33eb97,2025-01-16,8481.58,13.15,4,2,80.18,Hogar,3
+977,Olwen Davidavidovics,Ukraine,Markivka,84303 Lukken Street,2025-01-19,1,a4c311fc-6205-4408-8418-4eb34f3bc85a,2024-02-21,5490.61,16.56,4,3,219.84,Electrónicos,8
+978,Sheeree Davidovitz,Indonesia,Sudo,042 Helena Way,2024-07-22,2,01da4650-7644-4bf3-b535-f257e45e51a3,2024-02-17,8690.5,7.55,4,1,189.69,Deportes,12
+979,Anthiathia Ziehms,Sweden,Trollhättan,83611 Browning Trail,2024-09-06,3,30a38fcf-23a3-4e13-858e-78a905f73cee,2024-08-19,2240.91,5.98,4,2,364.97,Ropa,10
+980,Alasteir Robertazzi,Panama,San Vicente de Bique,558 Farragut Plaza,2024-09-10,1,d4104969-ab78-4eb0-8031-22d24cd19ee8,2024-10-02,6068.16,19.39,3,3,285.77,Electrónicos,7
+981,Ferdinande McKimmie,Poland,Pokój,78758 Clove Crossing,2025-02-16,1,19ea5116-a4cd-42f8-a028-95eb7d8362e2,2024-04-14,4950.48,5.26,4,3,436.77,Deportes,7
+982,Loree Priestman,Ecuador,Boca Suno,6 Esker Trail,2025-01-21,3,804549c3-5c99-4bc3-8e8c-423983b40aec,2024-04-09,5065.52,15.78,1,2,471.98,Electrónicos,13
+983,Phaidra Margaritelli,Russia,Rasskazovo,58663 Loomis Junction,2024-08-06,3,485114ec-c0a4-4198-aea2-484fe93d56a2,2024-06-01,9858.77,9.39,3,2,169.87,Deportes,10
+984,Beverlie Durgan,Indonesia,Rancabungur,5922 Fieldstone Lane,2024-12-23,3,fa64e8d6-b4c8-40bd-a538-f5ceecbe738b,2024-05-15,1223.06,9.12,1,2,105.64,Ropa,7
+985,Adara O'Fogerty,Indonesia,Jepat Kidul,25983 Golf Pass,2024-03-18,1,3f34a3cf-a6c7-410a-94be-2e854c04ccc8,2025-02-12,3877.74,17.26,3,3,433.76,Ropa,14
+986,Sonnie Skeeles,Indonesia,Tembeling,5493 Pleasure Plaza,2024-11-21,1,0ef7b1b2-0bf1-4cbd-88d8-2142983a5fd9,2024-03-17,2476.61,15.13,3,2,345.41,Salud,1
+987,Lydia Tollerfield,Russia,Dulyapino,874 Kingsford Junction,2025-01-03,2,5687964e-82e4-4ad9-9bfa-bcd7958d668c,2024-08-23,8949.42,14.38,2,2,491.87,Electrónicos,11
+988,Roberto Mussotti,Indonesia,Krajan Baru,50 Brickson Park Junction,2024-08-17,1,06e86abb-4fa2-4ac7-a791-12d22a287a36,2024-03-28,8341.57,18.54,2,1,6.72,Deportes,3
+989,Georgena Crooke,China,Chengbei,406 Fallview Road,2024-11-17,1,f46b1129-b76c-450c-b55a-d5d7b03b41b5,2024-10-30,1125.56,19.17,4,2,68.15,Hogar,10
+990,Rossie Whitelock,Italy,Milano,8 Muir Way,2024-11-30,3,fe67cdaa-a0d4-4b26-b93f-acbe4186a9a5,2024-02-22,2057.69,10.24,4,2,193.5,Deportes,15
+,Liza Mattson,Czech Republic,Nový Malín,59 Fairview Road,2024-03-13,1,4900a798-b511-482d-87e3-2e737b037c99,2024-07-22,1752.15,8.04,3,1,240.13,Hogar,11
+992,Alric Sawbridge,Bolivia,Charagua,50610 Waywood Avenue,2025-01-20,2,97a2d6e9-b751-4c40-a548-bad0098af58b,2024-12-03,8691.24,9.76,1,2,365.05,Hogar,14
+993,Hildagarde Kuhl,China,Sanxi,19 Brown Alley,2024-08-16,3,a269ee3d-cc15-40fc-a790-94dc5330ac8a,2025-01-31,6465.82,11.52,2,3,108.42,Salud,1
+,Zarah Piwall,China,Lingqiao,08 Fisk Place,2024-09-30,2,6ffc2e30-cc27-41b0-a884-78741b6ec51b,2024-09-16,9625.39,16.59,2,1,19.05,Ropa,13
+995,Braden Wank,China,Shaba,4 Jenifer Alley,2024-10-04,3,e5f9acc1-526d-4072-aad9-9aaef559d8d9,2024-12-31,2300.29,7.96,1,1,104.49,Salud,6
+996,Vania Daniells,Philippines,Candoni,74287 Susan Trail,2025-01-06,2,a9d2a53b-8bc9-4208-a5b2-0b81c20ef10d,2024-07-30,3656.83,6.48,1,2,51.25,Hogar,1
+997,Laetitia Ouldcott,New Zealand,Winton,39 Sherman Crossing,2025-01-10,1,2418ddc4-3948-41ca-8d53-60fd9bcaf3fa,2024-05-03,8907.26,13.2,4,1,384.93,Electrónicos,4
+,Deane Extal,Czech Republic,Cheb,93602 Kropf Drive,2024-09-13,3,63856c67-cab5-4817-b14e-9b6e9fcc4bc8,2024-06-05,1436.93,18.84,1,1,409.09,Electrónicos,10
+999,Claude Ashness,Russia,Romanovskaya,43328 Novick Avenue,2024-07-23,3,b2035b24-b951-409b-9de4-b0d9a37e8ee9,2024-03-23,6372.45,19.52,4,2,179.13,Electrónicos,1
+1000,Roseanne Rigard,China,Amgalang,98 New Castle Place,2024-03-19,1,dcc18264-5f85-4aee-b6c9-6bf0bbb63930,2024-04-09,9484.89,11.6,1,1,468.46,Salud,13
