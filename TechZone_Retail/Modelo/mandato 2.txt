@@ -1,0 +1,100 @@
+Perfecto, esto es exactamente el tipo de práctica que te va a hacer avanzar en análisis de datos 💪
+Voy a darte 3 cosas:
+
+📄 Un CSV grande (simulado pero realista)
+🧠 Requerimientos (muchos, tipo vida real)
+🎯 Ideas de CRUD con pandas para practicar
+📄 1. CSV — TechZone Retail
+
+Este archivo simula ventas de una tienda de tecnología.
+
+Cópialo y guárdalo como: techzone_retail.csv
+
+order_id,fecha,cliente_id,cliente_nombre,ciudad,pais,producto_id,producto_nombre,categoria,precio,cantidad,metodo_pago,estado_envio,empleado_id
+1001,2025-01-05,C001,Juan Perez,Santo Domingo,RD,P001,Laptop Lenovo,Computadoras,850,1,Tarjeta,Enviado,E01
+1002,2025-01-06,C002,Ana Lopez,Santiago,RD,P002,Mouse Logitech,Accesorios,25,2,Efectivo,Entregado,E02
+1003,2025-01-07,C003,Carlos Ruiz,Santo Domingo,RD,P003,Teclado Mecánico,Accesorios,75,1,Tarjeta,Enviado,E01
+1004,2025-01-08,C004,Maria Gomez,La Vega,RD,P004,Monitor Samsung,Monitores,300,1,Transferencia,Procesando,E03
+1005,2025-01-09,C001,Juan Perez,Santo Domingo,RD,P005,Disco SSD 1TB,Almacenamiento,120,2,Tarjeta,Entregado,E02
+1006,2025-01-10,C005,Pedro Santana,San Cristobal,RD,P006,Memoria RAM 16GB,Componentes,80,1,Efectivo,Cancelado,E03
+1007,2025-01-11,C006,Luis Torres,Santiago,RD,P007,Tablet Samsung,Tablets,250,1,Tarjeta,Enviado,E01
+1008,2025-01-12,C007,Elena Diaz,Santo Domingo,RD,P008,Smartphone Xiaomi,Telefonos,400,1,Transferencia,Entregado,E02
+1009,2025-01-13,C002,Ana Lopez,Santiago,RD,P009,Auriculares Sony,Audio,90,1,Tarjeta,Entregado,E01
+1010,2025-01-14,C008,Rosa Medina,La Romana,RD,P010,Cámara Canon,Camaras,600,1,Tarjeta,Procesando,E03
+1011,2025-01-15,C009,Jose Castillo,Santo Domingo,RD,P011,Impresora HP,Impresoras,200,1,Efectivo,Enviado,E02
+1012,2025-01-16,C010,Laura Perez,Santiago,RD,P012,Reloj Inteligente,Wearables,150,1,Tarjeta,Entregado,E01
+1013,2025-01-17,C003,Carlos Ruiz,Santo Domingo,RD,P013,Router TP-Link,Redes,70,1,Transferencia,Enviado,E02
+1014,2025-01-18,C004,Maria Gomez,La Vega,RD,P014,Webcam Logitech,Accesorios,50,2,Tarjeta,Entregado,E03
+1015,2025-01-19,C005,Pedro Santana,San Cristobal,RD,P015,Power Bank,Accesorios,30,3,Efectivo,Enviado,E01
+1016,2025-01-20,C006,Luis Torres,Santiago,RD,P016,Drone DJI,Drones,900,1,Tarjeta,Procesando,E02
+1017,2025-01-21,C007,Elena Diaz,Santo Domingo,RD,P017,Bocina JBL,Audio,120,1,Transferencia,Entregado,E03
+1018,2025-01-22,C008,Rosa Medina,La Romana,RD,P018,PS5,Consolas,700,1,Tarjeta,Enviado,E01
+1019,2025-01-23,C009,Jose Castillo,Santo Domingo,RD,P019,Xbox Series X,Consolas,650,1,Efectivo,Entregado,E02
+1020,2025-01-24,C010,Laura Perez,Santiago,RD,P020,Switch Nintendo,Consolas,300,1,Tarjeta,Procesando,E03
+🧠 2. REQUERIMIENTOS (Muchos, estilo empresa real)
+
+Aquí es donde te vuelves analista de verdad:
+
+🔹 Nivel Básico
+Mostrar todas las ventas
+Filtrar ventas por ciudad
+Filtrar por método de pago
+Mostrar productos vendidos por categoría
+Calcular total por fila (precio * cantidad)
+🔹 Nivel Intermedio
+Total de ventas por cliente
+Total de ingresos por ciudad
+Producto más vendido (por cantidad)
+Categoría que más dinero genera
+Promedio de compra por cliente
+Conteo de órdenes por estado de envío
+Empleado con más ventas
+🔹 Nivel Avanzado
+Clientes que han comprado más de 1 vez
+Top 5 clientes que más gastan
+Productos que nunca se han vendido más de 1 unidad
+Detección de ventas canceladas
+Análisis de ingresos por día
+Comparar ingresos entre métodos de pago
+Detectar clientes inactivos (solo 1 compra)
+🔹 Nivel PRO (esto es lo que hacen en empresas)
+Crear ranking de productos
+Crear dashboard (puedes usar matplotlib)
+Predecir ventas futuras (simple promedio móvil)
+Detectar anomalías (ventas muy altas o muy bajas)
+Segmentación de clientes (alto, medio, bajo gasto)
+KPI:
+Ingresos totales
+Ticket promedio
+Cantidad total vendida
+🎯 3. CRUD con Pandas (lo importante)
+
+Aquí es donde conectas TODO:
+
+🔹 CREATE (crear datos)
+df.loc[len(df)] = [1021, "2025-01-25", "C011", "Nuevo Cliente", "Santo Domingo", "RD", "P021", "Laptop HP", "Computadoras", 900, 1, "Tarjeta", "Procesando", "E01"]
+🔹 READ (leer)
+df.head()
+df[df["ciudad"] == "Santo Domingo"]
+🔹 UPDATE (actualizar)
+df.loc[df["order_id"] == 1006, "estado_envio"] = "Entregado"
+🔹 DELETE (eliminar)
+df = df[df["order_id"] != 1006]
+🔥 Cómo sacarle el máximo (con tu perfil)
+
+Como tú quieres entender el por qué, míralo así:
+
+CSV = base de datos simple
+Pandas = motor de consultas
+CRUD = manipulación de datos
+Análisis = decisiones de negocio
+
+Esto es literalmente lo que hace un analista de datos en empresas.
+
+Si quieres, en el siguiente paso te hago:
+
+👉 un proyecto completo tipo portafolio
+👉 o te guío paso a paso como si fuera un trabajo real (con retos diarios)
+
+Solo dime:
+“quiero hacerlo como proyecto real” y lo subimos de nivel 🚀
